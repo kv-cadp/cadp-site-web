@@ -11,17 +11,17 @@ export default function HeroSection() {
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-gold/3 rounded-full blur-3xl" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 text-center">
-        <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-6 animate-fade-in">
-          Campus Alternance Drôme Provence
-        </p>
+        <h1 className="text-gold font-semibold text-sm uppercase tracking-widest mb-6 animate-fade-in">
+          BTS et Bachelor en alternance à Pierrelatte
+        </h1>
 
-        <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white max-w-4xl mx-auto leading-tight mb-6">
+        <p className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white max-w-4xl mx-auto leading-tight mb-6">
           Première génération.
           <br />
           <span className="text-gold">Zéro routine.</span>
           <br />
           Tout à prouver.
-        </h1>
+        </p>
 
         <p className="text-cream/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
           Formations en alternance à Pierrelatte. Première promotion : 96&nbsp;% de

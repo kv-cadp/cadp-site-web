@@ -3,9 +3,9 @@ import { JsonLd, generateWebApplicationJsonLd } from "@/lib/structured-data";
 import EntrepriseQuiz from "./EntrepriseQuiz";
 
 export const metadata = createPageMetadata({
-  title: "Quel alternant pour votre entreprise ? — CADP Pierrelatte",
+  title: "Quel alternant pour votre entreprise ?",
   description:
-    "Décrivez les missions de votre futur alternant en 2 minutes. Le CADP à Pierrelatte vous recommande la formation et le profil adaptés, avec simulation du coût employeur.",
+    "Décrivez les missions de votre futur alternant en 2 minutes : le CADP vous recommande la formation adaptée et simule le coût employeur.",
   path: "/entreprise-besoin",
 });
 

@@ -63,7 +63,7 @@
           { "@type": "Course", "@id": "https://cadp.pro/formations/bts-gpme#course" },
           { "@type": "Course", "@id": "https://cadp.pro/formations/bts-cg#course" },
           { "@type": "Course", "@id": "https://cadp.pro/formations/bts-mos#course" },
-          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-gtla#course" },
+          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-amrh#course" },
           { "@type": "Course", "@id": "https://cadp.pro/formations/tp-advf#course" }
         ]
       }
@@ -325,24 +325,22 @@
     },
     {
       "@type": "Course",
-      "@id": "https://cadp.pro/formations/bts-gtla#course",
-      "name": "BTS Gestion des Transports et Logistique Associée (GTLA)",
-      "description": "Formation en alternance à l'organisation et la gestion des opérations de transport et de logistique. Diplôme d'État niveau Bac+2. Ouverture prévue rentrée 2027.",
-      "url": "https://cadp.pro/formations/bts-gtla",
+      "@id": "https://cadp.pro/formations/bts-amrh#course",
+      "name": "BTS Administration, management et ressources humaines (AMRH)",
+      "description": "Formation en alternance à l'assistanat de direction, à la gestion administrative et à la gestion des ressources humaines. Diplôme d'État de niveau Bac+2 qui remplace le BTS SAM. Ouverture à la rentrée de septembre 2027 à Pierrelatte.",
+      "url": "https://cadp.pro/formations/bts-amrh",
       "provider": { "@id": "https://cadp.pro/#organization" },
       "timeRequired": "P2Y",
       "educationalLevel": "Bac+2",
-      "educationalCredentialAwarded": "BTS Gestion des Transports et Logistique Associée",
+      "educationalCredentialAwarded": "BTS Administration, management et ressources humaines",
       "occupationalCredentialAwarded": {
         "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "Diplôme d'État",
-        "competencyRequired": "RNCP38365",
-        "validUntil": "2028-12-31"
+        "credentialCategory": "Diplôme d'État"
       },
       "courseMode": "blended",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
-      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise — aucun frais pour l'alternant",
+      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise, aucun frais pour l'alternant",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -351,7 +349,29 @@
         "availability": "https://schema.org/PreOrder"
       },
       "availableLanguage": "fr",
-      "maximumEnrollment": 12
+      "maximumEnrollment": 12,
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "blended",
+        "startDate": "2027-09",
+        "courseSchedule": {
+          "@type": "Schedule",
+          "repeatFrequency": "P1W",
+          "byDay": ["Thursday", "Friday"],
+          "scheduleTimezone": "Europe/Paris"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Campus Alternance Drôme Provence",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2 Boulevard Frédéric Mistral",
+            "addressLocality": "Pierrelatte",
+            "postalCode": "26700",
+            "addressCountry": "FR"
+          }
+        }
+      }
     },
     {
       "@type": "Course",

@@ -37,7 +37,7 @@ export const RENTREE: Rentree = {
     { code: "GPME", name: "Gestion de la PME", niveau: "Bac+2 — Niveau 5", duree: "2 ans", slug: "bts-gpme" },
     { code: "CG", name: "Comptabilité et Gestion", niveau: "Bac+2 — Niveau 5", duree: "2 ans", slug: "bts-cg" },
     { code: "MOS", name: "Management Opérationnel de la Sécurité", niveau: "Bac+2 — Niveau 5", duree: "2 ans", slug: "bts-mos" },
-    { code: "GTLA", name: "Gestion des Transports et Logistique Associée", niveau: "Bac+2 — Niveau 5", duree: "2 ans", slug: "bts-gtla", nouveau: true },
+    { code: "AMRH", name: "Administration, management et ressources humaines", niveau: "Bac+2 — Niveau 5", duree: "2 ans", slug: "bts-amrh", nouveau: true },
     { code: "RQSE", name: "Responsable Qualité Sécurité Environnement", niveau: "Bac+3 — Niveau 6", duree: "12 mois", slug: "bachelor-rqse" },
   ],
 };

@@ -8,7 +8,7 @@ import NewTabHint from "@/components/ui/NewTabHint";
 export const metadata = createPageMetadata({
   title: "Contacter le CADP — Campus Alternance Drôme Provence",
   description:
-    "Contacter le Campus Alternance Drôme Provence à Pierrelatte (Drôme). Formulaire, téléphone 04 75 00 34 56, email contact@cadp.pro. Renseignements formations en alternance.",
+    "Contacter le Campus Alternance Drôme Provence à Pierrelatte : formulaire, 04 75 00 34 56, contact@cadp.pro. Renseignements sur nos formations.",
   path: "/contact",
 });
 

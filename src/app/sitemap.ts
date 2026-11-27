@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/blog/${article.slug}`,
     lastModified: new Date(article.updatedDateISO ?? article.dateISO),
     changeFrequency: "monthly",
-    priority: article.slug === "inscription-cadp-rentree-2026" ? 0.8 : 0.7,
+    priority: article.slug === "inscription-cadp-rentree-2027" ? 0.8 : 0.7,
   }));
 
   return [
@@ -75,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/formations/bts-gtla`,
+      url: `${baseUrl}/formations/bts-amrh`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,

@@ -7,13 +7,33 @@ import Card from "@/components/ui/Card";
 import { RENTREE } from "@/data/rentree";
 import { getFormationBySlug } from "@/data/formations";
 import { parisTodayIso } from "@/lib/paris-time";
+import { getUpcomingEvents } from "@/data/events";
 
 const { annee, formations } = RENTREE;
+
+/** Calendrier Parcoursup 2027 (calendrier officiel publié le 19/10/2026). Retirer après le 01/04/2027. */
+const PARCOURSUP = [
+  { date: "2026-12-17", label: "Ouverture de la carte des formations 2027 sur Parcoursup" },
+  { date: "2027-01-18", label: "Ouverture des inscriptions et des vœux sur Parcoursup" },
+  { date: "2027-03-11", label: "Dernier jour pour formuler tes vœux (vœux supplémentaires possibles ensuite pour l'apprentissage)" },
+  { date: "2027-04-01", label: "Dernier jour pour compléter ton dossier et confirmer tes vœux" },
+];
+
+const formatJour = (iso: string) =>
+  new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" })
+    .format(new Date(`${iso}T12:00:00`))
+    .replace(/ 1 /, " 1er ");
+
+/** "09:00" -> "9 h", "16:30" -> "16 h 30" */
+const heure = (hhmm: string) => {
+  const [h, m] = hhmm.split(":");
+  return `${Number(h)} h${m === "00" ? "" : ` ${m}`}`;
+};
 
 export const metadata = createPageMetadata({
   title: `Rentrée ${annee} — Candidatures ouvertes`,
   description:
-    `Les candidatures pour la rentrée de septembre ${annee} au Campus Alternance Drôme Provence sont ouvertes. ${formations.length} formations en alternance, promos de 12 étudiants, 100\u00a0% financé. Candidatez maintenant.`,
+    `Rentrée de septembre ${annee} au CADP à Pierrelatte : ${formations.length} formations en alternance, promos de 12, formation financée. Candidatures ouvertes.`,
   path: RENTREE.href,
 });
 
@@ -220,6 +240,37 @@ export default function RentreePage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* DATES À RETENIR */}
+      <section className="py-20 bg-white">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <h2 className="font-serif text-2xl md:text-3xl text-navy-deep mb-4 text-center">
+            Les dates à retenir
+          </h2>
+          <div className="w-16 h-1 mx-auto bg-gold rounded-full mb-12" />
+          <ul className="space-y-4">
+            {[
+              ...getUpcomingEvents()
+                .filter((e) => e.category === "jpo" && e.date)
+                .map((e) => ({
+                  date: e.date as string,
+                  label: `${e.title} au campus de Pierrelatte${e.startTime && e.endTime ? `, de ${heure(e.startTime)} à ${heure(e.endTime)}` : ""}`,
+                })),
+              ...PARCOURSUP.filter((p) => p.date >= parisTodayIso()),
+            ]
+              .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0))
+              .map((d) => (
+                <li key={d.date + d.label} className="flex flex-col sm:flex-row sm:gap-6 border-l-4 border-gold pl-4">
+                  <span className="font-semibold text-navy-deep text-sm sm:w-56 shrink-0 first-letter:uppercase">{formatJour(d.date)}</span>
+                  <span className="text-gray-mid text-sm">{d.label}</span>
+                </li>
+              ))}
+          </ul>
+          <p className="text-gray-mid text-sm mt-8 text-center">
+            Les BTS du CADP sont sur Parcoursup, en apprentissage avec le CFA IFIR. Tu peux aussi candidater directement sur ce site.
+          </p>
         </div>
       </section>
 

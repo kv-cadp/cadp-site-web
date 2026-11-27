@@ -101,6 +101,40 @@ export const events: CadpEvent[] = [
     intro:
       "C2A ouvre son campus à Guilherand-Granges et recrute sa première promotion. Entrée en formation début février 2027. Venez nous rencontrer.",
   },
+  // Journées portes ouvertes 2027 (dates données par la direction le 27/11/2026).
+  // Horaires du 20/03 et du 12/06 à confirmer : à ajouter ici dès qu'ils sont connus.
+  {
+    slug: "jpo-2027-01-30",
+    category: "jpo",
+    title: "Journée portes ouvertes",
+    date: "2027-01-30",
+    startTime: "09:00",
+    endTime: "16:00",
+    location: "CADP Pierrelatte",
+    shortDescription:
+      "Visite le campus, rencontre les formateurs et les étudiants, pose toutes tes questions sur l'alternance et Parcoursup. Parents bienvenus.",
+    publishedOnHome: true,
+  },
+  {
+    slug: "jpo-2027-03-20",
+    category: "jpo",
+    title: "Journée portes ouvertes",
+    date: "2027-03-20",
+    location: "CADP Pierrelatte",
+    shortDescription:
+      "Deuxième journée portes ouvertes de la rentrée 2027 : campus, formations, recherche d'entreprise. Parents bienvenus.",
+    publishedOnHome: true,
+  },
+  {
+    slug: "jpo-2027-06-12",
+    category: "jpo",
+    title: "Journée portes ouvertes",
+    date: "2027-06-12",
+    location: "CADP Pierrelatte",
+    shortDescription:
+      "Dernière journée portes ouvertes avant la rentrée de septembre 2027 : il reste des places, viens en parler avec nous. Parents bienvenus.",
+    publishedOnHome: true,
+  },
 ];
 
 /**

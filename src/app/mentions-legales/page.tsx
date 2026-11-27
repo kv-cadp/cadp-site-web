@@ -5,7 +5,7 @@ import NewTabHint from "@/components/ui/NewTabHint";
 export const metadata = createPageMetadata({
   title: "Mentions légales — Campus Alternance Drôme Provence",
   description:
-    "Mentions légales du site cadp.pro — SAS Campus Alternance Drôme Provence, Pierrelatte. SIRET 932 985 922 00024. Informations légales, hébergeur, propriété intellectuelle.",
+    "Mentions légales de cadp.pro : SAS Campus Alternance Drôme Provence, Pierrelatte, SIRET 932 985 922 00024. Éditeur, hébergeur, propriété intellectuelle.",
   path: "/mentions-legales",
 });
 

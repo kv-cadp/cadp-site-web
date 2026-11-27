@@ -10,7 +10,7 @@ import { formatRhythmShort } from "@/lib/format-rhythm";
 export const metadata = createPageMetadata({
   title: "Nos formations en alternance à Pierrelatte",
   description:
-    "5 BTS, 1 Bachelor et 1 Titre Professionnel en alternance à Pierrelatte. Promos de 12 étudiants, formation 100\u00a0% financée. Comparez nos formations et trouvez celle qui vous correspond.",
+    "5 BTS, 1 Bachelor et 1 titre professionnel en alternance à Pierrelatte. Promos de 12, formation 100\u00a0% financée. Compare nos formations.",
   path: "/formations",
 });
 
@@ -132,9 +132,12 @@ export default function FormationsHubPage() {
           <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-4">
             Nos formations
           </p>
-          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight">
-            {formations.length} formations. Un même engagement.
+          <h1 className="text-gold font-semibold text-sm uppercase tracking-widest mb-6">
+            Formations en alternance à Pierrelatte
           </h1>
+          <p className="font-serif text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight">
+            {formations.length} formations. Un même engagement.
+          </p>
           <p className="text-cream/80 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
             Toutes nos formations sont en alternance, en promos de 12 étudiants, et 100&nbsp;% financées par l&apos;OPCO de ton entreprise. Zéro frais pour toi.
           </p>
@@ -237,7 +240,7 @@ export default function FormationsHubPage() {
           </div>
 
           <p className="text-center text-gray-mid text-sm mt-8">
-            Le <Link href="/formations/bts-gtla" className="text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep">BTS GTLA (Transport et Logistique)</Link> ouvre en 2027. Pré-inscriptions ouvertes.
+            Le <Link href="/formations/bts-amrh" className="text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep">BTS AMRH (Administration, management et ressources humaines)</Link> ouvre en septembre 2027. Candidatures ouvertes.
           </p>
         </div>
       </section>

@@ -5,12 +5,43 @@ import { getUpcomingEvents } from "@/data/events";
 import { RENTREE } from "@/data/rentree";
 import { SITE } from "@/data/site";
 import { formatEventDay, buildEventLocationLine } from "@/lib/format-event";
+import { JsonLd } from "@/lib/structured-data";
+import { CADP_CITY, CADP_ORG_NAME, CADP_POSTAL_CODE, CADP_STREET } from "@/data/org";
 
 export default function UpcomingEvents() {
   const events = getUpcomingEvents();
+  // Journées portes ouvertes à venir, déclarées aux moteurs de recherche
+  const jpoJsonLd = events
+    .filter((e) => e.category === "jpo" && e.date)
+    .map((e) => ({
+      "@context": "https://schema.org",
+      "@type": "EducationEvent",
+      name: `${e.title} du ${CADP_ORG_NAME}`,
+      description: e.shortDescription,
+      startDate: e.startTime ? `${e.date}T${e.startTime}:00+01:00` : e.date,
+      ...(e.endTime ? { endDate: `${e.date}T${e.endTime}:00+01:00` } : {}),
+      eventStatus: "https://schema.org/EventScheduled",
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      isAccessibleForFree: true,
+      location: {
+        "@type": "Place",
+        name: CADP_ORG_NAME,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: CADP_STREET,
+          postalCode: CADP_POSTAL_CODE,
+          addressLocality: CADP_CITY,
+          addressCountry: "FR",
+        },
+      },
+      organizer: { "@id": "https://cadp.pro/#organization" },
+    }));
 
   return (
     <section className="py-20 bg-white">
+      {jpoJsonLd.map((data, i) => (
+        <JsonLd key={i} data={data} />
+      ))}
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Encart rentrée */}
         <Link href={RENTREE.href}>
