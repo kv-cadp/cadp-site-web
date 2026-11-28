@@ -13,7 +13,6 @@ import {
   entrepriseFormations,
 } from "@/data/orientation-entreprise";
 import NewTabHint from "@/components/ui/NewTabHint";
-import { mesurer } from "@/lib/mesure";
 
 type Phase = "quiz" | "results";
 
@@ -90,7 +89,6 @@ export default function EntrepriseQuiz() {
       else if (top.nc === 5) setSimFormation("bts-24");
       else setSimFormation("bachelor-12");
     }
-    mesurer("entreprise_resultat", res[0] ? { formation: res[0].formation.key } : undefined);
 
     setPhase("results");
     window.scrollTo(0, 0);

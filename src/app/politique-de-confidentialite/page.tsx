@@ -171,8 +171,8 @@ export default function PolitiqueConfidentialitePage() {
               </p>
               <p>
                 Mesure d&apos;audience : le site utilise Vercel Web Analytics, sans cookie : un visiteur n&apos;est reconnu que
-                pour la journée, par une empreinte anonyme de sa connexion. Il compte les pages vues et quelques étapes des formulaires (par exemple
-                « résultat du test d&apos;orientation affiché »), sans nom, courriel ni autre donnée saisie. Les adresses
+                pour la journée, par une empreinte anonyme de sa connexion. Il compte les pages vues, sans nom, courriel ni autre donnée saisie dans les
+                formulaires. Les adresses
                 des pages sont transmises sans leurs paramètres. Ces statistiques agrégées servent uniquement à améliorer le
                 site ; elles relèvent de la mesure d&apos;audience exemptée de consentement selon les recommandations de la CNIL. Aucun outil publicitaire (Google Analytics, réseaux sociaux,
                 etc.) n&apos;est utilisé.
