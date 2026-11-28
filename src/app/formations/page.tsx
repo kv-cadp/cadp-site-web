@@ -174,7 +174,7 @@ export default function FormationsHubPage() {
             ))}
           </ul>
           <p className="text-center text-gray-mid text-sm mt-8">
-            Nouveau en 2027 : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS, ouverture à partir d&apos;avril 2027.
+            Nouveau en 2027 : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS, ouverture à partir d&apos;avril 2027, sous réserve d&apos;habilitation.
           </p>
         </div>
       </section>

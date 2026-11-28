@@ -126,7 +126,7 @@ export default function ParentsPage() {
             <ul className="space-y-3 text-gray-mid leading-relaxed">
               <li>Il peut signer un contrat d&apos;apprentissage dès 15 ans révolus s&apos;il a terminé la 3e.</li>
               <li>Vous signez le contrat avec lui, comme représentant légal.</li>
-              <li>Vous recevez copie des messages que le campus lui adresse.</li>
+              <li>Une fois vos coordonnées indiquées dans son espace candidat, vous recevez copie des messages que le campus lui adresse.</li>
             </ul>
           </div>
           <div>

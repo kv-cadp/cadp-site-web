@@ -8,8 +8,9 @@ import { z } from "zod";
  * d'orientation à CADP Connect (POST /api/portail/candidat/pre-inscription).
  *
  * La clé partagée SITE_PREINSCRIPTION_KEY ne quitte jamais le serveur du site.
- * Si CADP Connect ne répond pas ou refuse la demande, `{ ok: false }` invite le
- * formulaire à l'envoyer par e-mail (Web3Forms) : aucune demande n'est perdue.
+ * Une demande refusée pour ses données (400) est signalée au candidat. Pour toute
+ * autre réponse, ou sans réponse, `{ ok: false }` invite le formulaire à l'envoyer
+ * par e-mail (Web3Forms) : aucune demande n'est perdue.
  */
 
 const CADP_CONNECT_URL = process.env.CADP_CONNECT_URL?.trim() || "https://app.cadp.pro";
@@ -39,20 +40,20 @@ function isRateLimited(ip: string): boolean {
   return false;
 }
 
-// Champs transmis tels quels ; CADP Connect fait la validation métier
+// Règles des champs du formulaire
 const code = z.string().regex(/^[a-z0-9_]{1,40}$/);
 const demandeSchema = z.object({
   intention: z.enum(["candidature", "information", "orientation"]),
   prenom: z.string().trim().min(1).max(80),
   nom: z.string().trim().min(1).max(80),
   email: z.string().trim().max(254),
-  telephone: z.string().trim().max(30),
+  telephone: z.string().trim().min(6).max(30),
   formations: z.array(code).max(8),
   profil: z.string().max(3).optional(),
   recommandations: z.array(z.string().trim().max(120)).max(5).optional(),
   situation: z.string().trim().max(80).optional(),
   ville: z.string().trim().max(80).optional(),
-  // Facultative, AAAA-MM-JJ : permet à CADP Connect de traiter un candidat mineur
+  // Facultative, AAAA-MM-JJ
   date_naissance: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   message: z.string().trim().max(2000).optional(),
   source: code.optional(),
@@ -66,7 +67,7 @@ export type DemandeCadpConnect = z.input<typeof demandeSchema>;
 
 export type ResultatDemande =
   | { ok: true; statut: "cree" | "existant" }
-  // refus : CADP Connect a refusé la demande (4xx) ; le motif est montré au candidat,
+  // refus : demande refusée pour ses données (400) ; le motif est montré au candidat,
   // sans envoi de secours (une demande refusée ne doit pas afficher de remerciement).
   | { ok: false; limite?: true; refus?: string };
 
@@ -100,11 +101,10 @@ export async function transmettreDemande(payload: DemandeCadpConnect): Promise<R
       return { ok: true, statut: body.statut };
     }
     if (response.status === 429) return { ok: false, limite: true };
-    // Refus de la demande (données refusées) : affiché au candidat. 401 et 403
-    // relèvent de la configuration du site (clé) : envoi de secours, comme une panne.
-    if (response.status >= 400 && response.status < 500 && response.status !== 401 && response.status !== 403) {
-      console.error(`[preinscription] CADP Connect refus ${response.status} (${demande.intention}):`, body.error ?? body.message);
-      return { ok: false, refus: (body.message ?? body.error ?? "").toString().slice(0, 300) };
+    // Données refusées : motif affiché au candidat. Tout autre code part en secours.
+    if (response.status === 400) {
+      console.error(`[preinscription] refus 400 (${demande.intention}):`, body.error ?? body.message);
+      return { ok: false, refus: (body.error ?? body.message ?? "").toString().slice(0, 300) };
     }
     console.error(`[preinscription] CADP Connect ${response.status} (${demande.intention}):`, body.error ?? "réponse inattendue");
   } catch (error) {

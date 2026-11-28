@@ -55,7 +55,7 @@ export default function PolitiqueConfidentialitePage() {
               <div>
                 <h3 className="font-semibold text-gray-dark mb-1">Candidature ou demande d&apos;information (/candidater)</h3>
                 <p>Données collectées : prénom, nom, email, téléphone, date de naissance (facultative), situation actuelle, formations souhaitées, question posée.</p>
-                <p className="mt-2">La date de naissance sert à identifier un candidat mineur. Pour un mineur, un représentant légal est ensuite demandé : il reçoit copie des messages du campus. L&apos;accord de présentation aux entreprises est donné par le jeune lui-même à partir de 15 ans, son représentant légal étant informé.</p>
+                <p className="mt-2">La date de naissance sert à identifier un candidat mineur. Les coordonnées du représentant légal ne sont pas demandées sur les formulaires du site : elles le sont ensuite, dans l&apos;espace candidat. Aucun message ne lui est adressé avant qu&apos;elles soient indiquées ; il reçoit ensuite copie des messages du campus. L&apos;accord de présentation aux entreprises est donné par le jeune lui-même à partir de 15 ans, son représentant légal étant informé.</p>
               </div>
 
               <p>

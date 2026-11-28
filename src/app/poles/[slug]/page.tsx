@@ -71,7 +71,7 @@ export default async function PolePage({ params }: { params: Promise<{ slug: str
                   <span className="block text-gray-mid text-sm mt-1">{f.fullName}</span>
                   <span className="flex flex-wrap gap-2 mt-4 text-xs font-semibold text-navy-deep">
                     <span className="px-3 py-1 bg-white rounded-full">{f.niveau}</span>
-                    {f.aVenir && <span className="px-3 py-1 bg-white rounded-full">Ouverture en avril 2027</span>}
+                    {f.aVenir && <span className="px-3 py-1 bg-white rounded-full">Ouverture en avril 2027, sous réserve d&apos;habilitation</span>}
                   </span>
                 </Link>
               </li>

@@ -14,7 +14,7 @@ import type { Formation } from "@/types/formation";
  * À revoir à chaque revalorisation, comme dans src/data/formations.ts.
  */
 
-const ouverture = "ouverture le 1er avril 2027";
+const ouverture = "ouverture le 1er avril 2027, sous réserve d'habilitation";
 const nextIntake = { label: "à partir d'avril 2027", until: "2027-04-01" };
 const rythmeNonFixe = {
   schoolDays: 0,
@@ -123,7 +123,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quand commence la formation ?",
         answer:
-          "L'ouverture est prévue à partir du 1er avril 2027, en apprentissage avec le CFA IFIR. Tu peux déjà candidater ou venir aux journées portes ouvertes.",
+          "L'ouverture est prévue à partir du 1er avril 2027, sous réserve d'habilitation, en apprentissage avec le CFA IFIR. Tu peux déjà candidater ou venir aux journées portes ouvertes.",
       },
     ],
     metaTitle: "CAP CSHCR en alternance à Pierrelatte, dès 2027",
@@ -221,7 +221,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quand commence la formation ?",
         answer:
-          "L'ouverture est prévue à partir du 1er avril 2027, en apprentissage avec le CFA IFIR. Tu peux déjà candidater.",
+          "L'ouverture est prévue à partir du 1er avril 2027, sous réserve d'habilitation, en apprentissage avec le CFA IFIR. Tu peux déjà candidater.",
       },
     ],
     metaTitle: "CAP PSR en alternance à Pierrelatte, dès 2027",
@@ -313,7 +313,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quand commence la formation ?",
         answer:
-          "L'ouverture est prévue à partir du 1er avril 2027, en apprentissage avec le CFA IFIR, qui a l'agrément pour organiser l'examen du titre.",
+          "L'ouverture est prévue à partir du 1er avril 2027, sous réserve d'habilitation, en apprentissage avec le CFA IFIR, qui a l'agrément pour organiser l'examen du titre.",
       },
     ],
     metaTitle: "TP Réceptionniste en alternance à Pierrelatte",
@@ -412,7 +412,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quand commence la formation ?",
         answer:
-          "L'ouverture est prévue à partir du 1er avril 2027, en apprentissage avec le CFA IFIR, qui a l'agrément pour organiser l'examen du titre.",
+          "L'ouverture est prévue à partir du 1er avril 2027, sous réserve d'habilitation, en apprentissage avec le CFA IFIR, qui a l'agrément pour organiser l'examen du titre.",
       },
     ],
     metaTitle: "TP ASMS en alternance à Pierrelatte, dès 2027",

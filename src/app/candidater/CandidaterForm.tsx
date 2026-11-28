@@ -39,13 +39,15 @@ interface CandidaterFormProps {
   source?: string;
 }
 
-/** Date AAAA-MM-JJ réelle, entre 1940 et aujourd'hui. */
+/** Date AAAA-MM-JJ réelle, entre 1930 et aujourd'hui. */
 function dateNaissanceValide(iso: string): boolean {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return false;
   const d = new Date(`${iso}T12:00:00Z`);
   if (Number.isNaN(d.getTime()) || d.toISOString().slice(0, 10) !== iso) return false;
-  return iso >= "1940-01-01" && d.getTime() <= Date.now();
+  return iso >= "1930-01-01" && d.getTime() <= Date.now();
 }
+
+const MAX_FORMATIONS = 8;
 
 export default function CandidaterForm({ formationInitiale, source }: CandidaterFormProps) {
   const depuisFiche = formationsList.some((f) => f.code === formationInitiale);
@@ -99,9 +101,12 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
     if (!nom.trim()) e.nom = "Le nom est requis";
     if (!email.trim()) e.email = "L'email est requis";
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) e.email = "L'email n'est pas valide";
-    if (!telephone.trim()) e.telephone = "Le téléphone est requis";
+    const tel = telephone.trim();
+    if (!tel) e.telephone = "Le téléphone est requis";
+    else if (tel.length < 6 || tel.length > 30) e.telephone = "Le numéro de téléphone n'est pas valide";
     if (dateNaissance && !dateNaissanceValide(dateNaissance)) e.dateNaissance = "La date de naissance n'est pas valide";
     if (intention === "candidater" && selectedFormations.size === 0) e.formations = "Sélectionne au moins une formation";
+    else if (selectedFormations.size > MAX_FORMATIONS) e.formations = `Sélectionne ${MAX_FORMATIONS} formations au plus`;
     if (intention === "info" && !question.trim()) e.question = "Dis-nous ce que tu veux savoir";
     if (intention === "candidater" && !consentement) e.consentement = "Coche cette case pour envoyer ta candidature";
     setErrors(e);
@@ -394,6 +399,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                       aria-invalid={errors.question ? true : undefined}
                       aria-describedby={errors.question ? "question-error" : undefined}
                       rows={4}
+                      maxLength={2000}
                       value={question}
                       onChange={(e) => { setQuestion(e.target.value); if (errors.question) setErrors({ ...errors, question: "" }); }}
                       className={`${inputClass} resize-none ${errors.question ? "border-error" : ""}`}
@@ -409,7 +415,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                     <label htmlFor="prenom" className="block text-sm font-medium text-gray-dark mb-1.5">
                       Prénom <span className="text-navy-deep" aria-hidden="true">*</span>
                     </label>
-                    <input type="text" id="prenom" name="prenom" autoComplete="given-name" required value={prenom}
+                    <input type="text" id="prenom" name="prenom" autoComplete="given-name" required maxLength={80} value={prenom}
                       aria-invalid={errors.prenom ? true : undefined}
                       aria-describedby={errors.prenom ? "prenom-error" : undefined}
                       onChange={(e) => { setPrenom(e.target.value); if (errors.prenom) setErrors({ ...errors, prenom: "" }); }}
@@ -421,7 +427,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                     <label htmlFor="nom" className="block text-sm font-medium text-gray-dark mb-1.5">
                       Nom <span className="text-navy-deep" aria-hidden="true">*</span>
                     </label>
-                    <input type="text" id="nom" name="nom" autoComplete="family-name" required value={nom}
+                    <input type="text" id="nom" name="nom" autoComplete="family-name" required maxLength={80} value={nom}
                       aria-invalid={errors.nom ? true : undefined}
                       aria-describedby={errors.nom ? "nom-error" : undefined}
                       onChange={(e) => { setNom(e.target.value); if (errors.nom) setErrors({ ...errors, nom: "" }); }}
@@ -435,7 +441,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                   <label htmlFor="email" className="block text-sm font-medium text-gray-dark mb-1.5">
                     Email <span className="text-navy-deep" aria-hidden="true">*</span>
                   </label>
-                  <input type="email" id="email" name="email" autoComplete="email" required value={email}
+                  <input type="email" id="email" name="email" autoComplete="email" required maxLength={254} value={email}
                     aria-invalid={errors.email ? true : undefined}
                     aria-describedby={errors.email ? "email-error" : undefined}
                     onChange={(e) => { setEmail(e.target.value); if (errors.email) setErrors({ ...errors, email: "" }); }}
@@ -448,7 +454,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                   <label htmlFor="telephone" className="block text-sm font-medium text-gray-dark mb-1.5">
                     Téléphone <span className="text-navy-deep" aria-hidden="true">*</span>
                   </label>
-                  <input type="tel" id="telephone" name="telephone" autoComplete="tel" required value={telephone}
+                  <input type="tel" id="telephone" name="telephone" autoComplete="tel" required minLength={6} maxLength={30} value={telephone}
                     aria-invalid={errors.telephone ? true : undefined}
                     aria-describedby={errors.telephone ? "telephone-error" : undefined}
                     onChange={(e) => { setTelephone(e.target.value); if (errors.telephone) setErrors({ ...errors, telephone: "" }); }}
@@ -462,13 +468,13 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                     Date de naissance <span className="font-normal text-gray-mid">(facultatif)</span>
                   </label>
                   <input type="date" id="date_naissance" name="date_naissance" autoComplete="bday" value={dateNaissance}
-                    min="1940-01-01" max={new Date().toISOString().slice(0, 10)}
+                    min="1930-01-01" max={new Date().toISOString().slice(0, 10)}
                     aria-invalid={errors.dateNaissance ? true : undefined}
                     aria-describedby={errors.dateNaissance ? "date_naissance-aide date_naissance-error" : "date_naissance-aide"}
                     onChange={(e) => { setDateNaissance(e.target.value); if (errors.dateNaissance) setErrors({ ...errors, dateNaissance: "" }); }}
                     className={`${inputClass} ${errors.dateNaissance ? "border-error" : ""}`} />
                   <p id="date_naissance-aide" className="text-gray-mid text-xs mt-1">
-                    Utile si tu as moins de 18 ans : nous contacterons aussi ton représentant légal.
+                    Utile si tu as moins de 18 ans : les coordonnées de ton représentant légal te seront demandées ensuite, dans ton espace candidat.
                   </p>
                   {errors.dateNaissance && <p id="date_naissance-error" className="text-error text-xs mt-1">{errors.dateNaissance}</p>}
                 </div>

@@ -53,7 +53,7 @@ export default function FormationAVenir({ formation, vous = false }: { formation
               <strong className="text-navy-deep">Durée :</strong> {formation.duration} en alternance.
             </p>
             <p>
-              <strong className="text-navy-deep">Entrée :</strong> à partir du 1er avril 2027.
+              <strong className="text-navy-deep">Entrée :</strong>{" "}à partir du 1er avril 2027, sous réserve d&apos;habilitation.
             </p>
             <p>
               <strong className="text-navy-deep">Lieux :</strong> {formation.rhythm.description}
@@ -119,10 +119,10 @@ export default function FormationAVenir({ formation, vous = false }: { formation
         {...(vous
           ? {
               title: `Le ${formation.shortName} vous intéresse ?`,
-              text: "L'ouverture est prévue en avril 2027, avec 12 places par promotion. Déposez votre candidature ou contactez-nous pour en savoir plus.",
+              text: "L'ouverture est prévue en avril 2027, sous réserve d'habilitation, avec 12 places par promotion. Déposez votre candidature ou contactez-nous pour en savoir plus.",
             }
           : {
-              text: "L'ouverture est prévue en avril 2027, avec 12 places par promo. Dépose ta candidature ou contacte-nous pour en savoir plus.",
+              text: "L'ouverture est prévue en avril 2027, sous réserve d'habilitation, avec 12 places par promo. Dépose ta candidature ou contacte-nous pour en savoir plus.",
             })}
       />
     </article>

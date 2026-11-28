@@ -53,6 +53,8 @@ export default function OrientationQuiz() {
   const [showContact, setShowContact] = useState(false);
   const [contactSent, setContactSent] = useState(false);
   const [contactEnvoi, setContactEnvoi] = useState<"idle" | "submitting" | "error">("idle");
+  // Motif d'une demande refusée pour ses données, ou "limite" quand trop de demandes sont envoyées
+  const [contactRefus, setContactRefus] = useState<string | null>(null);
   /** true : enregistrée dans CADP Connect (accusé de réception envoyé) ; false : envoi de secours par e-mail */
   const [contactConnect, setContactConnect] = useState(false);
   const [contactForm, setContactForm] = useState({
@@ -178,7 +180,13 @@ export default function OrientationQuiz() {
       alert("Merci de remplir au minimum : prénom, nom, email et téléphone.");
       return;
     }
+    const tel = contactForm.telephone.trim();
+    if (tel.length < 6 || tel.length > 30) {
+      alert("Le numéro de téléphone n'est pas valide.");
+      return;
+    }
     setContactEnvoi("submitting");
+    setContactRefus(null);
     const sorted = Object.entries(riasecScores).sort((a, b) => b[1] - a[1]);
     const profilCode = sorted[0][0] + sorted[1][0];
     const top3 = results.slice(0, 3).map((r) => r.formation);
@@ -205,6 +213,12 @@ export default function OrientationQuiz() {
         setContactConnect(true);
         setContactSent(true);
         setContactEnvoi("idle");
+        return;
+      }
+      if (r.limite || r.refus !== undefined) {
+        // Demande refusée ou trop de demandes : message affiché, sans envoi de secours
+        setContactRefus(r.limite ? "limite" : r.refus ?? "");
+        setContactEnvoi("error");
         return;
       }
     } catch {
@@ -243,7 +257,7 @@ export default function OrientationQuiz() {
     setCompOral(3); setCompChiffres(3); setCompOrga(3); setCompEcoute(3);
     setDuree(""); setPriorite(""); setPermis("");
     setResults([]); setRiasecScores({});
-    setShowContact(false); setContactSent(false); setContactEnvoi("idle"); setContactConnect(false);
+    setShowContact(false); setContactSent(false); setContactEnvoi("idle"); setContactConnect(false); setContactRefus(null);
     setContactForm({ prenom: "", nom: "", email: "", telephone: "", ville: "", commentaire: "" });
     window.scrollTo(0, 0);
   };
@@ -793,11 +807,11 @@ export default function OrientationQuiz() {
                   <h3 className="font-serif text-lg text-navy-deep mb-4">Tes coordonnées</h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                     {[
-                      { id: "prenom", label: "Prénom", required: true },
-                      { id: "nom", label: "Nom", required: true },
-                      { id: "email", label: "Email", required: true, type: "email" },
-                      { id: "telephone", label: "Téléphone", required: true, type: "tel" },
-                      { id: "ville", label: "Ville", required: false },
+                      { id: "prenom", label: "Prénom", required: true, max: 80 },
+                      { id: "nom", label: "Nom", required: true, max: 80 },
+                      { id: "email", label: "Email", required: true, type: "email", max: 254 },
+                      { id: "telephone", label: "Téléphone", required: true, type: "tel", max: 30 },
+                      { id: "ville", label: "Ville", required: false, max: 80 },
                     ].map((field) => (
                       <div key={field.id}>
                         <label className="block text-xs font-semibold text-gray-mid mb-1">
@@ -805,6 +819,7 @@ export default function OrientationQuiz() {
                         </label>
                         <input
                           type={field.type || "text"}
+                          maxLength={field.max}
                           value={contactForm[field.id as keyof typeof contactForm]}
                           onChange={(e) => setContactForm({ ...contactForm, [field.id]: e.target.value })}
                           className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm focus:outline-none focus:border-navy-deep"
@@ -816,6 +831,7 @@ export default function OrientationQuiz() {
                     <label className="block text-xs font-semibold text-gray-mid mb-1">Commentaire</label>
                     <textarea
                       rows={3}
+                      maxLength={2000}
                       value={contactForm.commentaire}
                       onChange={(e) => setContactForm({ ...contactForm, commentaire: e.target.value })}
                       className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm focus:outline-none focus:border-navy-deep resize-none"
@@ -823,7 +839,11 @@ export default function OrientationQuiz() {
                   </div>
                   {contactEnvoi === "error" && (
                     <div role="alert" className="bg-error/10 border border-error/20 rounded-lg p-4 text-error text-sm mb-4">
-                      Une erreur est survenue. Appelle-nous directement au{" "}
+                      {contactRefus === "limite"
+                        ? "Trop de demandes ont été envoyées depuis ta connexion. Réessaie dans quelques minutes, ou appelle-nous au"
+                        : contactRefus !== null
+                          ? `Ta demande n'a pas pu être enregistrée${contactRefus ? ` : ${contactRefus}` : ". Vérifie les informations saisies"}. Si le problème continue, appelle-nous au`
+                          : "Une erreur est survenue. Appelle-nous directement au"}{" "}
                       <a href="tel:+33475003456" className="font-semibold underline">04 75 00 34 56</a>.
                     </div>
                   )}
