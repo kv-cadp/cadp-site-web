@@ -170,7 +170,7 @@ export default function PolitiqueConfidentialitePage() {
                 Seuls des cookies strictement nécessaires au fonctionnement technique du site peuvent être déposés par l&apos;hébergeur (Vercel). Ces cookies ne nécessitent pas votre consentement conformément à la réglementation en vigueur.
               </p>
               <p>
-                <strong className="text-gray-dark">Mesure d&apos;audience.</strong> Pour améliorer le site, nous comptons les
+                <strong className="text-gray-dark">Mesure d&apos;audience.</strong>{" "}Pour améliorer le site, nous comptons les
                 pages vues avec Vercel Web Analytics, l&apos;outil de notre hébergeur. Aucun cookie ni autre traceur n&apos;est
                 déposé sur votre appareil : votre visite n&apos;est reconnue que pour la journée, par une empreinte technique
                 renouvelée chaque jour. Les adresses des pages sont transmises sans paramètres, et rien de ce que vous saisissez
