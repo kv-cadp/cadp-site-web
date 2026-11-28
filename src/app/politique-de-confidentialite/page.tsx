@@ -2,7 +2,7 @@ import Link from "next/link";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
-  title: "Politique de confidentialité — Campus Alternance Drôme Provence",
+  title: "Politique de confidentialité",
   description:
     "Politique de confidentialité et protection des données personnelles du site cadp.pro. RGPD, droits des utilisateurs, cookies, hébergement.",
   path: "/politique-de-confidentialite",

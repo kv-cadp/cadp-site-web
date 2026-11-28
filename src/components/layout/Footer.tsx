@@ -13,7 +13,7 @@ const formationLinks = [
   { href: "/formations/bts-mos", label: "BTS MOS" },
   { href: "/formations/bachelor-rqse", label: "Bachelor RQSE" },
   { href: "/formations/tp-advf", label: "TP ADVF" },
-  { href: "/formations/bts-gtla", label: "BTS GTLA (2027)" },
+  { href: "/formations/bts-amrh", label: "BTS AMRH (2027)" },
 ];
 
 export default function Footer() {

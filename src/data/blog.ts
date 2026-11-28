@@ -26,7 +26,7 @@ export const articles: BlogArticle[] = [
     title:
       "Pas assez d'activité pour un apprenti à temps plein ? Trois solutions méconnues",
     metaTitle:
-      "Mutualiser un apprenti entre deux entreprises : ce qui est possible | CADP",
+      "Mutualiser un apprenti entre deux entreprises",
     metaDescription:
       "Pas 35h à offrir à un apprenti ? Trois solutions légales pour partager un contrat d'apprentissage entre entreprises. Notre analyse, sources et cas concret.",
     category: "entreprise",
@@ -157,122 +157,95 @@ export const articles: BlogArticle[] = [
     ],
   },
   {
-    slug: "inscription-cadp-rentree-2026",
-    title: "S'inscrire au CADP pour la rentrée 2026 — Le guide complet",
-    metaTitle: "S'inscrire au CADP pour la rentrée 2026 — Alternance à Pierrelatte",
-    metaDescription: "Comment s'inscrire au Campus Alternance Drôme Provence pour septembre 2026 ? Étapes, calendrier, formations disponibles et accompagnement. Guide complet.",
+    slug: "inscription-cadp-rentree-2027",
+    title: "S'inscrire au CADP pour la rentrée 2027 : le guide complet",
+    metaTitle: "S'inscrire au CADP pour la rentrée 2027 à Pierrelatte",
+    metaDescription: "Candidater au CADP pour septembre 2027 : formations ouvertes, dates Parcoursup, journées portes ouvertes, étapes d'admission et coût. Le guide complet.",
     category: "inscription",
-    date: "Avril 2026",
-    dateISO: "2026-04-06",
-    updatedDateISO: "2026-04-25",
-    excerpt: "Les inscriptions pour septembre 2026 sont ouvertes. Comment candidater, quel est le calendrier, quelles formations sont disponibles ? Tout ce qu'il faut savoir en un article.",
+    date: "Novembre 2026",
+    dateISO: "2026-11-27",
+    excerpt: "Les candidatures pour septembre 2027 sont ouvertes. Formations, calendrier Parcoursup, journées portes ouvertes, étapes d'admission : tout ce qu'il faut savoir en un article.",
     cta: "candidat",
     content: `
-<p>S'inscrire au Campus Alternance Drôme Provence (CADP) pour la rentrée de septembre 2026, c'est possible dès maintenant. Que tu sois lycéen, étudiant en réorientation ou en reconversion professionnelle, l'inscription se fait en trois étapes simples — et on t'accompagne sur chacune d'entre elles.</p>
+<p>Les candidatures au Campus Alternance Drôme Provence (CADP) pour la rentrée de septembre 2027 sont ouvertes. Que tu sois lycéen, étudiant en réorientation ou en reconversion, l'admission se fait en trois étapes, et on t'accompagne sur chacune.</p>
 
-<h2>Quelles formations sont ouvertes pour septembre 2026 ?</h2>
+<h2>Quelles formations pour septembre 2027 ?</h2>
 
-<p>Six formations en alternance sont ouvertes pour la rentrée 2026, toutes en promos de 12 étudiants maximum :</p>
+<p>Toutes les formations sont en alternance, en promos de 12 étudiants maximum :</p>
 
 <ul>
-<li><strong><a href="/formations/bts-mco">BTS MCO</a></strong> — Management Commercial Opérationnel — Bac+2, 2 ans</li>
-<li><strong><a href="/formations/bts-ndrc">BTS NDRC</a></strong> — Négociation et Digitalisation de la Relation Client — Bac+2, 2 ans</li>
-<li><strong><a href="/formations/bts-gpme">BTS GPME</a></strong> — Gestion de la PME — Bac+2, 2 ans</li>
-<li><strong><a href="/formations/bts-cg">BTS CG</a></strong> — Comptabilité et Gestion — Bac+2, 2 ans</li>
-<li><strong><a href="/formations/bts-mos">BTS MOS</a></strong> — Management Opérationnel de la Sécurité — Bac+2, 2 ans</li>
-<li><strong><a href="/formations/tp-advf">TP ADVF</a></strong> — Assistant de vie aux familles — Niveau 3 (CAP/BEP), 12 mois</li>
+<li><strong><a href="/formations/bts-mco">BTS MCO</a></strong> : Management commercial opérationnel, Bac+2, 2 ans</li>
+<li><strong><a href="/formations/bts-ndrc">BTS NDRC</a></strong> : Négociation et digitalisation de la relation client, Bac+2, 2 ans</li>
+<li><strong><a href="/formations/bts-gpme">BTS GPME</a></strong> : Gestion de la PME, Bac+2, 2 ans</li>
+<li><strong><a href="/formations/bts-cg">BTS CG</a></strong> : Comptabilité et gestion, Bac+2, 2 ans</li>
+<li><strong><a href="/formations/bts-mos">BTS MOS</a></strong> : Management opérationnel de la sécurité, Bac+2, 2 ans</li>
+<li><strong><a href="/formations/bts-amrh">BTS AMRH</a></strong> (nouveau) : Administration, management et ressources humaines, Bac+2, 2 ans</li>
+<li><strong><a href="/formations/bachelor-rqse">Bachelor RQSE</a></strong> : Responsable qualité sécurité environnement, Bac+3, 12 mois après un Bac+2</li>
 </ul>
 
-<p>Le <strong><a href="/formations/bts-gtla">BTS GTLA</a></strong> (Gestion des Transports et Logistique Associée) ouvrira à la rentrée 2027 — les pré-inscriptions sont déjà ouvertes.</p>
+<p>Le <strong><a href="/formations/tp-advf">TP ADVF</a></strong> (Assistant de vie aux familles, niveau 3) a ses propres dates d'entrée, indiquées sur sa fiche.</p>
 
-<p>Toutes les formations sont en alternance, 100\u00a0% financées par l'OPCO de l'entreprise. Zéro frais pour toi.</p>
+<p>Après n'importe quel BTS du CADP, tu peux enchaîner sur le Bachelor RQSE : un parcours en 3 ans vers les métiers de la qualité, de la sécurité et de l'environnement.</p>
+
+<p>La formation est financée par l'OPCO de l'entreprise. Aucun frais pour toi.</p>
+
+<h2>Les dates à retenir</h2>
+
+<ul>
+<li><strong>17 décembre 2026 :</strong> ouverture de la carte des formations 2027 sur Parcoursup</li>
+<li><strong>18 janvier 2027 :</strong> ouverture des inscriptions et des vœux sur Parcoursup</li>
+<li><strong>Samedi 30 janvier 2027, de 9h à 16h :</strong> journée portes ouvertes au campus de Pierrelatte</li>
+<li><strong>11 mars 2027 :</strong> dernier jour pour formuler tes vœux sur Parcoursup (les formations en apprentissage acceptent des vœux supplémentaires plus tard)</li>
+<li><strong>20 mars 2027 :</strong> deuxième journée portes ouvertes</li>
+<li><strong>1er avril 2027 :</strong> dernier jour pour compléter ton dossier et confirmer tes vœux sur Parcoursup</li>
+<li><strong>12 juin 2027 :</strong> troisième journée portes ouvertes</li>
+<li><strong>Septembre 2027 :</strong> rentrée au campus</li>
+</ul>
+
+<p>Les places sont limitées à 12 par promo. Notre conseil : ne repousse pas.</p>
 
 <h2>Comment s'inscrire ? Les 3 étapes</h2>
 
-<p><strong>Étape 1 — Tu candidates en ligne.</strong><br/>
-Tu remplis le formulaire sur <a href="/candidater">cadp.pro/candidater</a>. Tu choisis ta ou tes formations, tu renseignes tes coordonnées. C'est rapide, gratuit, sans engagement. Si tu ne sais pas quelle formation choisir, le formulaire te propose de faire le <a href="/orientation">test d'orientation RIASEC</a> — il te recommande les formations qui te correspondent en quelques minutes.</p>
+<p><strong>Étape 1 : tu candidates.</strong><br/>
+Les BTS du CADP sont sur Parcoursup, en apprentissage avec le CFA IFIR. Tu peux aussi candidater directement sur <a href="/candidater">cadp.pro/candidater</a> : c'est rapide, gratuit et sans engagement. Si tu hésites, le <a href="/orientation">test d'orientation</a> te recommande les formations qui te correspondent en quelques minutes.</p>
 
-<p><strong>Étape 2 — On se rencontre.</strong><br/>
-Dans les jours qui suivent ta candidature, on te recontacte pour un entretien de motivation. Ce n'est pas un concours : on veut comprendre ton projet, tes envies, ta situation. On est honnêtes — si ta voie n'est pas chez nous, on te le dit et on t'oriente.</p>
+<p><strong>Étape 2 : on se rencontre.</strong><br/>
+On te recontacte pour un entretien de motivation. Ce n'est pas un concours : on veut comprendre ton projet. Si ta voie n'est pas chez nous, on te le dit et on t'oriente.</p>
 
-<p><strong>Étape 3 — On t'aide à trouver ton entreprise.</strong><br/>
-Une fois accepté, tu n'es pas lâché dans la nature. On transmet ton profil à notre réseau de 50+ entreprises partenaires en Drôme, Ardèche, Vaucluse et Gard. On organise des Alternance Dating (rencontres directes avec des recruteurs), des ateliers CV et du coaching entretien.</p>
+<p><strong>Étape 3 : on t'aide à trouver ton entreprise.</strong><br/>
+On transmet ton profil à nos entreprises partenaires en Drôme, Ardèche, Vaucluse et Gard. On organise des Alternance Dating, des ateliers CV et du coaching entretien.</p>
 
-<h2>Le calendrier de la rentrée 2026</h2>
+<h2>Qui peut s'inscrire ?</h2>
 
-<ul>
-<li><strong>Maintenant → juillet 2026 :</strong> Dépôt des candidatures (les places se remplissent au fur et à mesure — 12 max par promo)</li>
-<li><strong>23 septembre 2026 (matin) :</strong> Atelier CV & Coaching entretien — ouvert à tous les candidats (9h-12h)</li>
-<li><strong>23 septembre 2026 (après-midi) :</strong> Alternance Dating au CADP — viens rencontrer nos entreprises partenaires (14h-16h)</li>
-<li><strong>Mai-juin 2026 :</strong> Entretiens de motivation et validation des candidatures</li>
-<li><strong>Juin-août 2026 :</strong> Signature des contrats d'apprentissage avec les entreprises</li>
-<li><strong>Septembre 2026 :</strong> Rentrée au campus — début des cours et de l'alternance</li>
-</ul>
+<p><strong>Pour les BTS :</strong> titulaire d'un bac (général, technologique ou professionnel), étudiant en réorientation ou adulte en reconversion, de 16 à 29 ans révolus en apprentissage (exceptions possibles, notamment avec une RQTH).</p>
 
-<p>Les inscriptions sont ouvertes toute l'année, mais les promotions sont limitées à 12 étudiants. Chaque place pourvue est une place en moins. Notre conseil : ne repousse pas.</p>
-
-<h2>Qui peut s'inscrire au CADP ?</h2>
-
-<p><strong>Pour les 5 BTS (MCO, NDRC, GPME, CG, MOS) :</strong></p>
-<ul>
-<li>Titulaire d'un baccalauréat (général, technologique STMG, professionnel)</li>
-<li>Étudiant en réorientation post-bac</li>
-<li>Adulte en reconversion professionnelle</li>
-<li>Avoir entre 16 et 29 ans révolus (sauf exceptions : travailleur handicapé, création d'entreprise, sportif de haut niveau)</li>
-</ul>
-
-<p><strong>Pour le TP ADVF :</strong></p>
-<ul>
-<li>Aucun diplôme requis</li>
-<li>En contrat d'apprentissage, de 16 à 29 ans (au-delà, dérogations possibles, notamment avec une RQTH)</li>
-<li>Ouvert aux personnes en reconversion</li>
-</ul>
-
-<p><strong>Pas besoin de passer par Parcoursup.</strong> L'inscription se fait directement avec nous.</p>
+<p><strong>Pour le Bachelor RQSE :</strong> titulaire d'un Bac+2 validé, ou d'un bac avec au moins 3 ans d'expérience professionnelle.</p>
 
 <h2>Combien ça coûte ?</h2>
 
-<p>Zéro euro. La formation est financée à 100\u00a0% par l'OPCO de l'entreprise d'accueil dans le cadre du contrat d'apprentissage. Pas de frais d'inscription, pas de frais de scolarité, pas de frais cachés.</p>
+<p>Zéro euro. Pas de frais d'inscription, pas de frais de scolarité. Tu es salarié et tu touches un salaire : 802,82 € brut par mois pour un 18-20 ans en 1re année de BTS (43 % du SMIC).</p>
 
-<p>En plus, tu es salarié et tu perçois une rémunération mensuelle : 802,82\u00a0€ brut/mois pour un 18-20 ans en 1ère année de BTS (43\u00a0% du SMIC 2026).</p>
-
-<p><a href="/blog/combien-coute-un-alternant-entreprise">Voir le détail du coût pour l'entreprise →</a></p>
-
-<h2>Pourquoi choisir le CADP plutôt qu'un autre centre ?</h2>
-
-<p><strong>Promos de 12 étudiants.</strong> Pas de cours magistral devant 40 personnes. Les formateurs connaissent chaque étudiant par son prénom.</p>
-
-<p><strong>Accompagnement emploi intégré.</strong> Alternance Dating, ateliers CV, coaching entretien, transmission directe aux entreprises partenaires. On ne te lâche pas.</p>
-
-<p><strong>Ancrage local.</strong> Campus à Pierrelatte, entreprises partenaires sur 4 départements (Drôme, Ardèche, Vaucluse, Gard). Formé ici, recruté ici.</p>
-
-<p><strong>Partenaire du CFA IFIR.</strong> Diplômes et titres reconnus par l'État. Nos formations en apprentissage sont proposées en partenariat avec le CFA IFIR (<a href="https://www.ifir.fr">www.ifir.fr</a>).</p>
+<p><a href="/blog/combien-coute-un-alternant-entreprise">Voir le détail du coût pour l'entreprise</a></p>
 
 <h2>Questions fréquentes sur l'inscription</h2>
 
 <p><strong>Faut-il avoir trouvé une entreprise pour s'inscrire ?</strong><br/>
-Non. Tu peux t'inscrire au CADP avant d'avoir signé ton contrat d'alternance. C'est même recommandé : les entreprises préfèrent recruter des candidats déjà acceptés en formation. On t'accompagne dans ta recherche d'entreprise dès que ta candidature est validée.</p>
+Non. Tu peux candidater avant d'avoir signé ton contrat. C'est même recommandé : les entreprises préfèrent recruter des candidats déjà acceptés en formation. On t'aide dans ta recherche dès que ta candidature est validée.</p>
 
-<p><strong>Peut-on s'inscrire sans passer par Parcoursup ?</strong><br/>
-Oui. L'inscription au CADP se fait directement via notre site, sans passer par Parcoursup. Le processus d'admission du CADP est indépendant de la plateforme Parcoursup.</p>
+<p><strong>Parcoursup ou candidature directe ?</strong><br/>
+Les deux se complètent. Les BTS du CADP sont sur Parcoursup ; la candidature sur cadp.pro te permet d'être recontacté plus vite et de commencer ta recherche d'entreprise sans attendre.</p>
 
-<p><strong>Y a-t-il un concours ou un examen d'entrée ?</strong><br/>
-Non. L'admission se fait sur entretien de motivation. On évalue ton projet, ta motivation et ta capacité à suivre la formation. Ce n'est pas un concours — c'est une discussion.</p>
-
-<p><strong>J'hésite entre plusieurs formations, comment choisir ?</strong><br/>
-Fais le <a href="/orientation">test d'orientation</a> sur cadp.pro/orientation. En quelques minutes, il analyse ton profil et te recommande les formations qui te correspondent. Tu peux aussi candidater à plusieurs formations en même temps — on t'aide à affiner pendant l'entretien.</p>
-
-<p><strong>Est-ce que les inscriptions sont encore ouvertes ?</strong><br/>
-Oui, les inscriptions pour la rentrée de septembre 2026 sont ouvertes. Mais les places sont limitées à 12 par promo et par formation — quand c'est complet, c'est complet. Notre conseil : candidate maintenant.</p>
+<p><strong>Y a-t-il un concours d'entrée ?</strong><br/>
+Non. L'admission se fait sur entretien de motivation.</p>
 
 <p><strong>J'ai plus de 29 ans, je peux m'inscrire ?</strong><br/>
-En apprentissage, pour les BTS comme pour le TP ADVF, la limite d'âge est de 29 ans révolus. Cependant, il existe des exceptions (travailleur handicapé, création d'entreprise, etc.). Contacte-nous au 04 75 00 34 56 pour qu'on étudie ta situation.</p>
+En apprentissage, la limite est de 29 ans révolus, avec des exceptions (travailleur handicapé, création d'entreprise, etc.). Appelle-nous au 04 75 00 34 56 pour qu'on étudie ta situation.</p>
 `,
   },
   {
     slug: "bts-mco-ou-bts-ndrc-comment-choisir",
     title: "BTS MCO ou BTS NDRC : comment choisir ?",
-    metaTitle: "BTS MCO ou BTS NDRC : comment choisir ? | CADP Pierrelatte",
+    metaTitle: "BTS MCO ou BTS NDRC : comment choisir ?",
     metaDescription: "MCO ou NDRC ? Deux BTS commerciaux, deux métiers différents. On t'explique les vraies différences pour faire le bon choix en alternance.",
     category: "orientation",
     date: "Avril 2026",
@@ -322,7 +295,7 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
   {
     slug: "combien-coute-un-alternant-entreprise",
     title: "Combien coûte un alternant à une entreprise en 2026 ?",
-    metaTitle: "Combien coûte un alternant à une entreprise en 2026 ? | CADP",
+    metaTitle: "Combien coûte un alternant à une entreprise en 2026 ?",
     metaDescription: "Salaire, charges, aides : le vrai coût d'un alternant en BTS pour une PME en 2026. Simulation chiffrée et décryptage du décret de mars 2026.",
     category: "entreprise",
     date: "Avril 2026",
@@ -497,8 +470,8 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
   },
   {
     slug: "alternance-valorisation-tuteur",
-    title: "Recruter un alternant, c'est faire grandir votre tuteur",
-    metaTitle: "Recruter un alternant, c'est faire grandir votre tuteur | CADP",
+    title: "Recruter un alternant fait grandir votre tuteur",
+    metaTitle: "Recruter un alternant fait grandir votre tuteur",
     metaDescription:
       "On parle toujours du jeune qu'on forme. Rarement du tuteur qui grandit. C'est pourtant l'un des meilleurs leviers RH que l'alternance offre aux PME.",
     category: "entreprise",
@@ -563,8 +536,8 @@ Campus Alternance Drôme Provence</em></p>
   },
   {
     slug: "alternance-pre-recrutement-periode-essai",
-    title: "L'alternance, ou le seul recrutement avec deux ans d'essai",
-    metaTitle: "L'alternance, ou le seul recrutement avec deux ans d'essai | CADP",
+    title: "L'alternance, un recrutement avec deux ans d'essai",
+    metaTitle: "L'alternance, un recrutement avec deux ans d'essai",
     metaDescription:
       "Période probatoire de 45 jours, deux ans d'observation, sortie sereine ou CDI naturel : pourquoi l'alternance est le seul cadre légal de pré-recrutement long.",
     category: "entreprise",
@@ -633,8 +606,8 @@ Campus Alternance Drôme Provence</em></p>
   },
   {
     slug: "trouver-alternance-drome-ardeche-guide",
-    title: "Trouver une alternance en Drôme-Ardèche : le guide complet 2026",
-    metaTitle: "Trouver une alternance en Drôme-Ardèche : le guide complet 2026 | CADP",
+    title: "Trouver une alternance en Drôme-Ardèche : le guide",
+    metaTitle: "Trouver une alternance en Drôme-Ardèche : le guide",
     metaDescription: "Tu cherches une alternance en Drôme ou Ardèche ? Secteurs qui recrutent, conseils CV, erreurs à éviter, calendrier. Le guide pratique du CADP.",
     category: "alternance",
     date: "Mai 2026",
@@ -704,7 +677,7 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
   {
     slug: "bts-gpme-alternance-guide",
     title: "BTS GPME en alternance : le couteau suisse des PME",
-    metaTitle: "BTS GPME en alternance : le couteau suisse des PME | CADP Pierrelatte",
+    metaTitle: "BTS GPME en alternance : le couteau suisse des PME",
     metaDescription: "Tout savoir sur le BTS GPME en alternance : compétences, débouchés, salaire, pourquoi c'est le BTS idéal pour les PME de Drôme-Ardèche. Guide complet CADP.",
     category: "orientation",
     date: "Avril 2026",
@@ -778,7 +751,7 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
   {
     slug: "bts-cg-alternance-guide",
     title: "BTS Comptabilité et Gestion en alternance : bien plus que des chiffres",
-    metaTitle: "BTS CG en alternance : bien plus que des chiffres | CADP Pierrelatte",
+    metaTitle: "BTS CG en alternance : bien plus que des chiffres",
     metaDescription: "Tout savoir sur le BTS CG en alternance : comptabilité, fiscalité, paie, débouchés en cabinet et entreprise. Le guide complet du CADP Pierrelatte.",
     category: "orientation",
     date: "Avril 2026",
@@ -864,7 +837,7 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
   {
     slug: "bts-mos-alternance-securite-pierrelatte",
     title: "BTS MOS en alternance à Pierrelatte : la sécurité, un secteur qui ne connaît pas le chômage",
-    metaTitle: "BTS MOS en alternance à Pierrelatte : sécurité et Tricastin | CADP",
+    metaTitle: "BTS MOS en alternance : sécurité et Tricastin",
     metaDescription: "BTS MOS en alternance à Pierrelatte, au cœur du Tricastin. Management de la sécurité, débouchés nucléaire et industrie, salaires. Guide complet CADP.",
     category: "orientation",
     date: "Avril 2026",
@@ -948,84 +921,6 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 <p><strong>L'insertion directe</strong> — C'est le choix majoritaire. Les entreprises de sécurité recrutent activement et les postes d'encadrement sont accessibles dès l'obtention du diplôme.</p>
 
 <p><strong>La poursuite d'études</strong> — Licence professionnelle en sécurité, bachelor management de la sécurité, ou passerelle vers les métiers de la défense et de la protection civile.</p>
-`,
-  },
-  {
-    slug: "bts-gtla-transport-logistique-alternance",
-    title: "BTS GTLA en alternance : le transport-logistique recrute et ne s'arrête jamais",
-    metaTitle: "BTS GTLA en alternance : transport-logistique, un secteur qui recrute | CADP",
-    metaDescription: "1,8 million d'emplois, une croissance continue. Le BTS GTLA forme les cadres du transport et de la logistique. Ouverture au CADP Pierrelatte rentrée 2027.",
-    category: "orientation",
-    date: "Avril 2026",
-    dateISO: "2026-04-05",
-    excerpt: "1,8 million d'emplois en France, une croissance continue, et pas assez de cadres formés. Le BTS GTLA répond à ce besoin — et au CADP, on prépare son ouverture pour 2027.",
-    cta: "candidat",
-    content: `
-<p>Chaque produit que tu achètes, chaque colis que tu reçois, chaque pièce qui arrive dans une usine — quelqu'un a organisé son transport. Le secteur transport-logistique, c'est 1,8 million d'emplois en France, une croissance continue, et un problème récurrent : pas assez de cadres formés. Le BTS GTLA (Gestion des Transports et Logistique Associée) répond exactement à ce besoin.</p>
-
-<p>Et au CADP, on prépare son ouverture pour la rentrée 2027.</p>
-
-<h2>Un métier que l'IA ne remplacera pas</h2>
-
-<p>Les entrepôts se robotisent, les camions se digitalisent, les flux se complexifient — mais il faut toujours quelqu'un pour piloter tout ça. Le gestionnaire transport-logistique est l'humain au centre du système : il coordonne les transporteurs, gère les imprévus (retard, grève, panne, blocage douanier), optimise les coûts et les délais, et manage les équipes.</p>
-
-<p>C'est un métier où tu ne t'ennuies jamais. Un lundi, tu gères une urgence de livraison pour un client industriel. Un mardi, tu négocies un tarif avec un transporteur. Un mercredi, tu analyses les indicateurs de performance de la semaine. Un jeudi, tu planifies les expéditions du mois suivant.</p>
-
-<h2>Pourquoi la vallée du Rhône est le bon endroit</h2>
-
-<p>Pierrelatte est situé sur l'un des axes logistiques majeurs d'Europe : le corridor rhodanien, qui relie Lyon à Marseille. Dans un rayon de 50 km autour du campus, tu trouves :</p>
-
-<p>Des <strong>plateformes logistiques</strong> de grande envergure à Montélimar, Valence, Orange et Bollène — avec des acteurs comme Amazon, GLS, Chronopost, DB Schenker qui recrutent en permanence.</p>
-
-<p>Des <strong>transporteurs routiers</strong> régionaux qui cherchent des exploitants capables de gérer les plannings, les tournées et la relation client.</p>
-
-<p>Le <strong>site nucléaire du Tricastin</strong> et ses sous-traitants, qui ont des besoins spécifiques en logistique réglementée et transport de matières sensibles.</p>
-
-<p>Le <strong>port de Marseille-Fos</strong> à 2 heures, qui ouvre les perspectives du transport maritime et du transit international.</p>
-
-<p>Des <strong>entreprises agroalimentaires et industrielles</strong> de la Drôme provençale et de l'Ardèche qui expédient partout en France et en Europe.</p>
-
-<h2>Ce que le BTS GTLA t'apporte concrètement</h2>
-
-<p>Au-delà du diplôme (qui est un Bac+2 reconnu par l'État), le BTS GTLA te donne deux atouts rares :</p>
-
-<p><strong>L'attestation de capacité professionnelle de transport de marchandises par route.</strong> C'est le sésame pour créer ou diriger une entreprise de transport. Normalement, il faut passer un examen spécifique pour l'obtenir. Avec le BTS GTLA, tu l'as par équivalence. C'est un des seuls BTS qui ouvre directement la porte à l'entrepreneuriat.</p>
-
-<p><strong>L'attestation de capacité de commissionnaire de transport.</strong> Tu peux devenir organisateur de transport — le métier qui consiste à acheter du transport pour le revendre à des clients qui ont des marchandises à expédier. C'est un métier à forte valeur ajoutée.</p>
-
-<h2>Le profil idéal</h2>
-
-<p>Le BTS GTLA n'est pas réservé aux passionnés de camions. Il est fait pour toi si :</p>
-
-<ul>
-<li>Tu aimes organiser, planifier, coordonner.</li>
-<li>Tu es à l'aise avec les chiffres (coûts, marges, indicateurs) sans être un matheux.</li>
-<li>Tu as un bon niveau d'anglais (le transport international, c'est en anglais).</li>
-<li>Tu aimes résoudre des problèmes concrets sous pression.</li>
-<li>Tu es curieux du monde et de la géographie économique.</li>
-</ul>
-
-<p>Le BTS GTLA est accessible après un bac général, un bac STMG, ou un bac pro transport-logistique. Les profils en reconversion sont aussi les bienvenus.</p>
-
-<h2>Pourquoi au CADP ?</h2>
-
-<p><strong>Des promos de 12 étudiants.</strong> Le transport-logistique, ça s'apprend en résolvant des cas concrets. En petit groupe, chaque étudiant bénéficie d'un accompagnement individualisé.</p>
-
-<p><strong>Un réseau d'entreprises locales.</strong> Laurent Aubret, co-directeur du CADP, développe le réseau d'entreprises partenaires sur les 4 départements couverts (Drôme, Ardèche, Vaucluse, Gard). On te met en relation directe avec les transporteurs et plateformes logistiques qui recrutent.</p>
-
-<p><strong>L'alternance dès le premier jour.</strong> 3 jours en entreprise, 2 à 3 jours au campus. Tu apprends en gérant de vrais flux, pas des exercices théoriques.</p>
-
-<h2>Et après ?</h2>
-
-<p><strong>Insertion directe</strong> — Le marché recrute massivement. Exploitant transport, affréteur, gestionnaire de stocks, coordinateur logistique : les postes sont disponibles et les salaires progressent vite (24 000 à 28 000\u00a0€ en début de carrière, 35 000 à 45 000\u00a0€ avec expérience).</p>
-
-<p><strong>Poursuite d'études</strong> — Licence pro Logistique et Pilotage des Flux, Bachelor Responsable Transport, école de commerce en admission parallèle.</p>
-
-<p><strong>Création d'entreprise</strong> — Grâce aux attestations de capacité obtenues par équivalence avec le BTS.</p>
-
-<h2>Pré-inscriptions ouvertes</h2>
-
-<p>Le BTS GTLA ouvrira au CADP à la rentrée 2027. Les pré-inscriptions sont déjà ouvertes — et les premières places attribuées seront les mieux accompagnées dans la recherche d'entreprise.</p>
 `,
   },
 ];

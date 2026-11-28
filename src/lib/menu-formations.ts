@@ -18,7 +18,7 @@ const MENU = [
   { slug: "bts-mos", label: "BTS MOS", domaine: "Sécurité" },
   { slug: "bachelor-rqse", label: "Bachelor RQSE", domaine: "Qualité, sécurité, environnement · Bac+3" },
   { slug: "tp-advf", label: "TP ADVF", domaine: "Aide à la personne" },
-  { slug: "bts-gtla", label: "BTS GTLA", domaine: "Transport et logistique" },
+  { slug: "bts-amrh", label: "BTS AMRH", domaine: "Administration et ressources humaines" },
 ];
 
 /**

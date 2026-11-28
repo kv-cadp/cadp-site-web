@@ -6,7 +6,7 @@ import Button from "@/components/ui/Button";
 export const metadata = createPageMetadata({
   title: "Qui sommes-nous — L'équipe du CADP",
   description:
-    "Découvrez l'équipe du CADP à Pierrelatte : direction, formateurs, valeurs. Un campus à taille humaine fondé en 2024 pour proposer une alternance de qualité en Drôme-Ardèche.",
+    "L'équipe du CADP à Pierrelatte : direction, formateurs et valeurs d'un campus à taille humaine, fondé en 2024 pour l'alternance en Drôme-Ardèche.",
   path: "/equipe",
 });
 

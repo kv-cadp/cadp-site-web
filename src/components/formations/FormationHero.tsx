@@ -1,4 +1,3 @@
-import Badge from "@/components/ui/Badge";
 import FormationHeroActions from "@/components/formations/FormationHeroActions";
 import NewTabHint from "@/components/ui/NewTabHint";
 import { candidatureUrl } from "@/lib/inscription";
@@ -20,12 +19,12 @@ export default function FormationHero({ formation }: FormationHeroProps) {
   return (
     <section id="formation-hero" className="bg-navy-deep py-20 md:py-28">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-        <Badge variant="gold-dark" className="mb-6 text-sm">
-          {formation.code}
-        </Badge>
-        <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight">
-          {formation.heroTitle}
+        <h1 className="text-gold font-semibold text-sm uppercase tracking-widest mb-6">
+          {formation.seoH1 ?? `BTS ${formation.code} en alternance à Pierrelatte`}
         </h1>
+        <p className="font-serif text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight">
+          {formation.heroTitle}
+        </p>
         <p className="text-cream/80 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-8">
           {formation.heroSubtitle}
         </p>

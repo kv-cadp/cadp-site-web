@@ -4,7 +4,7 @@ import { formations } from "@/data/formations";
  * Formations ouvertes cette année (source unique du nombre affiché).
  *
  * Lue par la grille de l'accueil et le chiffre clé « formations ». Le
- * Bachelor RQSE a sa page dédiée, hors `formations`. Le BTS GTLA, qui ouvre
+ * Bachelor RQSE a sa page dédiée, hors `formations`. Le BTS AMRH, qui ouvre
  * à la rentrée 2027, n'y figure pas encore (voir data/rentree.ts).
  */
 export interface CatalogueCard {

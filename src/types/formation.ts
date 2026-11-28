@@ -68,6 +68,9 @@ export interface Formation {
   code: string;
   fullName: string;
   shortName: string;
+  /** Titre H1 de la fiche (mots-clés). Par défaut : « BTS {code} en alternance à Pierrelatte ». */
+  seoH1?: string;
+  /** Accroche affichée en grand sous le H1 */
   heroTitle: string;
   heroSubtitle: string;
   shortDescription: string;

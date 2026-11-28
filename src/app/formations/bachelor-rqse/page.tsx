@@ -1,6 +1,5 @@
 import { createPageMetadata } from "@/lib/metadata";
 import { JsonLd, generateFAQJsonLd } from "@/lib/structured-data";
-import Badge from "@/components/ui/Badge";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Accordion from "@/components/ui/Accordion";
 import GratuiteBlock from "@/components/formations/GratuiteBlock";
@@ -14,7 +13,7 @@ import { RENTREE } from "@/data/rentree";
 export const metadata = createPageMetadata({
   title: "Bachelor RQSE en alternance à Pierrelatte",
   description:
-    "Prépare ton Bachelor Responsable Qualité Sécurité Environnement (RQSE) en alternance au CADP à Pierrelatte. Bac+3 en 12 mois : conformité, audits ISO, prévention des risques. Promos de 12, secteur en tension.",
+    "Bachelor RQSE en alternance au CADP à Pierrelatte : Bac+3 en 12 mois après un Bac+2, ou parcours en 3 ans après un BTS. Audits ISO, prévention des risques.",
   path: "/formations/bachelor-rqse",
 });
 
@@ -217,12 +216,12 @@ export default function BachelorRQSEPage() {
       {/* HERO */}
       <section id="formation-hero" className="bg-navy-deep py-20 md:py-28">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <Badge variant="gold-dark" className="mb-6 text-sm">
-            Bachelor RQSE
-          </Badge>
-          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight">
-            {heroTitle}
+          <h1 className="text-gold font-semibold text-sm uppercase tracking-widest mb-6">
+            Bachelor RQSE en alternance à Pierrelatte
           </h1>
+          <p className="font-serif text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight">
+            {heroTitle}
+          </p>
           <p className="text-cream/80 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-8">
             {heroSubtitle}
           </p>

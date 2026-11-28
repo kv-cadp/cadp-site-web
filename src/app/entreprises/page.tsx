@@ -6,7 +6,7 @@ import CTADating from "@/components/dating/CTADating";
 export const metadata = createPageMetadata({
   title: "Recrutez un alternant au CADP | Entreprises",
   description:
-    "Recrutez un alternant en BTS ou TP ADVF au CADP à Pierrelatte. Aide jusqu'à 5 000\u00a0€, formation financée par l'OPCO, promos de 12 étudiants. PME de Drôme, Ardèche, Vaucluse, Gard.",
+    "Recrutez un alternant en BTS, Bachelor ou TP ADVF au CADP à Pierrelatte. Aide jusqu'à 5 000\u00a0€, formation financée par l'OPCO. Drôme, Ardèche, Vaucluse, Gard.",
   path: "/entreprises",
 });
 

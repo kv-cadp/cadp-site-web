@@ -963,6 +963,7 @@ export const formations: Formation[] = [
     code: "ADVF",
     fullName: "Titre Professionnel Assistant de vie aux familles",
     shortName: "TP ADVF",
+    seoH1: "TP ADVF en alternance à Pierrelatte et Guilherand-Granges",
     heroTitle: "Prendre soin des autres. Le plus beau des métiers.",
     heroSubtitle:
       "Le TP ADVF vous forme à l'accompagnement des personnes âgées, des personnes en situation de handicap et des familles au quotidien. Un métier humain, concret et essentiel.",
@@ -1147,7 +1148,7 @@ export const formations: Formation[] = [
           "Oui. Le TP ADVF est un titre professionnel du Ministère du Travail (code TP-00391), inscrit au RNCP (niveau 3). À Pierrelatte comme à Guilherand-Granges, vous le préparez en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr).",
       },
     ],
-    metaTitle: "TP ADVF en alternance à Pierrelatte et Guilherand-Granges",
+    metaTitle: "ADVF en alternance, Pierrelatte et Guilherand-Granges",
     metaDescription:
       "Titre Professionnel ADVF en 12 mois, en apprentissage, à Pierrelatte (Drôme) et Guilherand-Granges (Ardèche). Aucun diplôme exigé, formation gratuite.",
     definition:

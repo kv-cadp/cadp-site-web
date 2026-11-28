@@ -3,9 +3,9 @@ import { JsonLd, generateWebApplicationJsonLd } from "@/lib/structured-data";
 import OrientationQuiz from "./OrientationQuiz";
 
 export const metadata = createPageMetadata({
-  title: "Test d'orientation gratuit — Quelle formation en alternance est faite pour toi ?",
+  title: "Test d'orientation gratuit : quel BTS pour toi ?",
   description:
-    "Découvre en quelques minutes quelle formation en alternance correspond à ton profil grâce à notre test RIASEC gratuit. Résultats personnalisés. Campus Alternance Drôme Provence, Pierrelatte.",
+    "Test RIASEC gratuit : découvre en quelques minutes quelle formation en alternance du CADP à Pierrelatte correspond à ton profil.",
   path: "/orientation",
 });
 

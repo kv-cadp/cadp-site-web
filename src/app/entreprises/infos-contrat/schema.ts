@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { PHONE_FR_REGEX, SIRET_REGEX } from "@/lib/validation";
 
-// Ajouter "BTS GTLA" pour la rentrée 2027
+// Ajouter "BTS AMRH" pour la rentrée 2027
 export const FORMATIONS_CONTRAT = [
   "BTS MCO",
   "BTS NDRC",
