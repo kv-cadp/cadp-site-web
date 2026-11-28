@@ -25,7 +25,7 @@ Zone de recrutement des entreprises partenaires : Drôme, Ardèche, Vaucluse, Ga
 - [Parents](https://cadp.pro/parents) : coût, salaire de l'apprenti, mineurs
 - [Handicap](https://cadp.pro/handicap) : apprentissage sans limite d'âge avec une RQTH, parcours aménagé, référent handicap Laurent Aubret
 - [Reconversion](https://cadp.pro/reconversion) : se former en alternance à l'âge adulte
-- [Test d'orientation](https://cadp.pro/orientation)
+- [Aide au choix](https://cadp.pro/orientation) : 12 situations de travail réelles pour trouver sa formation
 
 ## Entreprises
 

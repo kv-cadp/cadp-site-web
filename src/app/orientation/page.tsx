@@ -1,11 +1,11 @@
 import { createPageMetadata } from "@/lib/metadata";
 import { JsonLd, generateWebApplicationJsonLd } from "@/lib/structured-data";
-import OrientationQuiz from "./OrientationQuiz";
+import AideAuChoix from "./AideAuChoix";
 
 export const metadata = createPageMetadata({
-  title: "Test d'orientation gratuit : quel BTS pour toi ?",
+  title: "Aide au choix : quel métier en alternance pour toi ?",
   description:
-    "Test RIASEC gratuit : découvre en quelques minutes quelle formation en alternance du CADP à Pierrelatte correspond à ton profil.",
+    "12 situations de travail réelles pour trouver ta formation en alternance au CADP à Pierrelatte, du CAP au Bac+3. Gratuit, 3 minutes, sans inscription.",
   path: "/orientation",
 });
 
@@ -14,12 +14,12 @@ export default function OrientationPage() {
     <>
       <JsonLd
         data={generateWebApplicationJsonLd(
-          "Test d'orientation RIASEC — CADP",
-          "Test d'orientation gratuit basé sur le profil RIASEC pour découvrir quelle formation en alternance correspond à votre profil.",
+          "Aide au choix de formation en alternance du CADP",
+          "Douze situations de travail réelles pour découvrir quelles formations en alternance du CADP correspondent à ce qui vous plaît, avec les conditions d'accès et les contraintes de chaque métier.",
           "/orientation"
         )}
       />
-      <OrientationQuiz />
+      <AideAuChoix />
     </>
   );
 }

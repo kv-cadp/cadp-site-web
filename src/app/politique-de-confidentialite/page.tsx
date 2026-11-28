@@ -43,8 +43,8 @@ export default function PolitiqueConfidentialitePage() {
               </div>
 
               <div>
-                <h3 className="font-semibold text-gray-dark mb-1">Questionnaire d&apos;orientation (/orientation)</h3>
-                <p>Données collectées : niveau scolaire, situation actuelle, centres d&apos;intérêt (réponses RIASEC), préférences sectorielles, auto-évaluation de compétences, projet professionnel. Si vous choisissez d&apos;être recontacté(e) : prénom, nom, email, téléphone, ville, commentaire ; votre profil et les formations recommandées par le questionnaire sont joints à votre demande.</p>
+                <h3 className="font-semibold text-gray-dark mb-1">Aide au choix (/orientation)</h3>
+                <p>Réponses demandées : profil (collège, lycée, adulte, parent), diplôme, tranche d&apos;âge, permis, réactions aux situations de travail, date d&apos;entrée souhaitée, situation vis-à-vis d&apos;une entreprise. Ces réponses restent dans votre navigateur et ne sont pas enregistrées, sauf si vous demandez à être rappelé(e) : prénom, nom, email, téléphone, ville, commentaire ; un résumé de vos réponses et les formations retenues sont alors joints à votre demande.</p>
               </div>
 
               <div>
