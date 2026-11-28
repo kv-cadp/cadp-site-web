@@ -68,7 +68,10 @@ export interface CandidatFormation {
   riasec: Partial<Record<string, number>>;
   isCadp: boolean;
   slug?: string; // lien vers fiche formation CADP
+  aVenir?: string; // formation annoncée : mention affichée sur le résultat
 }
+
+const A2027 = "ouverture en avril 2027, sous réserve d'habilitation";
 
 export const candidatFormations: Record<string, CandidatFormation> = {
   // --- CADP ---
@@ -163,6 +166,101 @@ export const candidatFormations: Record<string, CandidatFormation> = {
     slug: "tp-advf",
   },
 
+  amrh: {
+    key: "amrh",
+    name: "BTS AMRH",
+    full: "Administration, Management et Ressources Humaines",
+    niv: "Bac+2",
+    duree: "24 mois",
+    rythme: "Jeudi et vendredi au campus",
+    desc: "Formation administrative et RH : gestion du personnel, recrutement, organisation du travail, appui à la direction. Rentrée 2027.",
+    debouches: ["Assistant(e) RH", "Assistant(e) de direction", "Gestionnaire administratif(ve)", "Chargé(e) de recrutement junior"],
+    tags: ["RH", "Administratif", "Organisation"],
+    prereq: ["bac", "bac2", "bac3plus"],
+    riasec: { C: 4, S: 3, E: 2 },
+    isCadp: true,
+    slug: "bts-amrh",
+  },
+  rqse: {
+    key: "rqse",
+    name: "Bachelor RQSE",
+    full: "Responsable Qualité Sécurité Environnement",
+    niv: "Bac+3",
+    duree: "12 mois",
+    rythme: "Blocs de semaines au campus",
+    desc: "Piloter la qualité, la sécurité et l'environnement d'une entreprise : audits ISO, prévention des risques. En 12 mois après un Bac+2, ou en 3 ans avec un BTS du CADP.",
+    debouches: ["Responsable QSE", "Animateur(trice) qualité", "Chargé(e) de prévention", "Auditeur(trice) interne"],
+    tags: ["Qualité", "Sécurité", "Environnement"],
+    prereq: ["bac2", "bac3plus"],
+    riasec: { C: 4, I: 3, E: 2 },
+    isCadp: true,
+    slug: "bachelor-rqse",
+  },
+  cshcr: {
+    key: "cshcr",
+    name: "CAP CSHCR",
+    full: "Commercialisation et Services en Hôtel-Café-Restaurant",
+    niv: "Niveau 3 (CAP)",
+    duree: "24 mois",
+    rythme: "Rythme précisé à l'inscription",
+    desc: "Formation au service en salle et à l'accueil des clients en hôtel, café et restaurant. Accessible après la 3e.",
+    debouches: ["Serveur(se)", "Employé(e) de restaurant", "Employé(e) de brasserie", "Employé(e) d'étage"],
+    tags: ["Restauration", "Service", "Accueil"],
+    prereq: ["aucun", "cap", "bac", "bac2", "bac3plus"],
+    riasec: { S: 4, R: 3, E: 2 },
+    isCadp: true,
+    slug: "cap-cshcr",
+    aVenir: A2027,
+  },
+  psr: {
+    key: "psr",
+    name: "CAP PSR",
+    full: "Production et Service en Restaurations",
+    niv: "Niveau 3 (CAP)",
+    duree: "24 mois",
+    rythme: "Rythme précisé à l'inscription",
+    desc: "Formation à la production alimentaire et au service en restauration rapide, collective ou cafétéria. Accessible après la 3e.",
+    debouches: ["Agent(e) polyvalent(e) de restauration", "Employé(e) de restauration collective", "Employé(e) de restauration rapide"],
+    tags: ["Cuisine", "Restauration", "Équipe"],
+    prereq: ["aucun", "cap", "bac", "bac2", "bac3plus"],
+    riasec: { R: 4, C: 2, S: 2 },
+    isCadp: true,
+    slug: "cap-psr",
+    aVenir: A2027,
+  },
+  recep: {
+    key: "recep",
+    name: "TP Réceptionniste",
+    full: "Réceptionniste en hôtellerie et hôtellerie de plein air",
+    niv: "Niveau 4 (Bac)",
+    duree: "12 mois",
+    rythme: "Rythme précisé à l'inscription",
+    desc: "Accueillir les clients, gérer les réservations et le séjour, suivre la distribution en ligne et l'e-réputation. Bases d'anglais utiles.",
+    debouches: ["Réceptionniste d'hôtel", "Réceptionniste de camping", "Réceptionniste de village vacances", "Réceptionniste de nuit"],
+    tags: ["Tourisme", "Accueil", "Hôtellerie"],
+    prereq: ["cap", "bac", "bac2", "bac3plus"],
+    riasec: { S: 4, E: 3, C: 3 },
+    isCadp: true,
+    slug: "tp-receptionniste",
+    aVenir: A2027,
+  },
+  asms: {
+    key: "asms",
+    name: "TP ASMS",
+    full: "Agent de Service Médico-Social",
+    niv: "Niveau 3 (CAP)",
+    duree: "12 mois",
+    rythme: "Rythme précisé à l'inscription",
+    desc: "Entretien et bionettoyage des locaux, service hôtelier et accompagnement des résidents en EHPAD ou en établissement médico-social. Aucun diplôme exigé.",
+    debouches: ["Agent(e) de service hôtelier", "Agent(e) de service hospitalier qualifié(e)", "Agent(e) en EHPAD"],
+    tags: ["Médico-social", "Aide", "Établissement"],
+    prereq: ["aucun", "cap", "bac", "bac2", "bac3plus"],
+    riasec: { S: 5, R: 3, C: 1 },
+    isCadp: true,
+    slug: "tp-asms",
+    aVenir: A2027,
+  },
+
   // --- NON-CADP ---
   sio: {
     key: "sio",
@@ -185,7 +283,7 @@ export const candidatFormations: Record<string, CandidatFormation> = {
     niv: "Bac+2",
     duree: "24 mois",
     rythme: "Variable",
-    desc: "Conception de voyages, accueil, promotion touristique. Pour les passionnés de découverte.",
+    desc: "Conception de voyages, accueil, promotion touristique. Au CADP, le TP Réceptionniste ouvre l'hôtellerie dès 2027.",
     debouches: ["Agent de voyage", "Conseiller tourisme", "Chargé de promotion", "Réceptionniste"],
     tags: ["Tourisme", "Voyage", "Accueil"],
     prereq: ["bac", "bac2", "bac3plus"],
@@ -285,10 +383,10 @@ export const secteurs = [
   { value: "pme", label: "PME et gestion d'entreprise", desc: "Administration, comptabilité, polyvalence" },
   { value: "securite", label: "Sécurité et prévention", desc: "Sûreté, protection, gestion des risques" },
   { value: "rh", label: "Ressources humaines", desc: "Recrutement, formation, accompagnement" },
-  { value: "aide", label: "Aide à la personne", desc: "Domicile, enfants, personnes âgées" },
+  { value: "aide", label: "Aide à la personne et médico-social", desc: "Domicile, enfants, personnes âgées, EHPAD" },
   { value: "industrie", label: "Industrie et qualité", desc: "Production, qualité, QHSE" },
   { value: "btp", label: "BTP et Construction", desc: "Bâtiment, travaux publics, immobilier" },
-  { value: "hotellerie", label: "Hôtellerie et Restauration", desc: "Hôtels, restaurants, tourisme" },
+  { value: "hotellerie", label: "Hôtellerie et Restauration", desc: "Hôtels, restaurants, campings, tourisme" },
   { value: "transport", label: "Transport et Logistique", desc: "Transport routier, logistique, supply chain" },
 ];
 
@@ -296,12 +394,12 @@ export const sectMap: Record<string, string[]> = {
   commerce: ["mco", "ndrc"],
   banque: ["ndrc", "banque"],
   pme: ["gpme", "cg"],
-  securite: ["mos"],
-  rh: ["gpme"],
-  aide: ["advf", "aepe", "esf", "sp3s"],
-  industrie: ["mos"],
-  btp: ["gpme", "mos"],
-  hotellerie: ["mco", "ndrc"],
+  securite: ["mos", "rqse"],
+  rh: ["amrh", "gpme"],
+  aide: ["advf", "asms", "aepe", "esf", "sp3s"],
+  industrie: ["rqse", "mos"],
+  btp: ["gpme", "mos", "rqse"],
+  hotellerie: ["cshcr", "psr", "recep", "tourisme"],
   transport: ["gpme", "mos"],
 };
 
@@ -365,15 +463,21 @@ export function calculateScores(
     points.ndrc = (points.ndrc || 0) + 15;
     points.mco = (points.mco || 0) + 10;
     points.banque = (points.banque || 0) + 10;
+    points.recep = (points.recep || 0) + 10;
+    points.cshcr = (points.cshcr || 0) + 5;
   }
   if (compChiffres >= 4) {
     points.cg = (points.cg || 0) + 20;
     points.gpme = (points.gpme || 0) + 10;
+    points.rqse = (points.rqse || 0) + 5;
   }
   if (compOrga >= 4) {
     points.gpme = (points.gpme || 0) + 15;
     points.cg = (points.cg || 0) + 10;
     points.mos = (points.mos || 0) + 10;
+    points.amrh = (points.amrh || 0) + 10;
+    points.rqse = (points.rqse || 0) + 10;
+    points.psr = (points.psr || 0) + 5;
   }
   if (compEcoute >= 4) {
     points.advf = (points.advf || 0) + 20;
@@ -381,6 +485,9 @@ export function calculateScores(
     points.aepe = (points.aepe || 0) + 15;
     points.esf = (points.esf || 0) + 10;
     points.sp3s = (points.sp3s || 0) + 10;
+    points.asms = (points.asms || 0) + 15;
+    points.cshcr = (points.cshcr || 0) + 10;
+    points.amrh = (points.amrh || 0) + 5;
   }
 
   // 5. Duration bonus
@@ -392,6 +499,11 @@ export function calculateScores(
     Object.keys(candidatFormations).forEach((k) => {
       if (candidatFormations[k].duree === "24 mois") points[k] += 10;
     });
+  } else if (duree === "36") {
+    // Parcours Qualité : un BTS du CADP puis le Bachelor RQSE
+    ["gpme", "ndrc", "mco", "cg", "mos", "amrh", "rqse"].forEach((k) => {
+      points[k] += 10;
+    });
   }
 
   // 6. Priority bonus
@@ -399,6 +511,9 @@ export function calculateScores(
     points.ndrc = (points.ndrc || 0) + 8;
     points.advf = (points.advf || 0) + 8;
     points.mos = (points.mos || 0) + 8;
+    points.asms = (points.asms || 0) + 8;
+    points.cshcr = (points.cshcr || 0) + 8;
+    points.psr = (points.psr || 0) + 5;
   } else if (priorite === "salaire") {
     points.ndrc = (points.ndrc || 0) + 8;
     points.cg = (points.cg || 0) + 5;
@@ -406,6 +521,7 @@ export function calculateScores(
   } else if (priorite === "polyvalence") {
     points.gpme = (points.gpme || 0) + 12;
     points.mco = (points.mco || 0) + 8;
+    points.amrh = (points.amrh || 0) + 8;
   }
 
   // Build sorted results, CADP first at equal score

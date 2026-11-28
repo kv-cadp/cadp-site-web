@@ -13,7 +13,10 @@ export interface EntrepriseFormation {
   dm: number;
   desc: string;
   missions: string[];
+  aVenir?: string; // formation annoncée : mention affichée sur le résultat
 }
+
+const A2027 = "ouverture en avril 2027, sous réserve d'habilitation";
 
 export const entrepriseFormations: Record<string, EntrepriseFormation> = {
   gpme: {
@@ -58,17 +61,51 @@ export const entrepriseFormations: Record<string, EntrepriseFormation> = {
     desc: "Profil pilote QSE. Conformité réglementaire, audits ISO, prévention des risques, performance d'une organisation.",
     missions: ["Conduire la veille réglementaire et normative", "Préparer et mener les audits internes et externes", "Déployer et faire vivre le système de management QSE", "Cartographier et piloter les risques (DUERP)", "Construire les indicateurs et tableaux de bord"],
   },
+  amrh: {
+    key: "amrh", name: "BTS AMRH", full: "Administration, Management et Ressources Humaines", niveau: "Bac+2", nc: 5,
+    duree: "24 mois", dm: 24,
+    desc: "Profil administratif et RH, rentrée 2027. Gestion du personnel, recrutement, organisation du travail, appui à la direction. Au campus le jeudi et le vendredi.",
+    missions: ["Gérer l'administration du personnel (contrats, absences, dossiers)", "Préparer les éléments de paie", "Participer au recrutement et à l'intégration", "Organiser les plannings et la vie du service", "Assister la direction dans le suivi des projets"],
+  },
+  cshcr: {
+    key: "cshcr", name: "CAP CSHCR", full: "Commercialisation et Services en Hôtel-Café-Restaurant", niveau: "Niveau 3 (CAP)", nc: 3,
+    duree: "24 mois", dm: 24,
+    desc: "Profil service en salle et accueil, accessible dès la sortie de 3e. Pour les hôtels, cafés, brasseries et restaurants.",
+    missions: ["Accueillir et installer les clients", "Prendre les commandes et conseiller", "Assurer le service en salle et au bar", "Préparer la salle et les mises en place", "Encaisser et entretenir les espaces"],
+    aVenir: A2027,
+  },
+  psr: {
+    key: "psr", name: "CAP PSR", full: "Production et Service en Restaurations", niveau: "Niveau 3 (CAP)", nc: 3,
+    duree: "24 mois", dm: 24,
+    desc: "Profil polyvalent de restauration rapide, collective ou cafétéria, accessible dès la sortie de 3e.",
+    missions: ["Préparer les produits et les plats simples", "Assembler et dresser les préparations", "Servir et vendre au comptoir ou en self", "Appliquer les règles d'hygiène et de sécurité", "Entretenir les locaux et le matériel"],
+    aVenir: A2027,
+  },
+  recep: {
+    key: "recep", name: "TP Réceptionniste", full: "Réceptionniste en hôtellerie et hôtellerie de plein air", niveau: "Niveau 4 (Bac)", nc: 4,
+    duree: "12 mois", dm: 12,
+    desc: "Profil accueil et réservations pour les hôtels, campings et villages vacances. Bases d'anglais.",
+    missions: ["Accueillir les clients à l'arrivée et au départ", "Gérer les réservations et le planning des chambres ou emplacements", "Suivre le séjour et traiter les demandes", "Mettre à jour la distribution en ligne", "Suivre les avis clients et l'e-réputation"],
+    aVenir: A2027,
+  },
+  asms: {
+    key: "asms", name: "TP ASMS", full: "Agent de Service Médico-Social", niveau: "Niveau 3 (CAP)", nc: 3,
+    duree: "12 mois", dm: 12,
+    desc: "Profil service hôtelier en EHPAD ou en établissement médico-social. Aucun diplôme exigé.",
+    missions: ["Assurer le nettoyage et le bionettoyage des locaux", "Distribuer les repas et entretenir le linge", "Accompagner les résidents dans les gestes du quotidien", "Appliquer les protocoles d'hygiène", "Transmettre les informations à l'équipe soignante"],
+    aVenir: A2027,
+  },
 };
 
 export const entrepriseSecteurs = [
   { value: "commerce", label: "Commerce et Distribution", desc: "Magasins, grandes surfaces, boutiques, e-commerce" },
-  { value: "medical", label: "Médical et Services à la personne", desc: "Aide à domicile, EHPAD, structures de soins" },
+  { value: "medical", label: "Médical et médico-social", desc: "EHPAD, établissements pour personnes handicapées, structures de soins" },
   { value: "banque", label: "Banque et Assurance", desc: "Agences bancaires, courtage, mutuelles" },
   { value: "services", label: "Services aux particuliers", desc: "Aide à domicile, garde d'enfants, ménage" },
   { value: "pme", label: "PME et Gestion", desc: "Administration, comptabilité, polyvalence" },
   { value: "industrie", label: "Industrie et Qualité", desc: "Production, qualité, QHSE, sécurité" },
   { value: "btp", label: "BTP et Construction", desc: "Bâtiment, travaux publics, immobilier" },
-  { value: "hotellerie", label: "Hôtellerie et Restauration", desc: "Hôtels, restaurants, tourisme, événementiel" },
+  { value: "hotellerie", label: "Hôtellerie, restauration, tourisme", desc: "Hôtels, restaurants, campings, villages vacances" },
   { value: "transport", label: "Transport et Logistique", desc: "Transport routier, logistique, supply chain" },
   { value: "agri", label: "Agriculture et Agroalimentaire", desc: "Exploitations, coopératives, IAA" },
 ];
@@ -94,6 +131,10 @@ export const missionSpecifiques = [
   { value: "banque_conseil", label: "Conseil bancaire ou assurance", desc: "Produits financiers, crédit, patrimoine" },
   { value: "qhse", label: "Qualité, Sécurité, Environnement", desc: "Conformité, prévention, audits, QHSE" },
   { value: "rh_dev", label: "Développement RH et formation", desc: "GPEC, plan de formation, entretiens pro, QVT" },
+  { value: "service_salle", label: "Service en salle et au bar", desc: "Accueil des clients, commandes, service" },
+  { value: "cuisine", label: "Production en restauration", desc: "Préparations simples, restauration rapide ou collective" },
+  { value: "reception", label: "Réception et réservations", desc: "Hôtel, camping, accueil des clients en séjour" },
+  { value: "service_etab", label: "Service hôtelier en établissement de soins", desc: "Bionettoyage, repas, linge, aide aux résidents" },
 ];
 
 // ============================================================
@@ -113,13 +154,13 @@ export function calculateEntrepriseScores(
 
   // 1. Secteur
   if (secteur === "commerce") { points.mco += 40; points.ndrc += 25; }
-  else if (secteur === "medical") { points.advf += 50; }
+  else if (secteur === "medical") { points.asms += 50; points.advf += 30; }
   else if (secteur === "banque") { points.ndrc += 10; }
   else if (secteur === "services") { points.advf += 50; points.mos += 15; }
   else if (secteur === "pme") { points.gpme += 45; points.cg += 25; }
   else if (secteur === "industrie") { points.rqse += 20; points.mos += 30; points.gpme += 15; }
   else if (secteur === "btp") { points.rqse += 10; points.gpme += 30; points.mos += 20; }
-  else if (secteur === "hotellerie") { points.mco += 40; points.ndrc += 20; }
+  else if (secteur === "hotellerie") { points.cshcr += 40; points.psr += 35; points.recep += 35; points.mco += 10; }
   else if (secteur === "transport") { points.gpme += 25; points.mos += 25; }
   else if (secteur === "agri") { points.gpme += 35; points.cg += 20; }
 
@@ -134,23 +175,31 @@ export function calculateEntrepriseScores(
 
   // 3. Missions administratives
   missionsAdmin.forEach((v) => {
-    if (v === "accueil") { points.gpme += 25; }
-    else if (v === "secretariat") { points.gpme += 30; }
+    if (v === "accueil") { points.gpme += 25; points.recep += 15; }
+    else if (v === "secretariat") { points.gpme += 30; points.amrh += 15; }
     else if (v === "compta") { points.cg += 50; points.gpme += 15; }
-    else if (v === "rh") { points.gpme += 25; }
+    else if (v === "rh") { points.amrh += 40; points.gpme += 15; }
     else if (v === "stock") { points.mco += 20; }
   });
 
   // 4. Missions spécifiques
   missionsSpec.forEach((v) => {
-    if (v === "aide_personne") points.advf += 55;
+    if (v === "aide_personne") { points.advf += 55; points.asms += 25; }
     else if (v === "qhse") { points.rqse += 55; points.mos += 10; }
-    else if (v === "rh_dev") { points.gpme += 5; }
+    else if (v === "rh_dev") { points.amrh += 35; points.gpme += 5; }
+    else if (v === "service_salle") { points.cshcr += 55; }
+    else if (v === "cuisine") { points.psr += 55; }
+    else if (v === "reception") { points.recep += 55; }
+    else if (v === "service_etab") { points.asms += 55; }
   });
 
   // 5. Niveaux
   niveaux.forEach((v) => {
-    if (v === "tp") { points.advf += 20; }
+    if (v === "tp") {
+      Object.keys(entrepriseFormations).forEach((k) => {
+        if (entrepriseFormations[k].nc <= 4) points[k] += 20;
+      });
+    }
     else if (v === "bts") {
       Object.keys(entrepriseFormations).forEach((k) => {
         if (entrepriseFormations[k].nc === 5) points[k] += 12;
@@ -171,12 +220,13 @@ export function calculateEntrepriseScores(
     .sort((a, b) => b.points - a.points);
 }
 
-// Aide employeur
+// Aide employeur : barème du décret n° 2026-168 du 6 mars 2026 (aide unique jusqu'au niveau 4,
+// aide exceptionnelle au-delà), 6 000 € pour un apprenti reconnu travailleur handicapé.
 export function getAide(nc: number, effectif: string, rqth: boolean): number {
   if (rqth) return 6000;
   const grand = effectif === "250+";
   if (!grand) {
-    if (nc <= 4) return 6000;
+    if (nc <= 4) return 5000;
     if (nc === 5) return 4500;
     return 2000;
   } else {
@@ -195,6 +245,7 @@ export function simulateCost(age: number, formationType: string, effectif: strin
   const duree = parseInt(dureeStr);
   let nc: number;
   if (type === "tp") nc = 4;
+  else if (type === "cap") nc = 3;
   else if (type === "bts") nc = 5;
   else nc = 6;
 
@@ -213,7 +264,7 @@ export function simulateCost(age: number, formationType: string, effectif: strin
 
   const aide = getAide(nc, effectif, rqth);
   const chTaux = (effectif === "250+" || effectif === "50-249") ? 0.077 : 0.016;
-  const hFormAn = type === "bts" ? 675 : type === "bachelor" ? 600 : 450;
+  const hFormAn = type === "bts" ? 675 : type === "bachelor" ? 600 : 450; // CAP et titre pro : même base
   const hEnt = (H_AN - hFormAn) * (duree / 12);
 
   const brutCDI = 12.31 * hEnt;

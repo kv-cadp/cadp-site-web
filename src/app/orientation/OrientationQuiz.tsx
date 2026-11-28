@@ -316,6 +316,10 @@ export default function OrientationQuiz() {
       doc.setTextColor(100, 100, 100);
       doc.text(`   ${r.formation.niv} | ${r.formation.duree} | ${r.formation.rythme}`, m, y);
       y += 4;
+      if (r.formation.aVenir) {
+        doc.text(`   Nouveau : ${r.formation.aVenir}`, m, y);
+        y += 4;
+      }
       const lines = doc.splitTextToSize(`   ${r.formation.desc}`, pw - 2 * m);
       doc.text(lines, m, y);
       y += lines.length * 4 + 6;
@@ -396,7 +400,7 @@ export default function OrientationQuiz() {
                 <p className="text-sm font-semibold text-gray-dark mb-2.5">Quel est ton dernier diplôme obtenu (ou en cours) ?</p>
                 <div className="flex flex-col gap-2">
                   {[
-                    { v: "aucun", l: "Aucun diplôme / Brevet" },
+                    { v: "aucun", l: "Aucun diplôme, brevet ou classe de 3e" },
                     { v: "cap", l: "CAP / BEP" },
                     { v: "bac", l: "Baccalauréat (général, techno ou pro)" },
                     { v: "bac2", l: "Bac+2 (BTS, DUT, L2...)" },
@@ -574,8 +578,9 @@ export default function OrientationQuiz() {
                 <p className="text-sm font-semibold text-gray-dark mb-2.5">Durée de formation souhaitée</p>
                 <div className="flex flex-col gap-2">
                   {[
-                    { v: "12", l: "12 mois (Titre pro ou Bachelor)" },
-                    { v: "24", l: "24 mois (BTS)" },
+                    { v: "12", l: "12 mois (titre professionnel ou Bachelor)" },
+                    { v: "24", l: "24 mois (BTS ou CAP)" },
+                    { v: "36", l: "3 ans (parcours Qualité : BTS puis Bachelor RQSE)" },
                     { v: "indiff", l: "Peu importe" },
                   ].map((opt) => (
                     <button key={opt.v} type="button" onClick={() => setDuree(opt.v)} aria-pressed={duree === opt.v}
@@ -716,6 +721,12 @@ export default function OrientationQuiz() {
                       ) : (
                         <span className="ml-2 inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-gray-200 text-gray-mid">
                           Non disponible au CADP
+                        </span>
+                      )}
+
+                      {f.aVenir && (
+                        <span className="ml-2 inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-navy-deep/10 text-navy-deep">
+                          Nouveau : {f.aVenir}
                         </span>
                       )}
 

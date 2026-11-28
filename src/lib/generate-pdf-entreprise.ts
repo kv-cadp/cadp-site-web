@@ -53,6 +53,11 @@ const formationBenefits: Record<string, string> = {
   cg: "Votre alternant sera forme a la saisie comptable, aux declarations fiscales (TVA, IS), a l'etablissement des bulletins de paie, au suivi de tresorerie et a l'analyse financiere. Un profil rigoureux qui fiabilise votre gestion et vous prepare aux echeances comptables en toute serenite.",
   mos: "Votre alternant sera forme a manager vos equipes de securite, organiser les plannings et les rondes, gerer les incidents et assurer la conformite reglementaire. Un futur responsable operationnel capable de piloter la qualite de vos prestations de securite.",
   advf: "Votre collaborateur sera forme a l'accompagnement des personnes fragiles dans les gestes du quotidien : aide a la toilette, preparation des repas, entretien du domicile, garde d'enfants. Un professionnel bienveillant et qualifie pour intervenir a domicile en toute confiance.",
+  amrh: "Votre alternant sera forme a l'administration du personnel, a la preparation de la paie, au recrutement et a l'organisation du travail. Rentree 2027, au campus le jeudi et le vendredi.",
+  cshcr: "Votre apprenti sera forme a l'accueil des clients, au service en salle et au bar, et aux mises en place. Ouverture en avril 2027, sous reserve d'habilitation.",
+  psr: "Votre apprenti sera forme a la production simple, a l'assemblage et au service en restauration rapide ou collective, dans le respect de l'hygiene. Ouverture en avril 2027, sous reserve d'habilitation.",
+  recep: "Votre apprenti sera forme a l'accueil, aux reservations, au suivi du sejour et a la distribution en ligne. Ouverture en avril 2027, sous reserve d'habilitation.",
+  asms: "Votre apprenti sera forme au bionettoyage, au service hotelier (repas, linge) et a l'accompagnement des residents. Ouverture en avril 2027, sous reserve d'habilitation.",
 };
 
 // Compétences reformulées en langage entreprise
@@ -102,6 +107,12 @@ const rythmes: Record<string, string> = {
   cg: "Jeudi-Vendredi au campus / Lundi à Mercredi en entreprise",
   mos: "Lundi-Mardi au campus / Mercredi à Vendredi en entreprise",
   advf: "Lundi-Mardi à Guilherand-Granges ou Jeudi-Vendredi à Pierrelatte / le reste en structure",
+  rqse: "Blocs de semaines au campus / le reste en entreprise",
+  amrh: "Jeudi-Vendredi au campus / Lundi à Mercredi en entreprise",
+  cshcr: "Rythme précisé à l'inscription",
+  psr: "Rythme précisé à l'inscription",
+  recep: "Rythme précisé à l'inscription",
+  asms: "Rythme précisé à l'inscription",
 };
 
 const debouches: Record<string, string[]> = {
@@ -111,6 +122,11 @@ const debouches: Record<string, string[]> = {
   cg: ["Comptable", "Collaborateur en cabinet", "Gestionnaire de paie", "Contrôleur de gestion"],
   mos: ["Responsable sécurité", "Chef de poste", "Chargé de prévention", "Responsable d'exploitation"],
   advf: ["Auxiliaire de vie", "Aide à domicile", "Garde d'enfants", "Agent en EHPAD"],
+  amrh: ["Assistant RH", "Assistant de direction", "Gestionnaire administratif", "Chargé de recrutement junior"],
+  cshcr: ["Serveur", "Employé de restaurant", "Employé de brasserie", "Employé d'étage"],
+  psr: ["Agent polyvalent de restauration", "Employé de restauration collective", "Employé de restauration rapide"],
+  recep: ["Réceptionniste d'hôtel", "Réceptionniste de camping", "Réceptionniste de nuit"],
+  asms: ["Agent de service hôtelier", "Agent de service hospitalier qualifié", "Agent en EHPAD"],
 };
 
 const missionLabels: Record<string, string> = {
@@ -128,6 +144,10 @@ const missionLabels: Record<string, string> = {
   banque_conseil: "Conseil bancaire ou assurance",
   qhse: "Qualite, Securite, Environnement",
   rh_dev: "Developpement RH et formation",
+  service_salle: "Service en salle et au bar",
+  cuisine: "Production en restauration",
+  reception: "Reception et reservations",
+  service_etab: "Service hotelier en etablissement de soins",
 };
 
 export function generateEntreprisePDF(params: PDFParams) {

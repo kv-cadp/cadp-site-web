@@ -163,11 +163,11 @@ export default function EntreprisesPage() {
               </thead>
               <tbody>
                 <tr className="border-b border-gray-100">
-                  <td className="px-5 py-4 text-gray-dark">TP ADVF (niveau 3)</td>
+                  <td className="px-5 py-4 text-gray-dark">TP ADVF, TP ASMS, CAP CSHCR, CAP PSR (niveau 3), TP Réceptionniste (niveau 4)</td>
                   <td className="px-5 py-4 text-right font-bold text-navy-deep text-lg">5 000 €</td>
                 </tr>
                 <tr className="bg-cream/30 border-b border-gray-100">
-                  <td className="px-5 py-4 text-gray-dark">BTS MCO, NDRC, GPME, CG, MOS (niveau 5)</td>
+                  <td className="px-5 py-4 text-gray-dark">BTS MCO, NDRC, GPME, CG, MOS, AMRH (niveau 5)</td>
                   <td className="px-5 py-4 text-right font-bold text-navy-deep text-lg">4 500 €</td>
                 </tr>
                 <tr className="border-b border-gray-100">
@@ -183,7 +183,7 @@ export default function EntreprisesPage() {
           </div>
 
           <p className="text-xs text-gray-mid text-center italic mb-6">
-            Décret n°2026-168 du 6 mars 2026. Aide versée mensuellement par l&apos;ASP pour la 1ère année du contrat.
+            Décret n°2026-168 du 6 mars 2026. Aide versée mensuellement par l&apos;ASP pour la 1ère année du contrat. Barème en vigueur, mis à jour dès la publication des montants 2027.
           </p>
 
           <p className="text-xs text-gray-mid text-center italic mb-6">

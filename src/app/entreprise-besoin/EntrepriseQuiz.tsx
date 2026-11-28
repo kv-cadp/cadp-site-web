@@ -20,7 +20,8 @@ const fmt = (n: number) => Math.round(n).toLocaleString("fr-FR") + " €";
 
 const SLUG_BY_KEY: Record<string, string> = {
   mco: "bts-mco", ndrc: "bts-ndrc", gpme: "bts-gpme", cg: "bts-cg", mos: "bts-mos",
-  advf: "tp-advf", rqse: "bachelor-rqse",
+  advf: "tp-advf", rqse: "bachelor-rqse", amrh: "bts-amrh",
+  cshcr: "cap-cshcr", psr: "cap-psr", recep: "tp-receptionniste", asms: "tp-asms",
 };
 
 export default function EntrepriseQuiz() {
@@ -180,8 +181,8 @@ export default function EntrepriseQuiz() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                 <div>
-                  <label className="block text-xs font-semibold text-gray-mid mb-1">Effectif de l&apos;entreprise</label>
-                  <select value={effectif} onChange={(e) => setEffectif(e.target.value)}
+                  <label htmlFor="effectif" className="block text-xs font-semibold text-gray-mid mb-1">Effectif de l&apos;entreprise</label>
+                  <select id="effectif" value={effectif} onChange={(e) => setEffectif(e.target.value)}
                     className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-navy-deep">
                     <option value="1-10">1 à 10 salariés</option>
                     <option value="11-49">11 à 49 salariés</option>
@@ -190,8 +191,8 @@ export default function EntrepriseQuiz() {
                   </select>
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold text-gray-mid mb-1">Déjà eu un alternant ?</label>
-                  <select value={dejaAlternant} onChange={(e) => setDejaAlternant(e.target.value)}
+                  <label htmlFor="deja-alternant" className="block text-xs font-semibold text-gray-mid mb-1">Déjà eu un alternant ?</label>
+                  <select id="deja-alternant" value={dejaAlternant} onChange={(e) => setDejaAlternant(e.target.value)}
                     className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-navy-deep">
                     <option value="oui-cadp">Oui, via le CADP</option>
                     <option value="oui-autre">Oui, via un autre CFA</option>
@@ -259,7 +260,7 @@ export default function EntrepriseQuiz() {
                 <p className="text-sm font-semibold text-gray-dark mb-2.5">Niveau de formation recherché (plusieurs choix possibles)</p>
                 <div className="flex flex-col gap-2">
                   {[
-                    { v: "tp", l: "Niveau CAP / Bac (Titre professionnel)", d: "12 mois, missions d'exécution/assistance" },
+                    { v: "tp", l: "Niveau CAP / Bac (CAP ou titre professionnel)", d: "12 à 24 mois, missions d'exécution et d'assistance" },
                     { v: "bts", l: "Niveau Bac+2 (BTS)", d: "24 mois, technicien supérieur polyvalent" },
                     { v: "bachelor", l: "Niveau Bac+3 (Bachelor)", d: "12 mois, cycle court après un Bac+2" },
                     { v: "indifferent", l: "Indifférent — conseillez-moi", d: "Le profil compte plus que le diplôme" },
@@ -332,6 +333,11 @@ export default function EntrepriseQuiz() {
                       <span className={`inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded mb-2 text-white ${i === 0 ? "bg-success" : i === 1 ? "bg-gold text-navy-deep" : "bg-gray-mid"}`}>
                         {rankLabel} ({pct}%)
                       </span>
+                      {f.aVenir && (
+                        <span className="ml-2 inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-navy-deep/10 text-navy-deep">
+                          Nouveau : {f.aVenir}
+                        </span>
+                      )}
                       <h3 className="font-serif text-lg text-navy-deep">{f.name}</h3>
                       <p className="text-xs text-gray-mid mb-2">{f.full} — {f.niveau} — {f.duree} — Aide employeur : {aide.toLocaleString("fr-FR")} €</p>
                       <p className="text-gray-mid text-sm mb-3">{f.desc}</p>
@@ -362,13 +368,14 @@ export default function EntrepriseQuiz() {
                 </h3>
                 <p className="text-xs text-gray-mid mb-5">
                   Montants calculés sur la durée totale du contrat ({sim.duree} mois), à temps de présence en entreprise identique ({Math.round(sim.hEnt)}h).
-                  Base de calcul : SMIC brut mensuel en vigueur = 1 867,02&nbsp;€.
+                  Base de calcul : SMIC brut mensuel en vigueur = 1 867,02&nbsp;€. Aides : barème en vigueur (décret du
+                  6&nbsp;mars 2026), mis à jour dès la publication des montants 2027.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
                   <div>
-                    <label className="block text-xs font-semibold text-gray-mid mb-1">Âge de l&apos;alternant</label>
-                    <select value={simAge} onChange={(e) => setSimAge(Number(e.target.value))}
+                    <label htmlFor="sim-age" className="block text-xs font-semibold text-gray-mid mb-1">Âge de l&apos;alternant</label>
+                    <select id="sim-age" value={simAge} onChange={(e) => setSimAge(Number(e.target.value))}
                       className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-navy-deep">
                       <option value={17}>16-17 ans</option>
                       <option value={20}>18-20 ans</option>
@@ -377,17 +384,18 @@ export default function EntrepriseQuiz() {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-gray-mid mb-1">Type de formation</label>
-                    <select value={simFormation} onChange={(e) => setSimFormation(e.target.value)}
+                    <label htmlFor="sim-formation" className="block text-xs font-semibold text-gray-mid mb-1">Type de formation</label>
+                    <select id="sim-formation" value={simFormation} onChange={(e) => setSimFormation(e.target.value)}
                       className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-navy-deep">
+                      <option value="cap-24">CAP (24 mois)</option>
                       <option value="tp-12">Titre pro (12 mois)</option>
                       <option value="bts-24">BTS (24 mois)</option>
                       <option value="bachelor-12">Bachelor (12 mois)</option>
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-gray-mid mb-1">RQTH</label>
-                    <select value={simHandicap} onChange={(e) => setSimHandicap(e.target.value)}
+                    <label htmlFor="sim-rqth" className="block text-xs font-semibold text-gray-mid mb-1">RQTH</label>
+                    <select id="sim-rqth" value={simHandicap} onChange={(e) => setSimHandicap(e.target.value)}
                       className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:border-navy-deep">
                       <option value="non">Non</option>
                       <option value="oui">Oui</option>
