@@ -99,6 +99,8 @@ export default function AideAuChoix() {
   const [index, setIndex] = useState(0);
   const titreRef = useRef<HTMLHeadingElement>(null);
   const premierRendu = useRef(true);
+  // Heure du dernier changement d'écran : un double clic juste après ne sélectionne pas le texte
+  const dernierChangement = useRef(0);
 
   const pub: Public = qui === "adulte" ? "adulte" : qui === "parent" ? "parent" : "jeune";
   const d = (t: Decline) => decline(t, pub);
@@ -123,9 +125,15 @@ export default function AideAuChoix() {
       premierRendu.current = false;
       return;
     }
+    dernierChangement.current = Date.now();
+    window.getSelection()?.removeAllRanges();
     titreRef.current?.focus();
     window.scrollTo({ top: 0 });
   }, [index]);
+
+  const eviterSelection = (e: React.MouseEvent) => {
+    if (e.detail > 1 && Date.now() - dernierChangement.current < 800) e.preventDefault();
+  };
 
   const suivant = () => setIndex((i) => Math.min(i + 1, ecrans.length - 1));
   const precedent = () => setIndex((i) => Math.max(i - 1, 0));
@@ -150,7 +158,7 @@ export default function AideAuChoix() {
   const plusTard = props.filter((p) => !p.accessible);
 
   return (
-    <div className="min-h-screen bg-navy-deep/95 py-5 px-4">
+    <div className="min-h-screen bg-navy-deep/95 py-5 px-4" onMouseDown={eviterSelection}>
       <div className="max-w-[760px] mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
         <div className="bg-gradient-to-br from-navy-deep to-navy-light text-white px-6 py-7 text-center">
           <h1 className="font-serif text-xl md:text-2xl text-gold mb-1">
@@ -366,7 +374,7 @@ function SceneEcran({
       <h2 ref={titreRef} tabIndex={-1} className="text-sm font-semibold uppercase tracking-wider text-gray-mid mb-3 focus:outline-none">
         Situation {numero} sur {total}
       </h2>
-      <div className="bg-cream/60 rounded-xl p-5 md:p-6 mb-3">
+      <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-3">
         <p className="text-lg md:text-xl text-navy-deep leading-relaxed">{texte}</p>
       </div>
       <p className="text-sm text-gray-mid mb-6">Le même métier existe aussi dans : {aussi}.</p>
@@ -541,7 +549,7 @@ function Resultat({
 }
 
 function Encart({ children }: { children: React.ReactNode }) {
-  return <div className="bg-cream/60 border-l-4 border-gold rounded-lg p-4 text-sm text-gray-dark mb-6">{children}</div>;
+  return <div className="bg-gray-50 border-l-4 border-navy-deep rounded-lg p-4 text-sm text-gray-dark mb-6">{children}</div>;
 }
 
 function Groupe({ titre, children }: { titre: string; children: React.ReactNode }) {
@@ -588,7 +596,7 @@ function Carte({ p, pub, age, permis }: { p: Proposition; pub: Public; age: Tran
         )}
       </ul>
       {aSavoir.length > 0 && (
-        <div className="bg-cream/60 rounded-lg p-3 text-sm text-gray-dark mb-3">
+        <div className="bg-gray-50 rounded-lg p-3 text-sm text-gray-dark mb-3">
           <strong className="block mb-1">Bon à savoir</strong>
           <ul className="list-disc list-inside space-y-0.5">
             {aSavoir.map((c) => <li key={c}>{c}</li>)}
