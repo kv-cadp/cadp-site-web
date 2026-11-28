@@ -34,7 +34,7 @@ export default function PolitiqueConfidentialitePage() {
             <h2 className="font-serif text-xl text-navy-deep mb-3">2. Données personnelles collectées</h2>
             <div className="text-gray-mid space-y-4">
               <p>
-                Nous collectons des données personnelles uniquement lorsque vous les transmettez volontairement via les formulaires du site. Aucune donnée n&apos;est collectée automatiquement à votre insu.
+                Nous collectons des données personnelles uniquement lorsque vous les transmettez volontairement via les formulaires du site. En dehors de la mesure d&apos;audience décrite à la section 8, aucune donnée n&apos;est collectée automatiquement.
               </p>
 
               <div>
@@ -164,18 +164,20 @@ export default function PolitiqueConfidentialitePage() {
             <h2 className="font-serif text-xl text-navy-deep mb-3">8. Cookies</h2>
             <div className="text-gray-mid space-y-2">
               <p>
-                <strong className="text-gray-dark">Ce site n&apos;utilise pas de cookies de suivi, de publicité ni d&apos;analyse d&apos;audience.</strong>
+                <strong className="text-gray-dark">Ce site ne dépose pas de cookies de suivi, de publicité ni de mesure d&apos;audience.</strong>
               </p>
               <p>
                 Seuls des cookies strictement nécessaires au fonctionnement technique du site peuvent être déposés par l&apos;hébergeur (Vercel). Ces cookies ne nécessitent pas votre consentement conformément à la réglementation en vigueur.
               </p>
               <p>
-                Mesure d&apos;audience : le site utilise Vercel Web Analytics, sans cookie : un visiteur n&apos;est reconnu que
-                pour la journée, par une empreinte anonyme de sa connexion. Il compte les pages vues, sans nom, courriel ni autre donnée saisie dans les
-                formulaires. Les adresses
-                des pages sont transmises sans leurs paramètres. Ces statistiques agrégées servent uniquement à améliorer le
-                site ; elles relèvent de la mesure d&apos;audience exemptée de consentement selon les recommandations de la CNIL. Aucun outil publicitaire (Google Analytics, réseaux sociaux,
-                etc.) n&apos;est utilisé.
+                <strong className="text-gray-dark">Mesure d&apos;audience.</strong> Pour améliorer le site, nous comptons les
+                pages vues avec Vercel Web Analytics, l&apos;outil de notre hébergeur. Aucun cookie ni autre traceur n&apos;est
+                déposé sur votre appareil : votre visite n&apos;est reconnue que pour la journée, par une empreinte technique
+                renouvelée chaque jour. Les adresses des pages sont transmises sans paramètres, et rien de ce que vous saisissez
+                dans les formulaires n&apos;est collecté. Les statistiques produites sont anonymes et réservées au campus. Base
+                légale : intérêt légitime du campus à améliorer son site. Vercel est établi aux États-Unis ; les transferts sont
+                encadrés par le cadre de protection des données UE-États-Unis auquel Vercel adhère. Vos droits :{" "}
+                <a href="mailto:dpo@cadp.pro" className="underline">dpo@cadp.pro</a>.
               </p>
               <p>
                 Sur la page Contact, la carte Google Maps n&apos;est chargée que si vous cliquez sur « Afficher la carte ». Google peut alors déposer ses propres cookies, régis par sa politique de confidentialité.
