@@ -170,7 +170,12 @@ export default function PolitiqueConfidentialitePage() {
                 Seuls des cookies strictement nécessaires au fonctionnement technique du site peuvent être déposés par l&apos;hébergeur (Vercel). Ces cookies ne nécessitent pas votre consentement conformément à la réglementation en vigueur.
               </p>
               <p>
-                Aucun outil d&apos;analyse d&apos;audience (Google Analytics, Matomo, etc.) n&apos;est utilisé sur ce site.
+                Mesure d&apos;audience : le site utilise Vercel Web Analytics, sans cookie : un visiteur n&apos;est reconnu que
+                pour la journée, par une empreinte anonyme de sa connexion. Il compte les pages vues et quelques étapes des formulaires (par exemple
+                « résultat du test d&apos;orientation affiché »), sans nom, courriel ni autre donnée saisie. Les adresses
+                des pages sont transmises sans leurs paramètres. Ces statistiques agrégées servent uniquement à améliorer le
+                site ; elles relèvent de la mesure d&apos;audience exemptée de consentement selon les recommandations de la CNIL. Aucun outil publicitaire (Google Analytics, réseaux sociaux,
+                etc.) n&apos;est utilisé.
               </p>
               <p>
                 Sur la page Contact, la carte Google Maps n&apos;est chargée que si vous cliquez sur « Afficher la carte ». Google peut alors déposer ses propres cookies, régis par sa politique de confidentialité.

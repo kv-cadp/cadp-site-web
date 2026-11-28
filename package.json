@@ -11,6 +11,7 @@
     "check:mots-colles": "node scripts/check-mots-colles.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "clsx": "^2.1.1",
     "jspdf": "^4.2.1",
     "next": "16.2.2",

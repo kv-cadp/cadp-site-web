@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import { getTopBannerMessage } from "@/lib/top-banner";
 import { getMenuFormations } from "@/lib/menu-formations";
 import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
+import MesureAudience from "@/components/layout/MesureAudience";
 import "./globals.css";
 
 const dmSans = localFont({
@@ -113,6 +114,7 @@ export default function RootLayout({
         <Header menuFormations={getMenuFormations()} />
         <main id="contenu" tabIndex={-1} className="flex-1 pt-30 md:pt-34 focus:outline-none">{children}</main>
         <Footer />
+        <MesureAudience />
       </body>
     </html>
   );

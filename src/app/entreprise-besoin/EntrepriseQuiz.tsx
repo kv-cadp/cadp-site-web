@@ -13,6 +13,7 @@ import {
   entrepriseFormations,
 } from "@/data/orientation-entreprise";
 import NewTabHint from "@/components/ui/NewTabHint";
+import { mesurer } from "@/lib/mesure";
 
 type Phase = "quiz" | "results";
 
@@ -85,10 +86,11 @@ export default function EntrepriseQuiz() {
     // Auto-select simulator formation
     if (res.length > 0) {
       const top = res[0].formation;
-      if (top.nc <= 4) setSimFormation("tp-12");
+      if (top.nc <= 4) setSimFormation(top.dm === 24 ? "cap-24" : "tp-12");
       else if (top.nc === 5) setSimFormation("bts-24");
       else setSimFormation("bachelor-12");
     }
+    mesurer("entreprise_resultat", res[0] ? { formation: res[0].formation.key } : undefined);
 
     setPhase("results");
     window.scrollTo(0, 0);

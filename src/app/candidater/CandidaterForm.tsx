@@ -7,6 +7,7 @@ import { scrollBehavior } from "@/lib/utils";
 import NewTabHint from "@/components/ui/NewTabHint";
 import ConsentCheckbox from "@/components/ui/ConsentCheckbox";
 import { transmettreDemande } from "@/lib/preinscription/actions";
+import { mesurer } from "@/lib/mesure";
 import { envoyerParEmail } from "@/lib/preinscription/secours-email";
 
 type Intention = "candidater" | "info" | "orientation" | null;
@@ -137,6 +138,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
         botcheck,
       });
       if (r.ok) {
+        mesurer("candidature_envoyee", { intention: candidature ? "candidature" : "information" });
         setResultat(r.statut);
         setStatus("success");
         return;
@@ -172,6 +174,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
       source: urlSource,
     });
     if (envoye) {
+      mesurer("candidature_envoyee", { intention: candidature ? "candidature" : "information" });
       setResultat("email");
       setStatus("success");
     } else {

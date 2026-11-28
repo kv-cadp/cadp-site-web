@@ -15,6 +15,7 @@ import NewTabHint from "@/components/ui/NewTabHint";
 import FormPrivacyNotice from "@/components/ui/FormPrivacyNotice";
 import { candidatureUrl } from "@/lib/inscription";
 import { transmettreDemande } from "@/lib/preinscription/actions";
+import { mesurer } from "@/lib/mesure";
 import { envoyerParEmail } from "@/lib/preinscription/secours-email";
 
 type Phase = "quiz" | "results";
@@ -62,7 +63,10 @@ export default function OrientationQuiz() {
   });
 
   // Navigation
-  const next = () => { if (step < totalSteps) { setStep(step + 1); window.scrollTo(0, 0); } };
+  const next = () => {
+    if (step === 1) mesurer("orientation_debut");
+    if (step < totalSteps) { setStep(step + 1); window.scrollTo(0, 0); }
+  };
   const prev = () => { if (step > 1) { setStep(step - 1); window.scrollTo(0, 0); } };
   const progress = phase === "results" ? 100 : (step / totalSteps) * 100;
 
@@ -95,6 +99,7 @@ export default function OrientationQuiz() {
       duree, priorite
     );
     setResults(res);
+    mesurer("orientation_resultat", res[0] ? { formation: res[0].formation.key } : undefined);
     setPhase("results");
     window.scrollTo(0, 0);
   }, [riasecAnswers, niveau, selectedSecteurs, compOral, compChiffres, compOrga, compEcoute, duree, priorite]);
@@ -210,6 +215,7 @@ export default function OrientationQuiz() {
         url_source: "site_orientation",
       });
       if (r.ok) {
+        mesurer("orientation_rappel");
         setContactConnect(true);
         setContactSent(true);
         setContactEnvoi("idle");
@@ -238,6 +244,7 @@ export default function OrientationQuiz() {
       source: "site_orientation",
     });
     if (envoye) {
+      mesurer("orientation_rappel");
       setContactConnect(false);
       setContactSent(true);
       setContactEnvoi("idle");
