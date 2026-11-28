@@ -12,7 +12,8 @@ import { CODES_FORMATIONS } from "./codes";
  * invite le formulaire à l'envoyer par e-mail : aucune demande n'est perdue.
  */
 
-const CADP_CONNECT_URL = process.env.CADP_CONNECT_URL?.trim() || "https://app.cadp.pro";
+// Adresse de l'application : variable Vercel CADP_CONNECT_URL, propre à chaque environnement.
+const CADP_CONNECT_URL = process.env.CADP_CONNECT_URL?.trim().replace(/\/+$/, "");
 const TIMEOUT_MS = 8_000;
 
 const RATE_LIMIT_WINDOW_MS = 10 * 60_000;
@@ -77,6 +78,10 @@ export async function transmettreDemandeEntreprise(payload: DemandeEntreprise): 
   if (isRateLimited(ip)) return { ok: false, limite: true };
 
   const cle = process.env.SITE_PREINSCRIPTION_KEY;
+  if (!CADP_CONNECT_URL) {
+    console.error("[entreprise] CADP_CONNECT_URL is missing. Set it in Vercel project environment variables.");
+    return { ok: false };
+  }
   if (!cle) {
     console.error("[entreprise] SITE_PREINSCRIPTION_KEY is missing. Set it in Vercel project environment variables.");
     return { ok: false };
