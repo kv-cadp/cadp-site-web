@@ -465,10 +465,6 @@ export default function EntrepriseQuiz() {
                       const params = new URLSearchParams();
                       params.set("source", "site_questionnaire");
                       if (results[0]) params.set("formation", results[0].key);
-                      if (contactForm.entreprise) params.set("entreprise", contactForm.entreprise);
-                      if (contactForm.nom) params.set("nom", contactForm.nom);
-                      if (contactForm.email) params.set("email", contactForm.email);
-                      if (contactForm.telephone) params.set("telephone", contactForm.telephone);
                       return `https://app.cadp.pro/entreprise/inscription?${params.toString()}`;
                     })()}
                     target="_blank"
