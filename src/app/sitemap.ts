@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { articles } from "@/data/blog";
 import { DATING_PATHS } from "@/lib/dating/events";
 import { RENTREE } from "@/data/rentree";
+import { formationsAVenir } from "@/data/formations-a-venir";
+import { POLES } from "@/data/poles";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://cadp.pro";
@@ -80,6 +82,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    ...formationsAVenir.map((f) => ({
+      url: `${baseUrl}/formations/${f.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    ...POLES.map((p) => ({
+      url: `${baseUrl}/poles/${p.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    ...["/parents", "/handicap", "/reconversion"].map((path) => ({
+      url: `${baseUrl}${path}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     {
       url: `${baseUrl}/orientation`,
       lastModified: new Date(),

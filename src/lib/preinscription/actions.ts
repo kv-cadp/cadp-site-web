@@ -52,6 +52,8 @@ const demandeSchema = z.object({
   recommandations: z.array(z.string().trim().max(120)).max(5).optional(),
   situation: z.string().trim().max(80).optional(),
   ville: z.string().trim().max(80).optional(),
+  // Facultative, AAAA-MM-JJ : permet à CADP Connect de traiter un candidat mineur
+  date_naissance: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   message: z.string().trim().max(2000).optional(),
   source: code.optional(),
   url_source: code.optional(),
@@ -64,7 +66,9 @@ export type DemandeCadpConnect = z.input<typeof demandeSchema>;
 
 export type ResultatDemande =
   | { ok: true; statut: "cree" | "existant" }
-  | { ok: false; limite?: true };
+  // refus : CADP Connect a refusé la demande (4xx) ; le motif est montré au candidat,
+  // sans envoi de secours (une demande refusée ne doit pas afficher de remerciement).
+  | { ok: false; limite?: true; refus?: string };
 
 export async function transmettreDemande(payload: DemandeCadpConnect): Promise<ResultatDemande> {
   const parsed = demandeSchema.safeParse(payload);
@@ -91,9 +95,16 @@ export async function transmettreDemande(payload: DemandeCadpConnect): Promise<R
       signal: AbortSignal.timeout(TIMEOUT_MS),
       cache: "no-store",
     });
-    const body = (await response.json().catch(() => ({}))) as { statut?: string; error?: string };
+    const body = (await response.json().catch(() => ({}))) as { statut?: string; error?: string; message?: string };
     if (response.ok && (body.statut === "cree" || body.statut === "existant")) {
       return { ok: true, statut: body.statut };
+    }
+    if (response.status === 429) return { ok: false, limite: true };
+    // Refus de la demande (données refusées) : affiché au candidat. 401 et 403
+    // relèvent de la configuration du site (clé) : envoi de secours, comme une panne.
+    if (response.status >= 400 && response.status < 500 && response.status !== 401 && response.status !== 403) {
+      console.error(`[preinscription] CADP Connect refus ${response.status} (${demande.intention}):`, body.error ?? body.message);
+      return { ok: false, refus: (body.message ?? body.error ?? "").toString().slice(0, 300) };
     }
     console.error(`[preinscription] CADP Connect ${response.status} (${demande.intention}):`, body.error ?? "réponse inattendue");
   } catch (error) {

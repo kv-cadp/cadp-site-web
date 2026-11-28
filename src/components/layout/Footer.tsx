@@ -4,16 +4,11 @@ import { SITE } from "@/data/site";
 import { getUpcomingDatings } from "@/lib/dating/events";
 import { formatEventDateShort } from "@/lib/format-event";
 import NewTabHint from "@/components/ui/NewTabHint";
+import { POLES } from "@/data/poles";
 
 const formationLinks = [
-  { href: "/formations/bts-mco", label: "BTS MCO" },
-  { href: "/formations/bts-ndrc", label: "BTS NDRC" },
-  { href: "/formations/bts-gpme", label: "BTS GPME" },
-  { href: "/formations/bts-cg", label: "BTS CG" },
-  { href: "/formations/bts-mos", label: "BTS MOS" },
-  { href: "/formations/bachelor-rqse", label: "Bachelor RQSE" },
-  { href: "/formations/tp-advf", label: "TP ADVF" },
-  { href: "/formations/bts-amrh", label: "BTS AMRH (2027)" },
+  ...POLES.map((p) => ({ href: `/poles/${p.slug}`, label: p.name })),
+  { href: "/formations", label: "Toutes les formations" },
 ];
 
 export default function Footer() {
@@ -71,7 +66,7 @@ export default function Footer() {
 
           {/* Formations */}
           <div>
-            <h3 className="font-serif text-lg text-gold mb-4">Formations</h3>
+            <h3 className="font-serif text-lg text-gold mb-4">Nos pôles</h3>
             <ul className="space-y-3">
               {formationLinks.map((link) => (
                 <li key={link.href}>
@@ -136,6 +131,21 @@ export default function Footer() {
               <li>
                 <Link href="/contact" className="hover:text-gold transition-colors">
                   Contact
+                </Link>
+              </li>
+              <li>
+                <Link href="/handicap" className="hover:text-gold transition-colors">
+                  Handicap
+                </Link>
+              </li>
+              <li>
+                <Link href="/reconversion" className="hover:text-gold transition-colors">
+                  Reconversion
+                </Link>
+              </li>
+              <li>
+                <Link href="/parents" className="hover:text-gold transition-colors">
+                  Parents
                 </Link>
               </li>
               <li>

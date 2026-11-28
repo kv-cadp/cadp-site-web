@@ -8,10 +8,15 @@
       "name": "CADP Pierrelatte",
       "alternateName": "Campus Alternance Drôme Provence",
       "inLanguage": "fr-FR",
-      "publisher": { "@id": "https://cadp.pro/#organization" }
+      "publisher": {
+        "@id": "https://cadp.pro/#organization"
+      }
     },
     {
-      "@type": "EducationalOrganization",
+      "@type": [
+        "EducationalOrganization",
+        "LocalBusiness"
+      ],
       "@id": "https://cadp.pro/#organization",
       "name": "Campus Alternance Drôme Provence",
       "alternateName": "CADP",
@@ -36,10 +41,22 @@
         "longitude": 4.6977
       },
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "Drôme" },
-        { "@type": "AdministrativeArea", "name": "Ardèche" },
-        { "@type": "AdministrativeArea", "name": "Vaucluse" },
-        { "@type": "AdministrativeArea", "name": "Gard" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "Drôme"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Ardèche"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Vaucluse"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Gard"
+        }
       ],
       "parentOrganization": {
         "@type": "EducationalOrganization",
@@ -52,19 +69,63 @@
         "maxValue": 15
       },
       "sameAs": [
-        "https://www.linkedin.com/company/campus-alternance-drome-provence"
+        "https://fr.linkedin.com/company/campus-dr%C3%B4me-provence",
+        "https://www.instagram.com/cadp_pierrelatte/",
+        "https://www.facebook.com/p/Campus-Dr%C3%B4me-Provence-61565073280869/",
+        "https://www.onisep.fr/ressources/structures-enseignement/auvergne-rhone-alpes/drome/campus-alternance-drome-provence"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Formations en alternance",
         "itemListElement": [
-          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-mco#course" },
-          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-ndrc#course" },
-          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-gpme#course" },
-          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-cg#course" },
-          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-mos#course" },
-          { "@type": "Course", "@id": "https://cadp.pro/formations/bts-amrh#course" },
-          { "@type": "Course", "@id": "https://cadp.pro/formations/tp-advf#course" }
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/bts-mco#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/bts-ndrc#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/bts-gpme#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/bts-cg#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/bts-mos#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/bts-amrh#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/tp-advf#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/bachelor-rqse#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/cap-cshcr#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/cap-psr#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/tp-receptionniste#course"
+          },
+          {
+            "@type": "Course",
+            "@id": "https://cadp.pro/formations/tp-asms#course"
+          }
         ]
       }
     },
@@ -74,7 +135,9 @@
       "name": "BTS Management Commercial Opérationnel (MCO)",
       "description": "Formation en alternance au management de point de vente, gestion d'équipe et animation commerciale. Diplôme d'État niveau Bac+2.",
       "url": "https://cadp.pro/formations/bts-mco",
-      "provider": { "@id": "https://cadp.pro/#organization" },
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
       "timeRequired": "P2Y",
       "educationalLevel": "Bac+2",
       "educationalCredentialAwarded": "BTS Management Commercial Opérationnel",
@@ -103,7 +166,10 @@
         "courseSchedule": {
           "@type": "Schedule",
           "repeatFrequency": "P1W",
-          "byDay": ["Monday", "Tuesday"],
+          "byDay": [
+            "Monday",
+            "Tuesday"
+          ],
           "scheduleTimezone": "Europe/Paris"
         },
         "location": {
@@ -125,7 +191,9 @@
       "name": "BTS Négociation et Digitalisation de la Relation Client (NDRC)",
       "description": "Formation en alternance à la prospection, la négociation commerciale et la relation client digitale. Diplôme d'État niveau Bac+2.",
       "url": "https://cadp.pro/formations/bts-ndrc",
-      "provider": { "@id": "https://cadp.pro/#organization" },
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
       "timeRequired": "P2Y",
       "educationalLevel": "Bac+2",
       "educationalCredentialAwarded": "BTS Négociation et Digitalisation de la Relation Client",
@@ -154,7 +222,10 @@
         "courseSchedule": {
           "@type": "Schedule",
           "repeatFrequency": "P1W",
-          "byDay": ["Thursday", "Friday"],
+          "byDay": [
+            "Thursday",
+            "Friday"
+          ],
           "scheduleTimezone": "Europe/Paris"
         },
         "location": {
@@ -176,7 +247,9 @@
       "name": "BTS Gestion de la PME (GPME)",
       "description": "Formation en alternance à la gestion administrative, comptable et commerciale des PME. Le bras droit du dirigeant. Diplôme d'État niveau Bac+2.",
       "url": "https://cadp.pro/formations/bts-gpme",
-      "provider": { "@id": "https://cadp.pro/#organization" },
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
       "timeRequired": "P2Y",
       "educationalLevel": "Bac+2",
       "educationalCredentialAwarded": "BTS Gestion de la PME",
@@ -205,7 +278,10 @@
         "courseSchedule": {
           "@type": "Schedule",
           "repeatFrequency": "P1W",
-          "byDay": ["Monday", "Tuesday"],
+          "byDay": [
+            "Monday",
+            "Tuesday"
+          ],
           "scheduleTimezone": "Europe/Paris"
         },
         "location": {
@@ -227,7 +303,9 @@
       "name": "BTS Comptabilité et Gestion (CG)",
       "description": "Formation en alternance à la comptabilité, la fiscalité et la gestion financière. Diplôme d'État niveau Bac+2.",
       "url": "https://cadp.pro/formations/bts-cg",
-      "provider": { "@id": "https://cadp.pro/#organization" },
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
       "timeRequired": "P2Y",
       "educationalLevel": "Bac+2",
       "educationalCredentialAwarded": "BTS Comptabilité et Gestion",
@@ -256,7 +334,10 @@
         "courseSchedule": {
           "@type": "Schedule",
           "repeatFrequency": "P1W",
-          "byDay": ["Thursday", "Friday"],
+          "byDay": [
+            "Thursday",
+            "Friday"
+          ],
           "scheduleTimezone": "Europe/Paris"
         },
         "location": {
@@ -278,7 +359,9 @@
       "name": "BTS Management Opérationnel de la Sécurité (MOS)",
       "description": "Formation en alternance au management de la sécurité privée, encadrement d'agents et gestion de la sûreté. Diplôme d'État niveau Bac+2. Idéal pour les sites industriels du Tricastin.",
       "url": "https://cadp.pro/formations/bts-mos",
-      "provider": { "@id": "https://cadp.pro/#organization" },
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
       "timeRequired": "P2Y",
       "educationalLevel": "Bac+2",
       "educationalCredentialAwarded": "BTS Management Opérationnel de la Sécurité",
@@ -307,7 +390,10 @@
         "courseSchedule": {
           "@type": "Schedule",
           "repeatFrequency": "P1W",
-          "byDay": ["Monday", "Tuesday"],
+          "byDay": [
+            "Monday",
+            "Tuesday"
+          ],
           "scheduleTimezone": "Europe/Paris"
         },
         "location": {
@@ -329,7 +415,9 @@
       "name": "BTS Administration, management et ressources humaines (AMRH)",
       "description": "Formation en alternance à l'assistanat de direction, à la gestion administrative et à la gestion des ressources humaines. Diplôme d'État de niveau Bac+2 qui remplace le BTS SAM. Ouverture à la rentrée de septembre 2027 à Pierrelatte.",
       "url": "https://cadp.pro/formations/bts-amrh",
-      "provider": { "@id": "https://cadp.pro/#organization" },
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
       "timeRequired": "P2Y",
       "educationalLevel": "Bac+2",
       "educationalCredentialAwarded": "BTS Administration, management et ressources humaines",
@@ -357,7 +445,10 @@
         "courseSchedule": {
           "@type": "Schedule",
           "repeatFrequency": "P1W",
-          "byDay": ["Thursday", "Friday"],
+          "byDay": [
+            "Thursday",
+            "Friday"
+          ],
           "scheduleTimezone": "Europe/Paris"
         },
         "location": {
@@ -379,7 +470,9 @@
       "name": "Titre Professionnel Assistant(e) de Vie aux Familles (ADVF)",
       "description": "Formation en alternance aux métiers de l'aide à domicile : accompagnement des personnes fragiles, garde d'enfants, entretien du logement. Titre professionnel niveau CAP, en 12 mois, à Pierrelatte (Drôme) et Guilherand-Granges (Ardèche).",
       "url": "https://cadp.pro/formations/tp-advf",
-      "provider": { "@id": "https://cadp.pro/#organization" },
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
       "timeRequired": "P1Y",
       "educationalLevel": "CAP",
       "educationalCredentialAwarded": "Titre Professionnel Assistant de Vie aux Familles",
@@ -409,7 +502,10 @@
           "courseSchedule": {
             "@type": "Schedule",
             "repeatFrequency": "P1W",
-            "byDay": ["Thursday", "Friday"],
+            "byDay": [
+              "Thursday",
+              "Friday"
+            ],
             "scheduleTimezone": "Europe/Paris"
           },
           "location": {
@@ -430,7 +526,10 @@
           "courseSchedule": {
             "@type": "Schedule",
             "repeatFrequency": "P1W",
-            "byDay": ["Monday", "Tuesday"],
+            "byDay": [
+              "Monday",
+              "Tuesday"
+            ],
             "scheduleTimezone": "Europe/Paris"
           },
           "location": {
@@ -446,6 +545,170 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Course",
+      "@id": "https://cadp.pro/formations/cap-cshcr#course",
+      "name": "CAP Commercialisation et services en hôtel-café-restaurant (CSHCR)",
+      "description": "Formation en apprentissage au service en salle, au bar et à l'accueil en hôtel. Diplôme d'État de niveau 3 (RNCP38424), accessible après la 3e. Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "url": "https://cadp.pro/formations/cap-cshcr",
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
+      "timeRequired": "P2Y",
+      "educationalLevel": "CAP",
+      "educationalCredentialAwarded": "CAP Commercialisation et services en hôtel-café-restaurant",
+      "identifier": "RNCP38424",
+      "courseMode": "blended",
+      "inLanguage": "fr",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "category": "Free",
+        "availability": "https://schema.org/PreOrder"
+      },
+      "maximumEnrollment": 12,
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "blended",
+        "startDate": "2027-04-01",
+        "location": {
+          "@type": "Place",
+          "name": "Campus Alternance Drôme Provence",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2 Boulevard Frédéric Mistral",
+            "addressLocality": "Pierrelatte",
+            "postalCode": "26700",
+            "addressCountry": "FR"
+          }
+        }
+      }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://cadp.pro/formations/cap-psr#course",
+      "name": "CAP Production et service en restaurations (PSR)",
+      "description": "Formation en apprentissage à la production et au service en restauration rapide, collective et en cafétéria. Diplôme d'État de niveau 3 (RNCP42120), accessible après la 3e. Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "url": "https://cadp.pro/formations/cap-psr",
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
+      "timeRequired": "P2Y",
+      "educationalLevel": "CAP",
+      "educationalCredentialAwarded": "CAP Production et service en restaurations (rapide, collective, cafétéria)",
+      "identifier": "RNCP42120",
+      "courseMode": "blended",
+      "inLanguage": "fr",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "category": "Free",
+        "availability": "https://schema.org/PreOrder"
+      },
+      "maximumEnrollment": 12,
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "blended",
+        "startDate": "2027-04-01",
+        "location": {
+          "@type": "Place",
+          "name": "Campus Alternance Drôme Provence",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2 Boulevard Frédéric Mistral",
+            "addressLocality": "Pierrelatte",
+            "postalCode": "26700",
+            "addressCountry": "FR"
+          }
+        }
+      }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://cadp.pro/formations/tp-receptionniste#course",
+      "name": "Titre professionnel Réceptionniste hôtellerie et hôtellerie de plein air",
+      "description": "Formation en apprentissage à l'accueil et au suivi des clients en hôtel, camping et village vacances. Titre du ministère du Travail de niveau 4 (RNCP38870). Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "url": "https://cadp.pro/formations/tp-receptionniste",
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
+      "timeRequired": "P1Y",
+      "educationalLevel": "Niveau 4 (Bac)",
+      "educationalCredentialAwarded": "Titre professionnel Réceptionniste hôtellerie et hôtellerie de plein air",
+      "identifier": "RNCP38870",
+      "courseMode": "blended",
+      "inLanguage": "fr",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "category": "Free",
+        "availability": "https://schema.org/PreOrder"
+      },
+      "maximumEnrollment": 12,
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "blended",
+        "startDate": "2027-04-01",
+        "location": {
+          "@type": "Place",
+          "name": "Campus Alternance Drôme Provence",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2 Boulevard Frédéric Mistral",
+            "addressLocality": "Pierrelatte",
+            "postalCode": "26700",
+            "addressCountry": "FR"
+          }
+        }
+      }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://cadp.pro/formations/tp-asms#course",
+      "name": "Titre professionnel Agent de service médico-social (ASMS)",
+      "description": "Formation en apprentissage au bionettoyage, au service hôtelier et à l'accompagnement des résidents en EHPAD et établissement médico-social. Titre du ministère du Travail de niveau 3 (RNCP41365). Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "url": "https://cadp.pro/formations/tp-asms",
+      "provider": {
+        "@id": "https://cadp.pro/#organization"
+      },
+      "timeRequired": "P1Y",
+      "educationalLevel": "Niveau 3 (CAP)",
+      "educationalCredentialAwarded": "Titre professionnel Agent de service médico-social",
+      "identifier": "RNCP41365",
+      "courseMode": "blended",
+      "inLanguage": "fr",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "category": "Free",
+        "availability": "https://schema.org/PreOrder"
+      },
+      "maximumEnrollment": 12,
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "blended",
+        "startDate": "2027-04-01",
+        "location": {
+          "@type": "Place",
+          "name": "Campus Alternance Drôme Provence",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2 Boulevard Frédéric Mistral",
+            "addressLocality": "Pierrelatte",
+            "postalCode": "26700",
+            "addressCountry": "FR"
+          }
+        }
+      }
     }
   ]
 }

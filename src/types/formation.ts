@@ -98,4 +98,10 @@ export interface Formation {
    */
   apprentissageIfir?: boolean;
   nextIntake?: FormationIntake;
+  /** Code transmis au formulaire de candidature, s'il diffère du sigle en minuscules. */
+  candidatureCode?: string;
+  /** Formation annoncée, pas encore ouverte : libellé affiché en bandeau (ex. « Ouverture le 1er avril 2027 »). */
+  ouverture?: string;
+  /** Pôle de rattachement (slug de src/data/poles.ts). */
+  pole?: string;
 }

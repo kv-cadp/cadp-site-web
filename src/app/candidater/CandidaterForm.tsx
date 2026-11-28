@@ -23,6 +23,10 @@ const formationsList = [
   { code: "rqse", label: "Bachelor RQSE — Responsable Qualité Sécurité Environnement" },
   { code: "advf", label: "TP ADVF — Assistant de vie aux familles" },
   { code: "amrh", label: "BTS AMRH : Administration, management et ressources humaines (rentrée 2027)" },
+  { code: "cshcr", label: "CAP CSHCR : Commercialisation et services en hôtel-café-restaurant (avril 2027)" },
+  { code: "psr", label: "CAP PSR : Production et service en restaurations (avril 2027)" },
+  { code: "recep", label: "TP Réceptionniste hôtellerie et hôtellerie de plein air (avril 2027)" },
+  { code: "asms", label: "TP ASMS : Agent de service médico-social (avril 2027)" },
 ];
 
 const inputClass =
@@ -33,6 +37,14 @@ interface CandidaterFormProps {
   formationInitiale?: string;
   /** ?source= : bouton du site à l'origine de la demande, enregistré en url_source */
   source?: string;
+}
+
+/** Date AAAA-MM-JJ réelle, entre 1940 et aujourd'hui. */
+function dateNaissanceValide(iso: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return false;
+  const d = new Date(`${iso}T12:00:00Z`);
+  if (Number.isNaN(d.getTime()) || d.toISOString().slice(0, 10) !== iso) return false;
+  return iso >= "1940-01-01" && d.getTime() <= Date.now();
 }
 
 export default function CandidaterForm({ formationInitiale, source }: CandidaterFormProps) {
@@ -48,6 +60,8 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
   const [nom, setNom] = useState("");
   const [email, setEmail] = useState("");
   const [telephone, setTelephone] = useState("");
+  const [dateNaissance, setDateNaissance] = useState("");
+  const [refus, setRefus] = useState<string | null>(null);
   const [situation, setSituation] = useState("");
   const [consentement, setConsentement] = useState(false);
   const [status, setStatus] = useState<Status>("idle");
@@ -86,6 +100,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
     if (!email.trim()) e.email = "L'email est requis";
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) e.email = "L'email n'est pas valide";
     if (!telephone.trim()) e.telephone = "Le téléphone est requis";
+    if (dateNaissance && !dateNaissanceValide(dateNaissance)) e.dateNaissance = "La date de naissance n'est pas valide";
     if (intention === "candidater" && selectedFormations.size === 0) e.formations = "Sélectionne au moins une formation";
     if (intention === "info" && !question.trim()) e.question = "Dis-nous ce que tu veux savoir";
     if (intention === "candidater" && !consentement) e.consentement = "Coche cette case pour envoyer ta candidature";
@@ -100,6 +115,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
 
     setStatus("submitting");
     setLimite(false);
+    setRefus(null);
     const candidature = intention === "candidater";
 
     // 1. CADP Connect : prospect créé, lien d'accès à l'espace envoyé pour une candidature
@@ -107,6 +123,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
       const r = await transmettreDemande({
         intention: candidature ? "candidature" : "information",
         prenom, nom, email, telephone,
+        date_naissance: dateNaissance || undefined,
         formations: Array.from(selectedFormations),
         situation: situation || undefined,
         message: question.trim() || undefined,
@@ -121,6 +138,12 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
       }
       if (r.limite) {
         setLimite(true);
+        setStatus("error");
+        return;
+      }
+      if (r.refus !== undefined) {
+        // Demande refusée par CADP Connect : on l'affiche, sans envoi de secours
+        setRefus(r.refus);
         setStatus("error");
         return;
       }
@@ -435,6 +458,22 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                 </div>
 
                 <div>
+                  <label htmlFor="date_naissance" className="block text-sm font-medium text-gray-dark mb-1.5">
+                    Date de naissance <span className="font-normal text-gray-mid">(facultatif)</span>
+                  </label>
+                  <input type="date" id="date_naissance" name="date_naissance" autoComplete="bday" value={dateNaissance}
+                    min="1940-01-01" max={new Date().toISOString().slice(0, 10)}
+                    aria-invalid={errors.dateNaissance ? true : undefined}
+                    aria-describedby={errors.dateNaissance ? "date_naissance-aide date_naissance-error" : "date_naissance-aide"}
+                    onChange={(e) => { setDateNaissance(e.target.value); if (errors.dateNaissance) setErrors({ ...errors, dateNaissance: "" }); }}
+                    className={`${inputClass} ${errors.dateNaissance ? "border-error" : ""}`} />
+                  <p id="date_naissance-aide" className="text-gray-mid text-xs mt-1">
+                    Utile si tu as moins de 18 ans : nous contacterons aussi ton représentant légal.
+                  </p>
+                  {errors.dateNaissance && <p id="date_naissance-error" className="text-error text-xs mt-1">{errors.dateNaissance}</p>}
+                </div>
+
+                <div>
                   <label htmlFor="situation" className="block text-sm font-medium text-gray-dark mb-1.5">
                     Situation actuelle
                   </label>
@@ -463,7 +502,11 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                 {/* Error */}
                 {status === "error" && (
                   <div role="alert" className="bg-error/10 border border-error/20 rounded-lg p-4 text-error text-sm">
-                    {limite ? "Trop de demandes envoyées depuis ta connexion. Réessaie dans quelques minutes ou appelle-nous au" : "Une erreur est survenue. Appelle-nous directement au"}{" "}
+                    {refus !== null
+                      ? `Ta demande n'a pas pu être enregistrée${refus ? ` : ${refus}` : ". Vérifie les informations saisies"}. Si le problème continue, appelle-nous au`
+                      : limite
+                        ? "Trop de demandes envoyées depuis ta connexion. Réessaie dans quelques minutes ou appelle-nous au"
+                        : "Une erreur est survenue. Appelle-nous directement au"}{" "}
                     <a href="tel:+33475003456" className="font-semibold underline">04 75 00 34 56</a>.
                   </div>
                 )}

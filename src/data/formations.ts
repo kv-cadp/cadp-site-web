@@ -114,6 +114,7 @@ export const formations: Formation[] = [
       },
     ],
     furtherStudies: [
+      "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
       "Licence professionnelle Commerce, Distribution, Management",
       "Bachelor Responsable de développement commercial",
       "Licence professionnelle Management des activités commerciales",
@@ -303,6 +304,7 @@ export const formations: Formation[] = [
       },
     ],
     furtherStudies: [
+      "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
       "Licence professionnelle Commerce, Distribution",
       "Licence professionnelle E-commerce et marketing numérique",
       "Bachelor Responsable de développement commercial",
@@ -499,6 +501,7 @@ export const formations: Formation[] = [
       },
     ],
     furtherStudies: [
+      "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
       "Licence professionnelle Métiers de la GRH",
       "Licence professionnelle Management et gestion des organisations",
       "Bachelor Chargé de gestion et management",
@@ -683,6 +686,7 @@ export const formations: Formation[] = [
       },
     ],
     furtherStudies: [
+      "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
       "DCG (Diplôme de Comptabilité et de Gestion) — voie royale, dispenses d'épreuves",
       "Licence professionnelle Métiers de la comptabilité",
       "Licence CCA (Comptabilité, Contrôle, Audit)",
@@ -874,6 +878,7 @@ export const formations: Formation[] = [
       },
     ],
     furtherStudies: [
+      "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
       "Licence professionnelle Sécurité des biens et des personnes",
       "Licence professionnelle Management et gestion des organisations",
       "Bachelor Responsable sécurité",

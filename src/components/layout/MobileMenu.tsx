@@ -17,6 +17,9 @@ interface MobileMenuProps {
 }
 
 const liens = [
+  { href: "/handicap", label: "Handicap" },
+  { href: "/reconversion", label: "Reconversion" },
+  { href: "/parents", label: "Parents" },
   { href: "/entreprises", label: "Entreprises" },
   { href: "/equipe", label: "L'équipe" },
   { href: "/blog", label: "Blog" },

@@ -11,14 +11,18 @@ export interface MenuFormation {
 
 /** Intitulés courts validés par la direction le 25/10/2026. */
 const MENU = [
-  { slug: "bts-mco", label: "BTS MCO", domaine: "Commerce et management" },
-  { slug: "bts-ndrc", label: "BTS NDRC", domaine: "Vente et relation client" },
-  { slug: "bts-gpme", label: "BTS GPME", domaine: "Gestion de PME" },
-  { slug: "bts-cg", label: "BTS CG", domaine: "Comptabilité et gestion" },
-  { slug: "bts-mos", label: "BTS MOS", domaine: "Sécurité" },
-  { slug: "bachelor-rqse", label: "Bachelor RQSE", domaine: "Qualité, sécurité, environnement · Bac+3" },
-  { slug: "tp-advf", label: "TP ADVF", domaine: "Aide à la personne" },
-  { slug: "bts-amrh", label: "BTS AMRH", domaine: "Administration et ressources humaines" },
+  { slug: "bts-mco", label: "BTS MCO", domaine: "Commerce et relation client" },
+  { slug: "bts-ndrc", label: "BTS NDRC", domaine: "Commerce et relation client" },
+  { slug: "bts-gpme", label: "BTS GPME", domaine: "Gestion, administration et RH" },
+  { slug: "bts-cg", label: "BTS CG", domaine: "Gestion, administration et RH" },
+  { slug: "bts-amrh", label: "BTS AMRH", domaine: "Gestion, administration et RH" },
+  { slug: "bts-mos", label: "BTS MOS", domaine: "Sécurité, qualité, environnement" },
+  { slug: "bachelor-rqse", label: "Bachelor RQSE", domaine: "Sécurité, qualité, environnement · Bac+3" },
+  { slug: "cap-cshcr", label: "CAP CSHCR", domaine: "Hôtellerie, restauration, tourisme · avril 2027" },
+  { slug: "cap-psr", label: "CAP PSR", domaine: "Hôtellerie, restauration, tourisme · avril 2027" },
+  { slug: "tp-receptionniste", label: "TP Réceptionniste", domaine: "Hôtellerie, restauration, tourisme · avril 2027" },
+  { slug: "tp-advf", label: "TP ADVF", domaine: "Sanitaire et social" },
+  { slug: "tp-asms", label: "TP ASMS", domaine: "Sanitaire et social · avril 2027" },
 ];
 
 /**

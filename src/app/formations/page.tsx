@@ -5,6 +5,7 @@ import Badge from "@/components/ui/Badge";
 import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
 import { formations as formationsData } from "@/data/formations";
+import { POLES } from "@/data/poles";
 import { formatRhythmShort } from "@/lib/format-rhythm";
 
 export const metadata = createPageMetadata({
@@ -140,6 +141,40 @@ export default function FormationsHubPage() {
           </p>
           <p className="text-cream/80 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
             Toutes nos formations sont en alternance, en promos de 12 étudiants, et 100&nbsp;% financées par l&apos;OPCO de ton entreprise. Zéro frais pour toi.
+          </p>
+        </div>
+      </section>
+
+      {/* LES 5 PÔLES */}
+      <section className="py-20 bg-cream">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 className="font-serif text-2xl md:text-3xl text-navy-deep mb-4 text-center">
+            Nos 5 pôles
+          </h2>
+          <div className="w-16 h-1 mx-auto bg-gold rounded-full mb-12" />
+          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {POLES.map((pole) => (
+              <li key={pole.slug}>
+                <Link
+                  href={`/poles/${pole.slug}`}
+                  className="block h-full bg-white rounded-xl p-6 shadow-sm border-t-4 border-gold hover:shadow-md transition-shadow"
+                >
+                  <span className="block font-serif text-lg text-navy-deep mb-1">{pole.name}</span>
+                  <span className="block text-gray-mid text-sm mb-4">{pole.accroche}</span>
+                  <span className="flex flex-wrap gap-2">
+                    {pole.formations.map((f) => (
+                      <span key={f.slug} className="px-2.5 py-1 bg-cream rounded-full text-xs font-semibold text-navy-deep">
+                        {f.label}
+                        {f.aVenir ? " · 2027" : ""}
+                      </span>
+                    ))}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="text-center text-gray-mid text-sm mt-8">
+            Nouveau en 2027 : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS, ouverture à partir d&apos;avril 2027.
           </p>
         </div>
       </section>

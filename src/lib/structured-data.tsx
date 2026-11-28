@@ -40,6 +40,21 @@ export function generateCourseJsonLd(formation: Formation) {
 }
 
 // FAQ
+/** Fil d'Ariane : Accueil, puis les étapes données (chemins relatifs). */
+export function generateBreadcrumbJsonLd(items: { name: string; path: string }[]) {
+  const all = [{ name: "Accueil", path: "/" }, ...items];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: all.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `https://cadp.pro${item.path === "/" ? "" : item.path}`,
+    })),
+  };
+}
+
 export function generateFAQJsonLd(faq: { question: string; answer: string }[]) {
   return {
     "@context": "https://schema.org",
@@ -59,7 +74,7 @@ export function generateFAQJsonLd(faq: { question: string; answer: string }[]) {
 export function generateContactJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": ["EducationalOrganization", "LocalBusiness"],
     "@id": "https://cadp.pro/#organization",
     name: "Campus Alternance Drôme Provence",
     alternateName: "CADP",

@@ -8,17 +8,10 @@ import CadpWordmark from "@/components/brand/CadpWordmark";
 import { RENTREE } from "@/data/rentree";
 import type { MenuFormation } from "@/lib/menu-formations";
 import NewTabHint from "@/components/ui/NewTabHint";
+import { POLES } from "@/data/poles";
 
-const formations = [
-  { href: "/formations/bts-mco", label: "BTS MCO", full: "Management Commercial Opérationnel" },
-  { href: "/formations/bts-ndrc", label: "BTS NDRC", full: "Négociation et Digitalisation de la Relation Client" },
-  { href: "/formations/bts-gpme", label: "BTS GPME", full: "Gestion de la PME" },
-  { href: "/formations/bts-cg", label: "BTS CG", full: "Comptabilité et Gestion" },
-  { href: "/formations/bts-mos", label: "BTS MOS", full: "Management Opérationnel de la Sécurité" },
-  { href: "/formations/bachelor-rqse", label: "Bachelor RQSE", full: "Responsable Qualité Sécurité Environnement" },
-  { href: "/formations/tp-advf", label: "TP ADVF", full: "Assistant de vie aux familles" },
-  { href: "/formations/bts-amrh", label: "BTS AMRH", full: "Administration, management et ressources humaines (rentrée 2027)" },
-];
+// Menu Formations : les 5 pôles et leurs formations (source : src/data/poles.ts)
+
 
 export default function Header({ menuFormations }: { menuFormations: MenuFormation[] }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -81,22 +74,36 @@ export default function Header({ menuFormations }: { menuFormations: MenuFormati
 
               {dropdownOpen && (
                 <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 z-50">
-                  <div className="bg-white rounded-xl shadow-2xl border border-navy-deep/10 py-2 min-w-[280px]">
-                    {formations.map((f) => (
-                      <Link
-                        key={f.href}
-                        href={f.href}
-                        className="block px-4 py-3 hover:bg-cream transition-colors"
-                      >
-                        <span className="font-semibold text-navy-deep">{f.label}</span>
-                        <span className="block text-xs text-gray-mid mt-0.5">{f.full}</span>
-                      </Link>
+                  <div className="bg-white rounded-xl shadow-2xl border border-navy-deep/10 p-4 w-[min(92vw,680px)] grid grid-cols-2 gap-x-6 gap-y-4">
+                    {POLES.map((pole) => (
+                      <div key={pole.slug}>
+                        <Link
+                          href={`/poles/${pole.slug}`}
+                          className="block px-2 py-1 text-xs font-semibold uppercase tracking-wide text-navy-deep/70 hover:text-navy-deep"
+                        >
+                          {pole.name}
+                        </Link>
+                        <ul>
+                          {pole.formations.map((f) => (
+                            <li key={f.slug}>
+                              <Link href={`/formations/${f.slug}`} className="block px-2 py-1.5 rounded-md hover:bg-cream transition-colors">
+                                <span className="font-semibold text-navy-deep text-sm">{f.label}</span>
+                                {f.aVenir && <span className="text-xs text-gray-mid"> · avril 2027</span>}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     ))}
+                    <Link href="/formations" className="col-span-2 px-2 pt-2 border-t border-navy-deep/10 text-sm font-semibold text-navy-deep underline decoration-gold decoration-2 underline-offset-4">
+                      Toutes les formations
+                    </Link>
                   </div>
                 </div>
               )}
             </div>
 
+            <NavLink href="/handicap" tone="dark">Handicap</NavLink>
             <NavLink href="/entreprises" tone="dark">Entreprises</NavLink>
             <NavLink href="/equipe" tone="dark">L&apos;équipe</NavLink>
             <NavLink href="/blog" tone="dark">Blog</NavLink>

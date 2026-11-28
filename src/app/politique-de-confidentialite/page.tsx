@@ -13,7 +13,7 @@ export default function PolitiqueConfidentialitePage() {
     <section className="py-20 bg-white">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <h1 className="font-serif text-3xl text-navy-deep mb-4">Politique de confidentialité</h1>
-        <p className="text-gray-mid text-sm mb-10">Dernière mise à jour : octobre 2026</p>
+        <p className="text-gray-mid text-sm mb-10">Dernière mise à jour : novembre 2026</p>
 
         <div className="space-y-10 text-sm leading-relaxed">
           {/* 1. Responsable de traitement */}
@@ -54,7 +54,8 @@ export default function PolitiqueConfidentialitePage() {
 
               <div>
                 <h3 className="font-semibold text-gray-dark mb-1">Candidature ou demande d&apos;information (/candidater)</h3>
-                <p>Données collectées : prénom, nom, email, téléphone, situation actuelle, formations souhaitées, question posée.</p>
+                <p>Données collectées : prénom, nom, email, téléphone, date de naissance (facultative), situation actuelle, formations souhaitées, question posée.</p>
+                <p className="mt-2">La date de naissance sert à identifier un candidat mineur. Pour un mineur, un représentant légal est ensuite demandé : il reçoit copie des messages du campus. L&apos;accord de présentation aux entreprises est donné par le jeune lui-même à partir de 15 ans, son représentant légal étant informé.</p>
               </div>
 
               <p>
@@ -107,7 +108,7 @@ export default function PolitiqueConfidentialitePage() {
           <div>
             <h2 className="font-serif text-xl text-navy-deep mb-3">5. Durée de conservation</h2>
             <p className="text-gray-mid">
-              Vos données personnelles sont conservées pendant une durée maximale de <strong className="text-gray-dark">3 ans après le dernier contact</strong>. Passé ce délai, elles sont supprimées ou anonymisées.
+              Candidatures et demandes enregistrées dans CADP Connect : <strong className="text-gray-dark">2 ans après le dernier contact</strong> pour un dossier non admis, puis anonymisation. Autres données (contact, Alternance Dating, informations de contrat) : <strong className="text-gray-dark">3 ans au plus après le dernier contact</strong>. Passé ces délais, elles sont supprimées ou anonymisées.
             </p>
           </div>
 

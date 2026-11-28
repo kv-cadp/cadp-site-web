@@ -102,7 +102,7 @@ export const events: CadpEvent[] = [
       "C2A ouvre son campus à Guilherand-Granges et recrute sa première promotion. Entrée en formation début février 2027. Venez nous rencontrer.",
   },
   // Journées portes ouvertes 2027 (dates données par la direction le 27/11/2026).
-  // Horaires du 20/03 et du 12/06 à confirmer : à ajouter ici dès qu'ils sont connus.
+  // Horaires confirmés le 28/11/2026 : 9 h à 16 h pour les trois journées.
   {
     slug: "jpo-2027-01-30",
     category: "jpo",
@@ -120,6 +120,8 @@ export const events: CadpEvent[] = [
     category: "jpo",
     title: "Journée portes ouvertes",
     date: "2027-03-20",
+    startTime: "09:00",
+    endTime: "16:00",
     location: "CADP Pierrelatte",
     shortDescription:
       "Deuxième journée portes ouvertes de la rentrée 2027 : campus, formations, recherche d'entreprise. Parents bienvenus.",
@@ -130,6 +132,8 @@ export const events: CadpEvent[] = [
     category: "jpo",
     title: "Journée portes ouvertes",
     date: "2027-06-12",
+    startTime: "09:00",
+    endTime: "16:00",
     location: "CADP Pierrelatte",
     shortDescription:
       "Dernière journée portes ouvertes avant la rentrée de septembre 2027 : il reste des places, viens en parler avec nous. Parents bienvenus.",

@@ -28,7 +28,13 @@ export default function FormationHero({ formation }: FormationHeroProps) {
         <p className="text-cream/80 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-8">
           {formation.heroSubtitle}
         </p>
-        <FormationHeroActions href={candidatureUrl(formation.code.toLowerCase(), "site_fiche_hero")} />
+        {formation.ouverture && (
+          <div className="inline-flex items-center gap-2 px-5 py-2.5 bg-gold/20 border border-gold/40 rounded-full mb-8">
+            <span className="size-2.5 rounded-full bg-gold animate-pulse" aria-hidden="true" />
+            <span className="text-gold font-semibold text-sm">Nouveau : {formation.ouverture}</span>
+          </div>
+        )}
+        <FormationHeroActions href={candidatureUrl(formation.candidatureCode ?? formation.code.toLowerCase(), "site_fiche_hero")} />
         <div className="flex flex-wrap justify-center gap-3 mb-10">
           <span className="px-4 py-2 bg-navy-light rounded-lg text-cream text-sm font-medium">
             {formation.level}

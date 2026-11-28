@@ -14,8 +14,20 @@ import {
 
 export type DatingPageKind = "lieu" | "candidat" | "employeur";
 
-/** Métadonnées des pages de lieu et d'inscription, calculées au rendu. */
+/**
+ * Métadonnées des pages de lieu et d'inscription, calculées au rendu. Les
+ * formulaires d'inscription (candidat, employeur) ne sont pas indexés : seule
+ * la page du lieu l'est (audit du 27/11/2026).
+ */
 export function buildDatingPageMetadata(
+  path: DatingPath,
+  kind: DatingPageKind,
+): Metadata {
+  const meta = buildDatingPageMetadataIndexable(path, kind);
+  return kind === "lieu" ? meta : { ...meta, robots: { index: false, follow: true } };
+}
+
+function buildDatingPageMetadataIndexable(
   path: DatingPath,
   kind: DatingPageKind,
 ): Metadata {
