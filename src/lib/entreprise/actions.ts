@@ -15,9 +15,11 @@ import { CODES_FORMATIONS } from "./codes";
 // Adresse de l'application : variable Vercel CADP_CONNECT_URL, propre à chaque environnement.
 const CADP_CONNECT_URL = process.env.CADP_CONNECT_URL?.trim().replace(/\/+$/, "");
 const TIMEOUT_MS = 8_000;
+// Message du plafond de CADP Connect (429), repris tel quel pour le limiteur du site.
+const MESSAGE_LIMITE = "Trop de demandes, réessayez plus tard.";
 
 const RATE_LIMIT_WINDOW_MS = 10 * 60_000;
-const RATE_LIMIT_MAX = 5;
+const RATE_LIMIT_MAX = 10;
 const rateLimitStore = new Map<string, { windowStart: number; count: number }>();
 
 function isRateLimited(ip: string): boolean {
@@ -63,8 +65,9 @@ export type DemandeEntreprise = z.input<typeof demandeSchema>;
 
 export type ResultatDemandeEntreprise =
   | { ok: true; statut: "cree" | "existant" }
+  // limite : trop de demandes (429 ou limiteur du site), message montré tel quel.
   // refus : demande refusée pour ses données (400) ; motif montré à l'employeur, sans secours.
-  | { ok: false; limite?: true; refus?: string };
+  | { ok: false; limite?: string; refus?: string };
 
 export async function transmettreDemandeEntreprise(payload: DemandeEntreprise): Promise<ResultatDemandeEntreprise> {
   const parsed = demandeSchema.safeParse(payload);
@@ -75,7 +78,7 @@ export async function transmettreDemandeEntreprise(payload: DemandeEntreprise): 
 
   const h = await headers();
   const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
-  if (isRateLimited(ip)) return { ok: false, limite: true };
+  if (isRateLimited(ip)) return { ok: false, limite: MESSAGE_LIMITE };
 
   const cle = process.env.SITE_PREINSCRIPTION_KEY;
   if (!CADP_CONNECT_URL) {
@@ -99,7 +102,9 @@ export async function transmettreDemandeEntreprise(payload: DemandeEntreprise): 
     if (response.ok && (body.statut === "cree" || body.statut === "existant")) {
       return { ok: true, statut: body.statut };
     }
-    if (response.status === 429) return { ok: false, limite: true };
+    if (response.status === 429) {
+      return { ok: false, limite: (body.error ?? MESSAGE_LIMITE).toString().slice(0, 300) };
+    }
     if (response.status === 400) {
       console.error("[entreprise] refus 400:", body.error ?? body.message);
       return { ok: false, refus: (body.error ?? body.message ?? "").toString().slice(0, 300) };

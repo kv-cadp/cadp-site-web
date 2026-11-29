@@ -68,8 +68,10 @@ export default function EntrepriseQuiz() {
     entreprise: "", commune: "", nom: "", prenom: "", email: "", telephone: "", fonction: "", commentaire: "",
   });
   const [contactEnvoi, setContactEnvoi] = useState<"idle" | "submitting" | "error">("idle");
-  // Motif d'une demande refusée pour ses données, ou "limite" quand trop de demandes sont envoyées
+  // Motif d'une demande refusée pour ses données (400)
   const [contactRefus, setContactRefus] = useState<string | null>(null);
+  // Message de CADP Connect quand trop de demandes sont envoyées (429), affiché tel quel
+  const [contactLimite, setContactLimite] = useState<string | null>(null);
 
   const progress = phase === "results" ? 100 : (step / totalSteps) * 100;
   const next = () => { if (step < totalSteps) { setStep(step + 1); window.scrollTo(0, 0); } };
@@ -115,7 +117,7 @@ export default function EntrepriseQuiz() {
     setNiveaux(new Set()); setQuand(""); setRythme(""); setPermisReq(""); setSamedi("");
     setResults([]); setShowContact(false); setContactSent(false);
     setContactForm({ entreprise: "", commune: "", nom: "", prenom: "", email: "", telephone: "", fonction: "", commentaire: "" });
-    setContactEnvoi("idle"); setContactRefus(null);
+    setContactEnvoi("idle"); setContactRefus(null); setContactLimite(null);
     window.scrollTo(0, 0);
   };
 
@@ -136,6 +138,7 @@ export default function EntrepriseQuiz() {
     }
     setContactEnvoi("submitting");
     setContactRefus(null);
+    setContactLimite(null);
 
     // Libellés lisibles des missions cochées (12 au plus)
     const libelles = [
@@ -169,8 +172,9 @@ export default function EntrepriseQuiz() {
         setContactEnvoi("idle");
         return;
       }
-      if (r.limite || r.refus !== undefined) {
-        setContactRefus(r.limite ? "limite" : r.refus ?? "");
+      if (r.limite !== undefined || r.refus !== undefined) {
+        setContactLimite(r.limite ?? null);
+        setContactRefus(r.limite !== undefined ? null : r.refus ?? "");
         setContactEnvoi("error");
         return;
       }
@@ -611,8 +615,8 @@ export default function EntrepriseQuiz() {
                   </div>
                   {contactEnvoi === "error" && (
                     <div role="alert" className="bg-error/10 border border-error/20 rounded-lg p-4 text-error text-sm mb-4">
-                      {contactRefus === "limite"
-                        ? "Trop de demandes ont été envoyées depuis votre connexion. Réessayez dans quelques minutes, ou appelez-nous au"
+                      {contactLimite !== null
+                        ? `${contactLimite} Vous pouvez aussi nous appeler au`
                         : contactRefus !== null
                           ? `Votre demande n'a pas pu être enregistrée${contactRefus ? ` : ${contactRefus}` : ". Vérifiez les informations saisies"}. Si le problème continue, appelez-nous au`
                           : "Une erreur est survenue. Appelez-nous directement au"}{" "}
