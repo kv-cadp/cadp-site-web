@@ -50,10 +50,16 @@ export default function TallyEmbed({ formId, title }: TallyEmbedProps) {
         premiereVue = false;
         return;
       }
-      const cadre = cadreRef.current;
-      if (cadre && cadre.getBoundingClientRect().top < 0) {
-        cadre.scrollIntoView({ block: "start" });
-      }
+      // Après le défilement propre au script Tally, qui place le cadre sous l'en-tête fixe.
+      window.setTimeout(() => {
+        const cadre = cadreRef.current;
+        if (!cadre) return;
+        // Marge sous l'en-tête fixe (scroll-mt-*) : en deçà, le haut du cadre est caché.
+        const marge = parseFloat(getComputedStyle(cadre).scrollMarginTop) || 0;
+        if (cadre.getBoundingClientRect().top < marge) {
+          cadre.scrollIntoView({ block: "start" });
+        }
+      }, 200);
     }
     window.addEventListener("message", surMessage);
     return () => window.removeEventListener("message", surMessage);
