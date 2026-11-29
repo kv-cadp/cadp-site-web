@@ -147,7 +147,7 @@ const missionLabels: Record<string, string> = {
   service_salle: "Service en salle et au bar",
   cuisine: "Production en restauration",
   reception: "Reception et reservations",
-  service_etab: "Entretien, linge et repas en EHPAD ou etablissement medico-social",
+  service_etab: "Entretien, linge et repas en etablissement medico-social",
 };
 
 export function generateEntreprisePDF(params: PDFParams) {

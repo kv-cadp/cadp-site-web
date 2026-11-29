@@ -134,7 +134,7 @@ export const missionSpecifiques = [
   { value: "service_salle", label: "Service en salle et au bar", desc: "Accueil des clients, commandes, service" },
   { value: "cuisine", label: "Production en restauration", desc: "Préparations simples, restauration rapide ou collective" },
   { value: "reception", label: "Réception et réservations", desc: "Hôtel, camping, accueil des clients en séjour" },
-  { value: "service_etab", label: "Entretien, linge et repas en EHPAD ou établissement médico-social", desc: "Bionettoyage, repas, linge, aide aux résidents" },
+  { value: "service_etab", label: "Entretien, linge et repas en établissement médico-social", desc: "Bionettoyage, repas, linge, aide aux résidents" },
 ];
 
 // ============================================================
