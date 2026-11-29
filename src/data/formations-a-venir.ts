@@ -39,7 +39,7 @@ export const formationsAVenir: Formation[] = [
     seoH1: "CAP CSHCR en alternance à Pierrelatte",
     heroTitle: "Accueillir, servir, faire revenir les clients.",
     heroSubtitle:
-      "Le CAP CSHCR te forme au service en salle, au bar et à l'accueil en hôtel. Un métier de contact, dans un secteur qui recrute toute l'année en Drôme provençale et en Ardèche.",
+      "Le CAP CSHCR te forme au service en salle, au bar et à l'accueil en hôtel. Un métier de contact, dans un secteur qui recrute en saison comme à l'année en Drôme provençale et en Ardèche.",
     shortDescription:
       "Service en salle, bar, accueil et étages en hôtel : le CAP CSHCR en alternance, dès la sortie de 3e. Ouverture en avril 2027.",
     duration: "2 ans",
@@ -184,6 +184,7 @@ export const formationsAVenir: Formation[] = [
         modules: [
           { name: "Français, histoire-géographie, enseignement moral et civique" },
           { name: "Mathématiques et physique-chimie" },
+          { name: "Langue vivante étrangère" },
           { name: "Prévention-santé-environnement" },
         ],
       },
@@ -252,19 +253,19 @@ export const formationsAVenir: Formation[] = [
     rhythm: rythmeNonFixe,
     competenceBlocks: [
       {
-        title: "CCP 1 : Accueillir et accompagner le client tout au long de son séjour",
+        title: "CCP 1 : Assurer les opérations relatives au séjour des clients",
         competences: [
-          "Traiter les demandes de réservation et les arrivées",
-          "Informer et conseiller les clients, y compris en anglais",
-          "Promouvoir l'offre de l'établissement et du territoire",
+          "Accueillir, informer et conseiller les clients, y compris en anglais",
+          "Traiter les demandes de réservation",
+          "Gérer les arrivées, le suivi du séjour et les départs",
         ],
       },
       {
-        title: "CCP 2 : Assurer le suivi de l'activité de l'établissement",
+        title: "CCP 2 : Assurer les opérations relatives au suivi de l'activité de l'établissement touristique",
         competences: [
-          "Contrôler les comptes des clients et clôturer la journée",
-          "Contribuer à la distribution en ligne et aux réservations sur les plateformes",
-          "Suivre les avis clients et l'e-réputation de l'établissement",
+          "Suivre l'activité de la journée, contrôler les comptes des clients et clôturer la caisse",
+          "Contribuer au développement commercial de l'établissement",
+          "Contribuer au suivi des avis clients et de l'e-réputation",
         ],
       },
     ],
@@ -276,7 +277,7 @@ export const formationsAVenir: Formation[] = [
           { name: "Anglais professionnel du tourisme" },
           { name: "Logiciels de gestion hôtelière" },
           { name: "Facturation, clôture et suivi de l'activité" },
-          { name: "Distribution en ligne et e-réputation" },
+          { name: "Développement commercial et e-réputation" },
         ],
       },
     ],
@@ -337,22 +338,22 @@ export const formationsAVenir: Formation[] = [
     heroSubtitle:
       "Le TP ASMS vous forme au nettoyage et au bionettoyage des locaux, au service du linge et des repas, et à l'accompagnement des résidents au quotidien, en EHPAD comme en établissement pour personnes handicapées.",
     shortDescription:
-      "Bionettoyage, service hôtelier et accompagnement des résidents en EHPAD ou établissement médico-social : le titre de niveau 3 en alternance. Ouverture en avril 2027.",
+      "Bionettoyage, linge et repas, accompagnement des résidents en EHPAD ou établissement médico-social : le titre de niveau 3 en alternance. Ouverture en avril 2027.",
     duration: "12 mois",
     level: "Niveau 3 (CAP/BEP)",
     rncp: "RNCP41365",
     rhythm: rythmeNonFixe,
     competenceBlocks: [
       {
-        title: "CCP 1 : Réaliser le nettoyage et le bionettoyage des locaux",
+        title: "CCP 1 : Réaliser le nettoyage et le bionettoyage des locaux en s'adaptant à la présence des résidents",
         competences: [
-          "Nettoyer les locaux en s'adaptant à la présence des résidents",
+          "Nettoyer les locaux et les sanitaires communs selon les modes opératoires",
           "Appliquer les protocoles de bionettoyage et de prévention des infections",
           "Assurer la traçabilité de ses interventions",
         ],
       },
       {
-        title: "CCP 2 : Contribuer aux prestations du service hôtelier",
+        title: "CCP 2 : Contribuer aux prestations du service hôtelier (linge et repas des résidents)",
         competences: [
           "Participer au service du linge des résidents et de l'établissement",
           "Contribuer au service des repas en chambre ou en salle à manger",
@@ -360,7 +361,7 @@ export const formationsAVenir: Formation[] = [
         ],
       },
       {
-        title: "CCP 3 : Contribuer à l'accompagnement du résident dans sa vie quotidienne",
+        title: "CCP 3 : Contribuer à l'accompagnement du résident dans sa vie quotidienne, en tenant compte de son projet personnalisé",
         competences: [
           "Communiquer avec le résident de manière adaptée et bienveillante",
           "Aider le résident dans ses déplacements et ses repas, selon les consignes de l'équipe soignante",
@@ -380,7 +381,7 @@ export const formationsAVenir: Formation[] = [
       },
     ],
     careers: [
-      { title: "Agent de service hôtelier", description: "EHPAD, résidences autonomie, établissements de santé." },
+      { title: "Agent de service en hébergement pour personnes âgées", description: "EHPAD, EHPA, résidences autonomie, petites unités de vie." },
       { title: "Agent de service hospitalier qualifié", description: "En appui de l'équipe soignante, dans le respect de sa fiche de poste." },
       { title: "Agent de service en établissement pour personnes handicapées", description: "Foyers et maisons d'accueil spécialisées." },
     ],

@@ -4,13 +4,25 @@ import Button from "@/components/ui/Button";
 import CTADating from "@/components/dating/CTADating";
 
 export const metadata = createPageMetadata({
-  title: "Recrutez un alternant au CADP | Entreprises",
+  title: "Recrutez un alternant à Pierrelatte, du CAP au Bac+3",
   description:
-    "Recrutez un alternant en BTS, Bachelor ou TP ADVF au CADP à Pierrelatte. Aide jusqu'à 5 000\u00a0€, formation financée par l'OPCO. Drôme, Ardèche, Vaucluse, Gard.",
+    "Recrutez un alternant du CAP au Bac+3 à Pierrelatte : commerce, gestion et RH, sécurité, hôtellerie-restauration, médico-social. Formation financée par l'OPCO.",
   path: "/entreprises",
 });
 
-const profils = [
+type Profil = {
+  besoin: string;
+  formation: string;
+  desc: string;
+  secteurs: string;
+  slug: string;
+  /** Formation pas encore ouverte : date d'entrée affichée sur la carte. */
+  ouverture?: string;
+};
+
+// Classées par pôle : commerce ; gestion, administration, RH ; sécurité, qualité,
+// environnement ; hôtellerie, restauration, tourisme ; sanitaire et social.
+const profils: Profil[] = [
   {
     besoin: "un commercial",
     formation: "BTS NDRC",
@@ -28,7 +40,7 @@ const profils = [
   {
     besoin: "un assistant de direction polyvalent",
     formation: "BTS GPME",
-    desc: "Il gère la compta, le courrier, les RH, la com'. Le bras droit du dirigeant.",
+    desc: "Il suit clients et fournisseurs, gère l'administratif et le personnel, et aide le dirigeant à piloter l'activité.",
     secteurs: "PME tous secteurs, artisans, TPE en croissance.",
     slug: "bts-gpme",
   },
@@ -40,40 +52,80 @@ const profils = [
     slug: "bts-cg",
   },
   {
-    besoin: "un responsable sécurité",
+    besoin: "un assistant RH ou un assistant de manager",
+    formation: "BTS AMRH",
+    desc: "Il appuie les managers (dossiers, plannings, réunions) et suit l'administration du personnel\u00a0: recrutement, formation, paie.",
+    secteurs: "Toute organisation, privée ou publique, dans tous les secteurs.",
+    slug: "bts-amrh",
+    ouverture: "Rentrée de septembre 2027",
+  },
+  {
+    besoin: "un chef d'équipe sécurité",
     formation: "BTS MOS",
-    desc: "Il encadre les agents, organise la sûreté, gère les incidents.",
-    secteurs: "Sites industriels, Tricastin, événementiel, surveillance.",
+    desc: "Il prépare les prestations de sécurité, encadre les agents et gère les incidents.",
+    secteurs: "Sécurité privée, sites industriels dont le Tricastin, grande distribution, hôpitaux, collectivités.",
     slug: "bts-mos",
   },
   {
     besoin: "un responsable QSE",
     formation: "Bachelor RQSE",
-    desc: "Il sécurise vos sites, tient vos certifications ISO et pilote la prévention des risques.",
+    desc: "Il déploie votre système de management QSE, prépare les audits et pilote la prévention des risques.",
     secteurs: "Industrie, énergie, BTP, agroalimentaire, sites du Tricastin.",
     slug: "bachelor-rqse",
+  },
+  {
+    besoin: "un serveur ou un barman",
+    formation: "CAP CSHCR",
+    desc: "Il accueille et conseille les clients, assure le service en salle et au bar, réceptionne et range les marchandises.",
+    secteurs: "Restaurants, cafés-brasseries, hôtels, villages vacances, campings.",
+    slug: "cap-cshcr",
+    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
+  },
+  {
+    besoin: "un employé polyvalent de restauration",
+    formation: "CAP PSR",
+    desc: "Il prépare et cuit des plats simples, conditionne les repas, sert les clients, tient la caisse et assure le nettoyage.",
+    secteurs: "Restauration collective (cantines, hôpitaux, EHPAD), restauration rapide, cafétérias.",
+    slug: "cap-psr",
+    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
+  },
+  {
+    besoin: "un réceptionniste",
+    formation: "TP Réceptionniste",
+    desc: "Il accueille vos clients en français et en anglais, traite les réservations, gère arrivées et départs, tient la caisse et suit les avis en ligne.",
+    secteurs: "Hôtels, campings, villages vacances, résidences de tourisme, locations saisonnières.",
+    slug: "tp-receptionniste",
+    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
   },
   {
     besoin: "une aide à domicile",
     formation: "TP ADVF",
     desc: "Elle accompagne les personnes fragiles, garde les enfants, intervient à domicile.",
-    secteurs: "Associations d'aide à domicile, EHPAD, structures médico-sociales.",
+    secteurs: "Associations et entreprises d'aide à domicile, particuliers employeurs, structures d'accueil spécialisées.",
     slug: "tp-advf",
+  },
+  {
+    besoin: "un agent de service médico-social",
+    formation: "TP ASMS",
+    desc: "Il assure le bionettoyage des locaux, le linge et le service des repas, et accompagne les résidents au quotidien.",
+    secteurs: "EHPAD, résidences autonomie, établissements pour personnes handicapées, entreprises de propreté du secteur.",
+    slug: "tp-asms",
+    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
   },
 ];
 
 const avantages = [
   {
     title: "Vous connaissez chaque alternant qu'on vous envoie",
-    text: "On ne transmet pas des CV au hasard. Nos promos font 12 étudiants — on connaît leurs forces, leurs faiblesses, leur projet. Quand on vous recommande quelqu'un, c'est parce qu'on pense que ça peut marcher.",
+    text: "On ne transmet pas des CV au hasard. Nos promos font 12 étudiants : on connaît leurs forces, leurs faiblesses, leur projet. Quand on vous recommande quelqu'un, c'est parce qu'on pense que ça peut marcher.",
   },
   {
     title: "Un interlocuteur, pas un standard",
-    text: "Laurent Aubret, co-directeur, est votre contact direct du premier appel jusqu'à la fin du contrat. Pas de plateforme, pas de ticket — un numéro de téléphone et quelqu'un qui décroche.",
+    text: "Laurent Aubret, co-directeur, est votre contact direct du premier appel jusqu'à la fin du contrat. Pas de plateforme, pas de ticket : un numéro de téléphone et quelqu'un qui décroche.",
   },
   {
     title: "On gère l'administratif avec vous",
-    text: "Contrat d'apprentissage, convention de formation, transmission OPCO, aide ASP — on vous accompagne sur chaque étape. Si c'est votre premier alternant, on vous guide de A à Z.",
+    text: "Contrat d'apprentissage, convention de formation, transmission OPCO, aide ASP : on vous accompagne sur chaque étape. Si c'est votre premier alternant, on vous guide de A à Z.",
   },
   {
     title: "On ne disparaît pas après la signature",
@@ -100,13 +152,13 @@ export default function EntreprisesPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button href="/entreprise-besoin" variant="gold" className="text-lg px-8 py-4">
-              Décrire mon besoin — 2 min
+              Décrire mon besoin (2 min)
             </Button>
             <a
               href="tel:+33475003456"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white text-white rounded-lg font-semibold text-lg hover:bg-white hover:text-navy-deep transition-all"
             >
-              <span>Appeler Laurent — <span className="whitespace-nowrap">04 75 00 34 56</span></span>
+              <span>Appeler Laurent au <span className="whitespace-nowrap">04 75 00 34 56</span></span>
             </a>
           </div>
         </div>
@@ -129,6 +181,11 @@ export default function EntreprisesPage() {
                 <div className="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-md hover:-translate-y-0.5 transition-all group h-full">
                   <p className="text-navy-deep font-serif text-lg mb-1">…{p.besoin}</p>
                   <p className="text-navy-deep font-bold text-sm mb-2">{p.formation}</p>
+                  {p.ouverture && (
+                    <p className="text-xs font-semibold text-navy-deep bg-cream rounded px-2 py-1 mb-3 inline-block">
+                      {p.ouverture}
+                    </p>
+                  )}
                   <p className="text-gray-mid text-sm leading-relaxed mb-3">{p.desc}</p>
                   <p className="text-xs text-gray-mid italic">{p.secteurs}</p>
                 </div>
@@ -149,7 +206,7 @@ export default function EntreprisesPage() {
           <p className="text-gray-mid text-center mb-10 max-w-2xl mx-auto leading-relaxed">
             Pour une PME de moins de 250 salariés qui recrute un alternant en BTS de 20 ans : le coût net est d&apos;environ{" "}
             <strong className="text-navy-deep">500&nbsp;€ par mois</strong>{" "}la première année, aide de l&apos;État déduite.
-            La formation est intégralement financée par votre OPCO — le CADP ne vous facture rien.
+            La formation est intégralement financée par votre OPCO : le CADP ne vous facture rien.
           </p>
 
           {/* Tableau */}
@@ -241,7 +298,7 @@ export default function EntreprisesPage() {
               href="tel:+33475003456"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-navy-deep transition-all"
             >
-              <span>Appeler Laurent — <span className="whitespace-nowrap">04 75 00 34 56</span></span>
+              <span>Appeler Laurent au <span className="whitespace-nowrap">04 75 00 34 56</span></span>
             </a>
           </div>
           <p className="text-cream/70 text-sm">

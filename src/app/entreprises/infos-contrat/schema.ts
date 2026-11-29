@@ -1,15 +1,20 @@
 import { z } from "zod";
 import { PHONE_FR_REGEX, SIRET_REGEX } from "@/lib/validation";
 
-// Ajouter "BTS AMRH" pour la rentrée 2027
+// Offre 2027, classée par pôle (même ordre que /entreprises).
 export const FORMATIONS_CONTRAT = [
-  "BTS MCO",
   "BTS NDRC",
+  "BTS MCO",
   "BTS GPME",
   "BTS CG",
+  "BTS AMRH",
   "BTS MOS",
   "Bachelor RQSE",
+  "CAP CSHCR",
+  "CAP PSR",
+  "TP Réceptionniste",
   "TP ADVF",
+  "TP ASMS",
   "Autre",
 ] as const;
 

@@ -673,7 +673,7 @@
       "@type": "Course",
       "@id": "https://cadp.pro/formations/tp-asms#course",
       "name": "Titre professionnel Agent de service médico-social (ASMS)",
-      "description": "Formation en apprentissage au bionettoyage, au service hôtelier et à l'accompagnement des résidents en EHPAD et établissement médico-social. Titre du ministère du Travail de niveau 3 (RNCP41365). Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "description": "Formation en apprentissage au bionettoyage, au service du linge et des repas et à l'accompagnement des résidents en EHPAD et établissement médico-social. Titre du ministère du Travail de niveau 3 (RNCP41365). Ouverture à partir d'avril 2027 à Pierrelatte.",
       "url": "https://cadp.pro/formations/tp-asms",
       "provider": {
         "@id": "https://cadp.pro/#organization"
