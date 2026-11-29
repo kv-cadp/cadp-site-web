@@ -49,7 +49,8 @@ export default function PolitiqueConfidentialitePage() {
 
               <div>
                 <h3 className="font-semibold text-gray-dark mb-1">Questionnaire entreprise (/entreprise-besoin)</h3>
-                <p>Données collectées : secteur d&apos;activité, effectif, missions souhaitées, critères de recrutement. Si vous choisissez d&apos;être recontacté(e) : nom de l&apos;entreprise, nom, prénom, fonction, email, téléphone.</p>
+                <p>Données collectées : secteur d&apos;activité, effectif, missions souhaitées, critères de recrutement. Si vous choisissez d&apos;être recontacté(e) : nom de l&apos;entreprise, commune, nom, prénom, fonction, email, téléphone, commentaire.</p>
+                <p className="mt-2">Les informations que vous saisissez (entreprise, commune, effectif, secteur, vos nom, prénom, fonction, courriel et téléphone, missions et formations souhaitées, commentaire) sont transmises au campus pour vous recontacter et étudier votre besoin d&apos;alternant. Base légale : intérêt légitime du campus à répondre à votre demande. Conservation : 3 ans après le dernier contact si aucune collaboration ne s&apos;engage ; 5 ans après la fin de la relation sinon. Destinataire : l&apos;équipe de direction du campus. Vos droits : <a href="mailto:dpo@cadp.pro" className="underline">dpo@cadp.pro</a>.</p>
               </div>
 
               <div>
@@ -59,7 +60,7 @@ export default function PolitiqueConfidentialitePage() {
               </div>
 
               <p>
-                Les candidatures, les demandes d&apos;information (/candidater) et les demandes de contact du questionnaire d&apos;orientation sont enregistrées dans <strong className="text-gray-dark">CADP Connect</strong>, l&apos;outil de recrutement du CADP (app.cadp.pro). Pour une candidature, une case à cocher recueille en plus votre accord pour que votre profil soit présenté aux entreprises qui recrutent des alternants.
+                Les candidatures, les demandes d&apos;information (/candidater), les demandes de contact du questionnaire d&apos;orientation et celles du questionnaire entreprise sont enregistrées dans <strong className="text-gray-dark">CADP Connect</strong>, l&apos;outil de recrutement du CADP (app.cadp.pro). Pour une candidature, une case à cocher recueille en plus votre accord pour que votre profil soit présenté aux entreprises qui recrutent des alternants.
               </p>
 
               <div>

@@ -13,10 +13,17 @@ import {
   entrepriseFormations,
 } from "@/data/orientation-entreprise";
 import NewTabHint from "@/components/ui/NewTabHint";
+import { transmettreDemandeEntreprise } from "@/lib/entreprise/actions";
+import { estCodeFormation } from "@/lib/entreprise/codes";
+import { envoyerParEmail } from "@/lib/preinscription/secours-email";
 
 type Phase = "quiz" | "results";
 
 const fmt = (n: number) => Math.round(n).toLocaleString("fr-FR") + " €";
+
+const EFFECTIF_LIBELLE: Record<string, string> = {
+  "1-10": "1 à 10 salariés", "11-49": "11 à 49 salariés", "50-249": "50 à 249 salariés", "250+": "250 salariés et plus",
+};
 
 const SLUG_BY_KEY: Record<string, string> = {
   mco: "bts-mco", ndrc: "bts-ndrc", gpme: "bts-gpme", cg: "bts-cg", mos: "bts-mos",
@@ -58,8 +65,13 @@ export default function EntrepriseQuiz() {
   const [showContact, setShowContact] = useState(false);
   const [contactSent, setContactSent] = useState(false);
   const [contactForm, setContactForm] = useState({
-    entreprise: "", nom: "", prenom: "", email: "", telephone: "", fonction: "", commentaire: "",
+    entreprise: "", commune: "", nom: "", prenom: "", email: "", telephone: "", fonction: "", commentaire: "",
   });
+  const [contactEnvoi, setContactEnvoi] = useState<"idle" | "submitting" | "error">("idle");
+  // Motif d'une demande refusée pour ses données (400)
+  const [contactRefus, setContactRefus] = useState<string | null>(null);
+  // Message de CADP Connect quand trop de demandes sont envoyées (429), affiché tel quel
+  const [contactLimite, setContactLimite] = useState<string | null>(null);
 
   const progress = phase === "results" ? 100 : (step / totalSteps) * 100;
   const next = () => { if (step < totalSteps) { setStep(step + 1); window.scrollTo(0, 0); } };
@@ -104,20 +116,94 @@ export default function EntrepriseQuiz() {
     setMissionsComm(new Set()); setMissionsAdmin(new Set()); setMissionsSpec(new Set());
     setNiveaux(new Set()); setQuand(""); setRythme(""); setPermisReq(""); setSamedi("");
     setResults([]); setShowContact(false); setContactSent(false);
-    setContactForm({ entreprise: "", nom: "", prenom: "", email: "", telephone: "", fonction: "", commentaire: "" });
+    setContactForm({ entreprise: "", commune: "", nom: "", prenom: "", email: "", telephone: "", fonction: "", commentaire: "" });
+    setContactEnvoi("idle"); setContactRefus(null); setContactLimite(null);
     window.scrollTo(0, 0);
   };
 
-  const submitContact = () => {
-    if (!contactForm.entreprise || !contactForm.nom || !contactForm.email || !contactForm.telephone) {
-      alert("Merci de remplir au minimum : entreprise, nom, email et téléphone.");
+  const submitContact = async () => {
+    const f = contactForm;
+    if (!f.entreprise.trim() || !f.commune.trim() || !f.prenom.trim() || !f.nom.trim() || !f.email.trim() || !f.telephone.trim()) {
+      alert("Merci de remplir au minimum : entreprise, commune, prénom, nom, email et téléphone.");
       return;
     }
-    const top3 = results.slice(0, 3).map((r, i) => `${i + 1}. ${r.formation.name} — ${r.formation.full}`).join("\n");
-    const subject = `Demande alternance — ${contactForm.entreprise}`;
-    const body = `ENTREPRISE : ${contactForm.entreprise}\nCONTACT : ${contactForm.prenom} ${contactForm.nom}\nFONCTION : ${contactForm.fonction || "-"}\nEMAIL : ${contactForm.email}\nTEL : ${contactForm.telephone}\n\nFORMATIONS RECOMMANDÉES :\n${top3}\n\nÉconomie estimée : ${fmt(sim.eco)}\n\n${contactForm.commentaire || ""}`;
-    window.location.href = `mailto:contact@cadp.pro?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setContactSent(true);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) {
+      alert("L'email n'est pas valide.");
+      return;
+    }
+    const tel = f.telephone.trim();
+    if (tel.length < 6 || tel.length > 30) {
+      alert("Le numéro de téléphone n'est pas valide.");
+      return;
+    }
+    setContactEnvoi("submitting");
+    setContactRefus(null);
+    setContactLimite(null);
+
+    // Libellés lisibles des missions cochées (12 au plus)
+    const libelles = [
+      ...missionCommerciales.filter((m) => missionsComm.has(m.value)),
+      ...missionAdministratives.filter((m) => missionsAdmin.has(m.value)),
+      ...missionSpecifiques.filter((m) => missionsSpec.has(m.value)),
+    ].map((m) => m.label.slice(0, 60)).slice(0, 12);
+    const top3 = results.slice(0, 3);
+    const secteurLibelle = entrepriseSecteurs.find((x) => x.value === secteur)?.label;
+    const effectifLibelle = EFFECTIF_LIBELLE[effectif];
+
+    try {
+      const r = await transmettreDemandeEntreprise({
+        raison_sociale: f.entreprise,
+        commune: f.commune,
+        prenom: f.prenom,
+        nom: f.nom,
+        fonction: f.fonction.trim() || undefined,
+        email: f.email,
+        telephone: f.telephone,
+        effectif: effectifLibelle,
+        secteur: secteurLibelle,
+        missions: libelles,
+        formations: top3.map((x) => x.key).filter(estCodeFormation),
+        commentaire: f.commentaire.trim() || undefined,
+        source: "site_questionnaire_entreprise",
+        url_source: "site_entreprise_besoin",
+      });
+      if (r.ok) {
+        setContactSent(true);
+        setContactEnvoi("idle");
+        return;
+      }
+      if (r.limite !== undefined || r.refus !== undefined) {
+        setContactLimite(r.limite ?? null);
+        setContactRefus(r.limite !== undefined ? null : r.refus ?? "");
+        setContactEnvoi("error");
+        return;
+      }
+    } catch {
+      // Action serveur injoignable : envoi de secours ci-dessous
+    }
+
+    // Secours : la demande part par e-mail à l'équipe
+    const envoye = await envoyerParEmail({
+      subject: `[CADP Entreprise] ${f.entreprise} (${f.commune})`,
+      from_name: `${f.prenom} ${f.nom}`,
+      email: f.email,
+      telephone: f.telephone,
+      entreprise: f.entreprise,
+      commune: f.commune,
+      fonction: f.fonction || "-",
+      effectif: effectifLibelle || "-",
+      secteur: secteurLibelle || "-",
+      missions: libelles.join(", ") || "-",
+      formations: top3.map((x, i) => `${i + 1}. ${x.formation.name} — ${x.formation.full}`).join("\n") || "-",
+      commentaire: f.commentaire || "-",
+      source: "site_entreprise_besoin",
+    });
+    if (envoye) {
+      setContactSent(true);
+      setContactEnvoi("idle");
+    } else {
+      setContactEnvoi("error");
+    }
   };
 
   const exportPDF = async () => {
@@ -501,18 +587,20 @@ export default function EntrepriseQuiz() {
                   <h3 className="font-serif text-lg text-navy-deep mb-4">Vos coordonnées</h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
                     {[
-                      { id: "entreprise", label: "Entreprise", required: true },
-                      { id: "nom", label: "Nom", required: true },
-                      { id: "prenom", label: "Prénom" },
-                      { id: "fonction", label: "Fonction" },
-                      { id: "email", label: "Email", required: true, type: "email" },
-                      { id: "telephone", label: "Téléphone", required: true, type: "tel" },
+                      { id: "entreprise", label: "Entreprise", required: true, max: 120, auto: "organization" },
+                      { id: "commune", label: "Commune", required: true, max: 80, auto: "address-level2" },
+                      { id: "prenom", label: "Prénom", required: true, max: 80, auto: "given-name" },
+                      { id: "nom", label: "Nom", required: true, max: 80, auto: "family-name" },
+                      { id: "fonction", label: "Fonction", max: 80, auto: "organization-title" },
+                      { id: "email", label: "Email", required: true, type: "email", max: 254, auto: "email" },
+                      { id: "telephone", label: "Téléphone", required: true, type: "tel", max: 30, auto: "tel" },
                     ].map((field) => (
                       <div key={field.id}>
-                        <label className="block text-xs font-semibold text-gray-mid mb-1">
-                          {field.label} {field.required && <span className="text-navy-deep">*</span>}
+                        <label htmlFor={`contact-${field.id}`} className="block text-xs font-semibold text-gray-mid mb-1">
+                          {field.label} {field.required && <span className="text-navy-deep" aria-hidden="true">*</span>}
                         </label>
-                        <input type={field.type || "text"}
+                        <input id={`contact-${field.id}`} type={field.type || "text"} maxLength={field.max}
+                          autoComplete={field.auto} required={field.required}
                           value={contactForm[field.id as keyof typeof contactForm]}
                           onChange={(e) => setContactForm({ ...contactForm, [field.id]: e.target.value })}
                           className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm focus:outline-none focus:border-navy-deep" />
@@ -520,14 +608,29 @@ export default function EntrepriseQuiz() {
                     ))}
                   </div>
                   <div className="mb-4">
-                    <label className="block text-xs font-semibold text-gray-mid mb-1">Commentaire</label>
-                    <textarea rows={3} value={contactForm.commentaire}
+                    <label htmlFor="contact-commentaire" className="block text-xs font-semibold text-gray-mid mb-1">Commentaire</label>
+                    <textarea id="contact-commentaire" rows={3} maxLength={2000} value={contactForm.commentaire}
                       onChange={(e) => setContactForm({ ...contactForm, commentaire: e.target.value })}
                       className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm focus:outline-none focus:border-navy-deep resize-none" />
                   </div>
-                  <button onClick={submitContact} className="px-6 py-3 bg-success text-white rounded-lg font-semibold text-sm hover:opacity-90 transition-all">
-                    Envoyer ma demande
+                  {contactEnvoi === "error" && (
+                    <div role="alert" className="bg-error/10 border border-error/20 rounded-lg p-4 text-error text-sm mb-4">
+                      {contactLimite !== null
+                        ? `${contactLimite} Vous pouvez aussi nous appeler au`
+                        : contactRefus !== null
+                          ? `Votre demande n'a pas pu être enregistrée${contactRefus ? ` : ${contactRefus}` : ". Vérifiez les informations saisies"}. Si le problème continue, appelez-nous au`
+                          : "Une erreur est survenue. Appelez-nous directement au"}{" "}
+                      <a href="tel:+33475003456" className="font-semibold underline">04 75 00 34 56</a>.
+                    </div>
+                  )}
+                  <button onClick={submitContact} disabled={contactEnvoi === "submitting"}
+                    className="px-6 py-3 bg-success text-white rounded-lg font-semibold text-sm hover:opacity-90 transition-all disabled:opacity-50 disabled:cursor-not-allowed">
+                    {contactEnvoi === "submitting" ? "Envoi en cours..." : "Envoyer ma demande"}
                   </button>
+                  <p className="mt-3 text-xs text-gray-mid">
+                    Vos informations sont transmises au campus pour vous recontacter.{" "}
+                    <Link href="/politique-de-confidentialite" className="underline">Politique de confidentialité</Link>.
+                  </p>
                 </div>
               )}
 
@@ -539,7 +642,7 @@ export default function EntrepriseQuiz() {
                     </svg>
                   </div>
                   <h3 className="font-serif text-navy-deep text-lg mb-2">Demande bien reçue !</h3>
-                  <p className="text-gray-mid text-sm">Un conseiller CADP vous recontactera rapidement.</p>
+                  <p className="text-gray-mid text-sm">L&apos;équipe de direction du campus vous rappellera rapidement.</p>
                   <p className="text-xs text-gray-mid mt-2">04 75 00 34 56 — contact@cadp.pro</p>
                 </div>
               )}
