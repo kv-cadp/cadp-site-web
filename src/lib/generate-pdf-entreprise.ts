@@ -56,8 +56,8 @@ const formationBenefits: Record<string, string> = {
   amrh: "Votre alternant sera forme a l'administration du personnel, a la preparation de la paie, au recrutement et a l'organisation du travail. Rentree 2027, au campus le jeudi et le vendredi.",
   cshcr: "Votre apprenti sera forme a l'accueil des clients, au service en salle et au bar, et aux mises en place. Ouverture en avril 2027, sous reserve d'habilitation.",
   psr: "Votre apprenti sera forme a la production simple, a l'assemblage et au service en restauration rapide ou collective, dans le respect de l'hygiene. Ouverture en avril 2027, sous reserve d'habilitation.",
-  recep: "Votre apprenti sera forme a l'accueil, aux reservations, au suivi du sejour et a la distribution en ligne. Ouverture en avril 2027, sous reserve d'habilitation.",
-  asms: "Votre apprenti sera forme au bionettoyage, au service hotelier (repas, linge) et a l'accompagnement des residents. Ouverture en avril 2027, sous reserve d'habilitation.",
+  recep: "Votre apprenti sera forme a l'accueil, aux reservations, au suivi du sejour et au developpement commercial. Ouverture en avril 2027, sous reserve d'habilitation.",
+  asms: "Votre apprenti sera forme au bionettoyage, au service du linge et des repas et a l'accompagnement des residents. Ouverture en avril 2027, sous reserve d'habilitation.",
 };
 
 // Compétences reformulées en langage entreprise
@@ -116,17 +116,17 @@ const rythmes: Record<string, string> = {
 };
 
 const debouches: Record<string, string[]> = {
-  mco: ["Responsable de magasin", "Chef de rayon", "Manager e-commerce", "Chargé de clientèle"],
-  ndrc: ["Business developer", "Commercial terrain", "Chargé d'affaires", "Responsable e-commerce"],
+  mco: ["Manageur adjoint", "Second de rayon", "Vendeur conseiller e-commerce", "Chargé de clientèle"],
+  ndrc: ["Commercial terrain", "Chargé d'affaires", "Conseiller client à distance", "Commercial e-commerce"],
   gpme: ["Assistant de gestion", "Office manager", "Assistant RH", "Assistant de direction"],
-  cg: ["Comptable", "Collaborateur en cabinet", "Gestionnaire de paie", "Contrôleur de gestion"],
+  cg: ["Comptable", "Collaborateur en cabinet", "Gestionnaire de paie", "Assistant contrôleur de gestion"],
   mos: ["Responsable sécurité", "Chef de poste", "Chargé de prévention", "Responsable d'exploitation"],
-  advf: ["Auxiliaire de vie", "Aide à domicile", "Garde d'enfants", "Agent en EHPAD"],
+  advf: ["Auxiliaire de vie", "Assistant de vie", "Aide à domicile", "Garde d'enfants à domicile"],
   amrh: ["Assistant RH", "Assistant de direction", "Gestionnaire administratif", "Chargé de recrutement junior"],
   cshcr: ["Serveur", "Employé de restaurant", "Employé de brasserie", "Employé d'étage"],
   psr: ["Agent polyvalent de restauration", "Employé de restauration collective", "Employé de restauration rapide"],
   recep: ["Réceptionniste d'hôtel", "Réceptionniste de camping", "Réceptionniste de nuit"],
-  asms: ["Agent de service hôtelier", "Agent de service hospitalier qualifié", "Agent en EHPAD"],
+  asms: ["Agent de service en EHPAD", "Agent de service hospitalier qualifié", "Agent de service en résidence autonomie"],
 };
 
 const missionLabels: Record<string, string> = {
@@ -147,7 +147,7 @@ const missionLabels: Record<string, string> = {
   service_salle: "Service en salle et au bar",
   cuisine: "Production en restauration",
   reception: "Reception et reservations",
-  service_etab: "Service hotelier en etablissement de soins",
+  service_etab: "Entretien, linge et repas en EHPAD ou etablissement medico-social",
 };
 
 export function generateEntreprisePDF(params: PDFParams) {

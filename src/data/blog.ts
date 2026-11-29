@@ -82,7 +82,7 @@ export const articles: BlogArticle[] = [
 
 <h2>Un cas concret pour la rentrée 2026 — un traiteur et un fleuriste de notre réseau</h2>
 
-<p>À l'automne 2025, un traiteur indépendant du bassin Drôme-Provence nous a contactés. Sa demande tenait en deux phrases : il voulait professionnaliser sa boutique en ligne et sa présence sur les réseaux sociaux, mieux gérer ses stocks périssables, et soulager son équipe sur la relation clientèle pendant les pics — mariages, événements, fêtes de fin d'année. Le profil cible, après quelques échanges, s'est imposé : un BTS Management Commercial Opérationnel, formation que nous ouvrons à la rentrée de septembre 2026.</p>
+<p>À l'automne 2025, un traiteur indépendant du bassin Drôme-Provence nous a contactés. Sa demande tenait en deux phrases : il voulait professionnaliser sa boutique en ligne et sa présence sur les réseaux sociaux, mieux gérer ses stocks périssables, et soulager son équipe sur la relation clientèle pendant les pics — mariages, événements, fêtes de fin d'année. Le profil cible, après quelques échanges, s'est imposé : un BTS Management Commercial Opérationnel, formation que nous avons ouverte à la rentrée de septembre 2026.</p>
 
 <p>Premier obstacle identifié ensemble : sur l'année, le besoin réel tournait autour de quatre jours par semaine en haute saison, un à deux jours sur les périodes creuses. Bien en dessous des 35 heures hebdomadaires d'un contrat d'apprentissage classique. La question d'arrêter là s'est posée — c'est ce que le dirigeant envisageait en arrivant chez nous.</p>
 
@@ -435,7 +435,7 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 
 <p>Pour la majorité des employeurs de moins de 250 salariés, <strong>le contrat d'apprentissage est plus avantageux financièrement</strong> : aide à l'embauche systématique, salaire minimum plus bas, et formation prise en charge par l'OPCO à un meilleur niveau (NPEC moyen entre 5 000\u00a0€ et 7 000\u00a0€ pour l'apprentissage, contre 3 843\u00a0€ pour la professionnalisation, financés à l'heure).</p>
 
-<p>Au CADP, toutes nos formations BTS et le Titre Pro ADVF sont éligibles à l'apprentissage.</p>
+<p>Au CADP, toutes nos formations, du CAP au Bachelor RQSE, sont préparées en apprentissage.</p>
 
 <h2>Le vrai calcul : coût vs valeur</h2>
 

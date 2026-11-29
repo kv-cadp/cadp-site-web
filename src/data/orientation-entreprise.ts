@@ -85,13 +85,13 @@ export const entrepriseFormations: Record<string, EntrepriseFormation> = {
     key: "recep", name: "TP Réceptionniste", full: "Réceptionniste en hôtellerie et hôtellerie de plein air", niveau: "Niveau 4 (Bac)", nc: 4,
     duree: "12 mois", dm: 12,
     desc: "Profil accueil et réservations pour les hôtels, campings et villages vacances. Bases d'anglais.",
-    missions: ["Accueillir les clients à l'arrivée et au départ", "Gérer les réservations et le planning des chambres ou emplacements", "Suivre le séjour et traiter les demandes", "Mettre à jour la distribution en ligne", "Suivre les avis clients et l'e-réputation"],
+    missions: ["Accueillir les clients à l'arrivée et au départ", "Gérer les réservations et le planning des chambres ou emplacements", "Suivre le séjour et traiter les demandes", "Contribuer au développement commercial de l'établissement", "Suivre les avis clients et l'e-réputation"],
     aVenir: A2027,
   },
   asms: {
     key: "asms", name: "TP ASMS", full: "Agent de Service Médico-Social", niveau: "Niveau 3 (CAP)", nc: 3,
     duree: "12 mois", dm: 12,
-    desc: "Profil service hôtelier en EHPAD ou en établissement médico-social. Aucun diplôme exigé.",
+    desc: "Profil entretien, linge et repas en EHPAD ou en établissement médico-social. Aucun diplôme exigé.",
     missions: ["Assurer le nettoyage et le bionettoyage des locaux", "Distribuer les repas et entretenir le linge", "Accompagner les résidents dans les gestes du quotidien", "Appliquer les protocoles d'hygiène", "Transmettre les informations à l'équipe soignante"],
     aVenir: A2027,
   },
@@ -134,7 +134,7 @@ export const missionSpecifiques = [
   { value: "service_salle", label: "Service en salle et au bar", desc: "Accueil des clients, commandes, service" },
   { value: "cuisine", label: "Production en restauration", desc: "Préparations simples, restauration rapide ou collective" },
   { value: "reception", label: "Réception et réservations", desc: "Hôtel, camping, accueil des clients en séjour" },
-  { value: "service_etab", label: "Service hôtelier en établissement de soins", desc: "Bionettoyage, repas, linge, aide aux résidents" },
+  { value: "service_etab", label: "Entretien, linge et repas en EHPAD ou établissement médico-social", desc: "Bionettoyage, repas, linge, aide aux résidents" },
 ];
 
 // ============================================================

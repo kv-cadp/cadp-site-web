@@ -12,7 +12,7 @@ export const metadata = {
 };
 
 const INTRO =
-  "Vous accueillez un(e) alternant(e) du Campus Alternance Drôme Provence — merci, et bienvenue ! Pour que notre CFA puisse établir le Cerfa du contrat, merci de renseigner les informations ci-dessous (environ 5 minutes). Elles seront transmises directement à notre CFA partenaire.";
+  "Vous accueillez un(e) alternant(e) du Campus Alternance Drôme Provence : merci, et bienvenue ! Pour que notre CFA puisse établir le Cerfa du contrat, merci de renseigner les informations ci-dessous (environ 5 minutes). Elles seront transmises directement à notre CFA partenaire.";
 
 export default function InfosContratPage() {
   return (

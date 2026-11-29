@@ -137,11 +137,11 @@ export const POLES: Pole[] = [
     metiers: [
       "Assistant de vie aux familles",
       "Aide à domicile",
-      "Agent de service hôtelier en EHPAD",
+      "Agent de service en EHPAD ou en résidence autonomie",
       "Agent de service en établissement médico-social",
     ],
     employeurs:
-      "Services d'aide à domicile, particuliers employeurs, EHPAD et résidences autonomie, établissements pour personnes handicapées, établissements de santé.",
+      "Services d'aide à domicile, particuliers employeurs, EHPAD et résidences autonomie, établissements pour personnes handicapées.",
     passerelles:
       "Le TP ADVF prépare au travail au domicile des personnes, le TP ASMS au travail en établissement. Les deux titres sont de niveau 3 et se complètent.",
     formations: [
