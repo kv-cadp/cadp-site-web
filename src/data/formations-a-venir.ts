@@ -381,7 +381,7 @@ export const formationsAVenir: Formation[] = [
       },
     ],
     careers: [
-      { title: "Agent de service en EHPAD", description: "EHPAD, résidences autonomie et petites unités de vie." },
+      { title: "Agent de service en hébergement pour personnes âgées", description: "EHPAD, EHPA, résidences autonomie, petites unités de vie." },
       { title: "Agent de service hospitalier qualifié", description: "En appui de l'équipe soignante, dans le respect de sa fiche de poste." },
       { title: "Agent de service en établissement pour personnes handicapées", description: "Foyers et maisons d'accueil spécialisées." },
     ],

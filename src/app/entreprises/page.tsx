@@ -105,7 +105,7 @@ const profils: Profil[] = [
     slug: "tp-advf",
   },
   {
-    besoin: "un agent de service en EHPAD",
+    besoin: "un agent de service médico-social",
     formation: "TP ASMS",
     desc: "Il assure le bionettoyage des locaux, le linge et le service des repas, et accompagne les résidents au quotidien.",
     secteurs: "EHPAD, résidences autonomie, établissements pour personnes handicapées, entreprises de propreté du secteur.",

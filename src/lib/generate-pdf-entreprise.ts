@@ -126,7 +126,7 @@ const debouches: Record<string, string[]> = {
   cshcr: ["Serveur", "Employé de restaurant", "Employé de brasserie", "Employé d'étage"],
   psr: ["Agent polyvalent de restauration", "Employé de restauration collective", "Employé de restauration rapide"],
   recep: ["Réceptionniste d'hôtel", "Réceptionniste de camping", "Réceptionniste de nuit"],
-  asms: ["Agent de service en EHPAD", "Agent de service hospitalier qualifié", "Agent de service en résidence autonomie"],
+  asms: ["Agent de service médico-social", "Agent de service hébergement", "Agent de service qualifié"],
 };
 
 const missionLabels: Record<string, string> = {
