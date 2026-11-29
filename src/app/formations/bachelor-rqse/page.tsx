@@ -30,19 +30,19 @@ const metierText =
 
 const blocs = [
   {
-    title: "Bloc 1 — Soutenir la direction dans l'élaboration de la stratégie QSE",
+    title: "Bloc 1 : Soutenir la direction dans l'élaboration de la stratégie QSE de l'organisation",
     text: "Tu cartographies les parties prenantes et les exigences clients, tu recenses les normes et certifications applicables, tu conduis une veille réglementaire et juridique permanente, tu produis le diagnostic interne et externe de l'organisation, tu analyses les risques majeurs et tu construis un plan d'actions de mise en conformité.",
   },
   {
-    title: "Bloc 2 — Communiquer et informer en lien avec l'activité QSE",
+    title: "Bloc 2 : Communiquer et informer en lien avec l'activité QSE de l'organisation",
     text: "Tu participes à la stratégie de communication QSE, tu conçois des supports adaptés à chaque cible, tu animes les réunions internes, tu transmets les informations dans les délais, tu appuies la direction en communication externe et tu contribues à la résolution de crise.",
   },
   {
-    title: "Bloc 3 — Déployer le système de management QSE",
+    title: "Bloc 3 : Déployer le système de management QSE de l'organisation",
     text: "Tu mets en place et tu formalises les processus métiers, tu contribues à la sécurisation du système d'information, tu animes un réseau de pilotes de processus, tu réalises des audits internes et externes et tu prépares les audits de certification.",
   },
   {
-    title: "Bloc 4 — Optimiser la performance du système de management QSE",
+    title: "Bloc 4 : Optimiser la performance du système de management QSE de l'organisation",
     text: "Tu construis les indicateurs et tableaux de bord de pilotage, tu évalues en continu l'efficacité du système, tu identifies les dysfonctionnements et leurs causes, tu prépares et animes la revue de direction, tu pilotes les plans d'amélioration et les mesures correctives.",
   },
 ];
@@ -65,7 +65,7 @@ const activites = [
 ];
 
 const evaluationText =
-  "Chaque bloc de compétences est évalué séparément et reste capitalisable. L'obtention du titre passe aussi par un rapport de mission : tu rends compte d'une mission QSE réelle menée en entreprise, puis tu la présentes à l'oral devant un jury (25 minutes de présentation, 15 minutes d'échange), validée à partir de 12/20. L'accès à cette épreuve suppose au moins 700 heures de présence effective en entreprise. La certification est aussi accessible par la VAE.";
+  "Chaque bloc de compétences est évalué séparément et reste capitalisable. Le titre s'obtient en validant les quatre blocs et une évaluation complémentaire, qui vérifie que tu sais mobiliser l'ensemble de tes compétences. Cette évaluation suppose au moins 700 heures d'activité en entreprise sur l'année (650 heures au minimum pour un motif exceptionnel). La certification est aussi accessible par la VAE.";
 
 const rythmePoints = [
   {
@@ -93,7 +93,7 @@ const romes = [
 ];
 
 const secteursText =
-  "Industrie (métallurgie, agroalimentaire, pharmaceutique, chimie, plasturgie), énergie et environnement, construction et BTP, transport et logistique, santé, services. Le profil QSE est particulièrement recherché dans les organisations engagées dans des démarches de certification ISO ou soumises à de fortes contraintes réglementaires, comme sur le bassin du Tricastin.";
+  "Industrie (métallurgie, agroalimentaire, pharmaceutique, chimie, automobile), énergie et environnement, construction et BTP, transport, santé, services et commerce. Le métier s'exerce surtout dans des structures de plusieurs dizaines à plusieurs centaines de salariés, en particulier celles engagées dans des démarches de certification ISO ou soumises à de fortes contraintes réglementaires, comme sur le bassin du Tricastin.";
 
 const marcheText =
   "Selon France Travail (T1 2025), près de 80\u00a0% des offres de Responsable QSE proposent une rémunération comprise entre 1 820\u00a0€ et 3 333\u00a0€ brut par mois, sur un marché marqué par une forte difficulté de recrutement. Autrement dit : un titre qui mène à l'emploi.";
@@ -104,12 +104,11 @@ const poursuiteText =
 const eligibilite = [
   "Tout BTS ou Bac+2 tertiaire, notamment GPME et MOS, dont les compétences en gestion des risques mènent naturellement au QSE",
   "BTS et Bac+2 techniques ou industriels (Maintenance, CRSA, PCEPC, DUT ou BUT HSE, Génie industriel)",
-  "Licence 2 ou équivalent, toutes orientations compatibles",
   "Salariés en reconversion vers les métiers de la qualité, de la sécurité et de l'environnement",
 ];
 
 const derogationText =
-  "À titre dérogatoire, l'accès est ouvert aux titulaires d'un Bac justifiant d'au moins 3 ans d'expérience professionnelle hors période d'alternance, une voie particulièrement adaptée aux parcours de reconversion. Un entretien de positionnement valide ton projet dans tous les cas.";
+  "À titre dérogatoire, l'accès est ouvert aux titulaires d'un Bac ou d'une autre certification de niveau 4 justifiant d'au moins 3 ans d'expérience professionnelle hors période d'alternance, une voie particulièrement adaptée aux parcours de reconversion. Un entretien de positionnement valide ton projet dans tous les cas.";
 
 const etapes = [
   {
@@ -133,7 +132,7 @@ const infos: [string, string][] = [
   ["Durée", "12 mois en alternance"],
   ["Rythme", "Regroupements : 12-13 semaines au campus, 39-40 en entreprise"],
   ["Coût pour l'alternant", "Gratuit, formation financée par l'OPCO"],
-  ["Prérequis", "Bac+2 validé (dérogation : Bac + 3 ans d'expérience)"],
+  ["Prérequis", "Bac+2 validé (dérogation : niveau 4 et 3 ans d'expérience)"],
   ["Certificateur", "CCI Portes de Normandie"],
   ["Prochaine rentrée", `Septembre ${RENTREE.annee}`],
   ["Places", "12 étudiants maximum"],
@@ -148,7 +147,7 @@ const faq = [
   {
     question: "Quels sont les prérequis pour intégrer le Bachelor RQSE ?",
     answer:
-      "Il faut être titulaire d'une certification de niveau 5 (Bac+2) validée. La formation est ouverte aux profils tertiaires comme techniques : un BTS GPME ou MOS, dont les compétences en gestion des risques mènent au QSE, autant qu'un BTS Maintenance, CRSA, PCEPC, un DUT ou BUT HSE ou Génie industriel, ou une L2. À titre dérogatoire, l'accès est aussi ouvert aux titulaires d'un Bac justifiant d'au moins 3 ans d'expérience professionnelle, une voie adaptée aux reconversions vers les métiers de la qualité, de la sécurité et de l'environnement.",
+      "Il faut être titulaire d'une certification de niveau 5 (Bac+2) validée. La formation est ouverte aux profils tertiaires comme techniques : un BTS GPME ou MOS, dont les compétences en gestion des risques mènent au QSE, autant qu'un BTS Maintenance, CRSA, PCEPC, un DUT ou BUT HSE ou Génie industriel. À titre dérogatoire, l'accès est aussi ouvert aux titulaires d'un Bac ou d'une autre certification de niveau 4 justifiant d'au moins 3 ans d'expérience professionnelle hors alternance, une voie adaptée aux reconversions vers les métiers de la qualité, de la sécurité et de l'environnement.",
   },
   {
     question: "Combien de temps dure la formation ?",
@@ -158,7 +157,7 @@ const faq = [
   {
     question: "Quels métiers après le Bachelor RQSE ?",
     answer:
-      "Responsable QSE, coordinateur QSE, animateur qualité ou HSE, chargé de mission QSE, préventeur des risques. Les métiers visés relèvent des codes ROME H1502, H1302 et F1204. Le marché manque de cadres : selon France Travail, le recrutement est marqué par une forte tension.",
+      "Animateur, chargé de mission, coordinateur, consultant ou responsable QSE, QHSE ou qualité, chargé de mission développement durable. Les métiers visés relèvent des codes ROME H1502, H1302 et F1204. Le marché manque de cadres : selon France Travail, le recrutement est marqué par une forte tension.",
   },
   {
     question: "Peut-on poursuivre ses études après le Bachelor RQSE ?",
@@ -308,7 +307,7 @@ export default function BachelorRQSEPage() {
       {/* PROGRAMME */}
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <SectionTitle subtitle="33 compétences professionnelles structurées en 14 activités.">
+          <SectionTitle subtitle="Les activités du métier, dans l'ordre des quatre blocs.">
             Le programme
           </SectionTitle>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-8">

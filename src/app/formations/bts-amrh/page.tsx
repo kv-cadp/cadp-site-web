@@ -15,9 +15,10 @@ import { candidatureUrl } from "@/lib/inscription";
 
 /**
  * BTS Administration, management et ressources humaines (AMRH), rentrée 2027.
- * Remplace le BTS SAM (Certif Info 121976, habilitation au 01/09/2027,
- * première session d'examen en 2029). Code RNCP non publié au 27/11/2026 :
- * à ajouter ici et dans schema-cadp.json dès sa publication.
+ * Référentiel : arrêté du 9 octobre 2026 (JO du 05/11/2026). Remplace le BTS SAM
+ * (dernière session en 2028) ; première session d'examen en 2029. Certif Info
+ * 121976. Code RNCP non trouvé au 30/11/2026 : à ajouter ici et dans
+ * schema-cadp.json dès sa publication.
  * Ouvre à la place du BTS GTLA (décision de la direction du 27/11/2026).
  */
 export const metadata = createPageMetadata({
@@ -29,16 +30,16 @@ export const metadata = createPageMetadata({
 
 const blocs = [
   {
-    title: "Gestion des activités et des processus",
-    text: "Tu organises le travail d'un service : planning, dossiers, réunions, déplacements, outils numériques. Tu repères ce qui coince et tu proposes une meilleure façon de faire.",
+    title: "Gérer les activités et les processus",
+    text: "Tu coordonnes l'action administrative d'un service, tu facilites la gestion des données et de l'information, tu optimises les processus administratifs et tu prends en charge un dossier en responsabilité.",
   },
   {
-    title: "Gestion des ressources humaines",
-    text: "Tu participes au recrutement, à l'intégration des nouveaux salariés, à la formation et à l'administration du personnel : contrats, absences, éléments de paie.",
+    title: "Gérer les ressources humaines",
+    text: "Tu contribues au recrutement et à l'intégration, tu participes à la gestion des emplois et des parcours professionnels, tu assures la gestion administrative du personnel et tu prépares les éléments de la paie.",
   },
   {
-    title: "Communication et performance collective",
-    text: "Tu fais circuler l'information, tu animes des réunions et des projets d'équipe, tu aides le manager à faire avancer tout le monde dans le même sens.",
+    title: "Communiquer au service de la performance collective",
+    text: "Tu communiques dans un contexte professionnel, en travail collaboratif, dans un projet événementiel et en situation de crise, pour aider le manager à faire avancer l'équipe dans le même sens.",
   },
   {
     title: "Culture économique, juridique et managériale",
@@ -50,9 +51,10 @@ const debouches = [
   "Assistant de direction",
   "Office manager",
   "Assistant de manager",
+  "Assistant administratif",
   "Assistant RH",
-  "Assistant recrutement",
   "Gestionnaire paie",
+  "Chargé de recrutement",
   "Gestionnaire administratif",
   "Technicien administratif",
 ];
@@ -61,7 +63,7 @@ const faq = [
   {
     question: "Quelle différence entre le BTS AMRH et le BTS SAM ?",
     answer:
-      "Le BTS Administration, management et ressources humaines remplace le BTS Support à l'action managériale (SAM). Il garde l'assistanat de direction et la gestion administrative, et donne une place plus large aux ressources humaines : recrutement, formation, administration du personnel, paie. La première session d'examen du nouveau diplôme a lieu en 2029 : c'est celle de la promo qui entre en septembre 2027.",
+      "Le BTS Administration, management et ressources humaines, créé par l'arrêté du 9 octobre 2026, remplace le BTS Support à l'action managériale (SAM). Il garde l'assistanat de direction et la gestion administrative, et donne une place plus large aux ressources humaines : recrutement, formation, administration du personnel, paie. La première session d'examen du nouveau diplôme a lieu en 2029 : c'est celle de la promo qui entre en septembre 2027.",
   },
   {
     question: "Le BTS AMRH est-il fait pour moi ?",
@@ -71,7 +73,7 @@ const faq = [
   {
     question: "Quels métiers après un BTS AMRH ?",
     answer:
-      "Assistant de direction, office manager, assistant RH, assistant recrutement, gestionnaire paie, gestionnaire ou technicien administratif. Ces postes existent dans toutes les entreprises, privées comme publiques, et dans tous les secteurs.",
+      "Assistant de direction, office manager, assistant de manager, assistant administratif, assistant RH, gestionnaire paie, chargé de recrutement, gestionnaire ou technicien administratif, y compris dans la fonction publique. Dans le privé, ces postes se trouvent surtout dans les structures de taille importante ; dans le public, dans toutes les structures.",
   },
   {
     question: "Quel est le salaire en alternance en BTS AMRH ?",
@@ -93,6 +95,7 @@ const faq = [
 const infos = [
   ["Diplôme", "BTS Administration, management et ressources humaines, diplôme d'État (remplace le BTS SAM)"],
   ["Niveau", "Bac+2 (niveau 5)"],
+  ["Référentiel", "Arrêté du 9 octobre 2026, première session d'examen en 2029"],
   ["Durée", "2 ans en alternance"],
   ["Rythme", "Jeudi et vendredi au campus, lundi à mercredi en entreprise"],
   ["Coût pour l'alternant", "Gratuit, formation financée par l'OPCO de l'entreprise"],
@@ -161,7 +164,7 @@ export default function BTSAMRHPage() {
             Le métier en un mot
           </SectionTitle>
           <p className="text-gray-mid text-center max-w-3xl mx-auto leading-relaxed">
-            Le titulaire du BTS AMRH organise le travail d&apos;un service, gère les dossiers administratifs et prend en charge une partie de la gestion du personnel : recrutement, intégration, formation, suivi des absences et de la paie. Il travaille aux côtés d&apos;un dirigeant, d&apos;un manager ou d&apos;un responsable RH, dans une PME comme dans une grande structure.
+            Le titulaire du BTS AMRH organise le travail d&apos;un service, gère les dossiers administratifs et prend en charge une partie de la gestion du personnel : recrutement, intégration, formation, suivi des absences et de la paie. Il travaille aux côtés d&apos;un dirigeant, d&apos;un manager ou d&apos;un responsable RH, surtout dans des entreprises de taille importante, des administrations et des collectivités.
           </p>
         </div>
       </section>
@@ -196,7 +199,7 @@ export default function BTSAMRHPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
             <div className="bg-cream rounded-lg p-5">
               <h3 className="font-semibold text-navy-deep text-sm mb-2">Assistanat de direction</h3>
-              <p className="text-gray-mid text-xs">PME, groupes industriels du Tricastin, cabinets, associations</p>
+              <p className="text-gray-mid text-xs">Groupes industriels du Tricastin, entreprises de taille importante, cabinets, associations</p>
             </div>
             <div className="bg-cream rounded-lg p-5">
               <h3 className="font-semibold text-navy-deep text-sm mb-2">Ressources humaines</h3>

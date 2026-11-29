@@ -51,7 +51,7 @@ const TP_ADVF: DatingFormationContent = {
     "Les employeurs du secteur demandent le permis B et un véhicule : les interventions se font au domicile des personnes, sur plusieurs communes dans la même journée.",
   job: "Aide à la toilette, aux repas et aux déplacements · entretien du cadre de vie · garde d'enfants · accompagnement aux actes de la vie quotidienne.",
   workplaces:
-    "Services d'aide à domicile · associations · EHPAD · particuliers employeurs. Un secteur qui recrute toute l'année.",
+    "Services d'aide à domicile · associations · entreprises de services à la personne · particuliers employeurs. Un secteur qui recrute toute l'année.",
   candidateClosing:
     "Venez avec un CV si vous en avez un. Sinon, venez quand même.",
   employerPitchTitle:

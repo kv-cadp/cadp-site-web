@@ -28,25 +28,26 @@ export const formations: Formation[] = [
     },
     competenceBlocks: [
       {
-        title: "Développer la relation client et assurer la vente conseil",
+        title: "Développement de la relation client et vente conseil",
         competences: [
-          "Collecter, analyser et exploiter l'information commerciale",
-          "Vendre dans un contexte omnicanal",
+          "Assurer la veille informationnelle",
+          "Réaliser des études commerciales",
+          "Vendre",
           "Entretenir la relation client",
-          "Fidéliser la clientèle",
         ],
       },
       {
-        title: "Animer et dynamiser l'offre commerciale",
+        title: "Animation, dynamisation de l'offre commerciale",
         competences: [
           "Élaborer et adapter en continu l'offre de produits et de services",
           "Organiser l'espace commercial",
           "Développer les performances de l'espace commercial",
           "Concevoir et mettre en place la communication commerciale",
+          "Évaluer l'action commerciale",
         ],
       },
       {
-        title: "Assurer la gestion opérationnelle",
+        title: "Gestion opérationnelle",
         competences: [
           "Gérer les opérations courantes",
           "Prévoir et budgétiser l'activité",
@@ -54,63 +55,58 @@ export const formations: Formation[] = [
         ],
       },
       {
-        title: "Manager l'équipe commerciale",
+        title: "Management de l'équipe commerciale",
         competences: [
           "Organiser le travail de l'équipe commerciale",
           "Recruter des collaborateurs",
           "Animer l'équipe commerciale",
-          "Évaluer les performances de l'équipe",
+          "Évaluer les performances de l'équipe commerciale",
         ],
       },
     ],
     program: [
       {
-        title: "Année 1 — Les fondamentaux",
+        title: "Année 1 : les fondamentaux",
         modules: [
           { name: "Développement de la relation client et vente conseil" },
-          { name: "Animation et dynamisation de l'offre commerciale" },
+          { name: "Animation, dynamisation de l'offre commerciale" },
           { name: "Culture générale et expression" },
           { name: "Langue vivante étrangère (anglais)" },
           { name: "Culture économique, juridique et managériale" },
-          { name: "Entrepreneuriat et management de projet" },
         ],
       },
       {
-        title: "Année 2 — L'approfondissement",
+        title: "Année 2 : l'approfondissement",
         modules: [
           { name: "Gestion opérationnelle" },
           { name: "Management de l'équipe commerciale" },
-          { name: "Culture économique, juridique et managériale appliquée" },
-          { name: "Développement commercial digital" },
+          { name: "Culture générale et expression" },
+          { name: "Langue vivante étrangère (anglais)" },
+          { name: "Culture économique, juridique et managériale" },
           { name: "Préparation à l'examen et dossiers professionnels" },
         ],
       },
     ],
     careers: [
       {
-        title: "Responsable de magasin",
-        description: "Tu gères un point de vente de A à Z : équipe, stock, chiffre d'affaires, merchandising.",
-        salary: "25 000 - 35 000\u00a0€ brut/an",
+        title: "Manageur(euse) adjoint(e)",
+        description: "Tu secondes le responsable d'un magasin ou d'un espace commercial : équipe, stock, chiffre d'affaires, mise en valeur de l'offre.",
       },
       {
-        title: "Chef de rayon",
-        description: "Tu animes et développes ton rayon en grande distribution ou magasin spécialisé.",
-        salary: "23 000 - 30 000\u00a0€ brut/an",
+        title: "Second(e) de rayon",
+        description: "Tu aides le chef de rayon à animer le rayon, à suivre les ventes et à organiser le travail de l'équipe.",
+      },
+      {
+        title: "Manageur(euse) d'une unité commerciale de proximité",
+        description: "Tu prends en charge une petite unité commerciale : accueil, approvisionnement, équipe et résultats.",
       },
       {
         title: "Chargé(e) de clientèle",
         description: "Tu accompagnes les clients dans leurs projets et développes un portefeuille fidèle.",
-        salary: "22 000 - 28 000\u00a0€ brut/an",
       },
       {
-        title: "Manager e-commerce",
-        description: "Tu pilotes la stratégie de vente en ligne : catalogue, promotions, expérience client.",
-        salary: "26 000 - 38 000\u00a0€ brut/an",
-      },
-      {
-        title: "Assistant(e) commercial(e)",
-        description: "Tu soutiens l'équipe commerciale dans la gestion des commandes et la relation client.",
-        salary: "22 000 - 26 000\u00a0€ brut/an",
+        title: "Vendeur(euse)-conseiller(ère) e-commerce",
+        description: "Tu conseilles les clients en ligne et suis leurs commandes, du premier contact à la fidélisation.",
       },
     ],
     furtherStudies: [
@@ -124,7 +120,7 @@ export const formations: Formation[] = [
     prerequisites: [
       "Baccalauréat général (toutes spécialités)",
       "Baccalauréat technologique STMG (spécialité Mercatique recommandée)",
-      "Baccalauréat professionnel Commerce / Vente / Accueil",
+      "Baccalauréat professionnel Métiers du commerce et de la vente ou Métiers de l'accueil",
       "Réorientation post-bac / reconversion professionnelle",
     ],
     faq: [
@@ -136,7 +132,7 @@ export const formations: Formation[] = [
       {
         question: "Quels métiers après un BTS MCO ?",
         answer:
-          "Le BTS MCO ouvre les portes du management commercial : responsable de magasin, chef de rayon, chargé de clientèle, manager e-commerce ou assistant commercial. Avec de l'expérience, tu peux évoluer vers des postes de directeur de point de vente ou responsable régional.",
+          "Dès l'obtention du BTS, tu peux devenir manageur adjoint, second de rayon, manageur d'une unité commerciale de proximité, chargé de clientèle ou vendeur-conseiller e-commerce. Avec de l'expérience, la fiche officielle du diplôme cite notamment chef de rayon, responsable e-commerce et manageur d'une unité commerciale.",
       },
       {
         question: "Peut-on poursuivre ses études après un BTS MCO ?",
@@ -181,12 +177,12 @@ export const formations: Formation[] = [
       {
         question: "Le BTS MCO est-il reconnu par l'État ?",
         answer:
-          "Oui. Le BTS MCO est un diplôme national de l'Éducation nationale, inscrit au RNCP (niveau 5). Au CADP, tu le prépares en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr).",
+          "Oui. Le BTS MCO est un diplôme national de l'enseignement supérieur, délivré par le ministère de l'Enseignement supérieur et inscrit au RNCP (niveau 5). Au CADP, tu le prépares en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr).",
       },
       {
         question: "Quels sont les prérequis pour intégrer le BTS MCO ?",
         answer:
-          "Tu peux intégrer le BTS MCO avec un baccalauréat général (toutes spécialités), un bac STMG (spécialité Mercatique recommandée), un bac professionnel Commerce, Vente ou Accueil. Les candidats en réorientation ou reconversion sont aussi les bienvenus.",
+          "Tu peux intégrer le BTS MCO avec un baccalauréat général (toutes spécialités), un bac STMG (spécialité Mercatique recommandée), un bac professionnel Métiers du commerce et de la vente ou Métiers de l'accueil. Les candidats en réorientation ou reconversion sont aussi les bienvenus.",
       },
     ],
     testimonial: {
@@ -232,14 +228,14 @@ export const formations: Formation[] = [
         competences: [
           "Cibler et prospecter la clientèle",
           "Négocier et accompagner la relation client",
-          "Organiser et animer un événement commercial",
+          "Organiser et animer un évènement commercial",
           "Exploiter et mutualiser l'information commerciale",
         ],
       },
       {
         title: "Relation client à distance et digitalisation",
         competences: [
-          "Maîtriser la relation client omnicanale",
+          "Maîtriser la relation omnicanale",
           "Animer la relation client digitale",
           "Développer la relation client en e-commerce",
         ],
@@ -255,7 +251,7 @@ export const formations: Formation[] = [
     ],
     program: [
       {
-        title: "Année 1 — Les fondamentaux",
+        title: "Année 1 : les fondamentaux",
         modules: [
           { name: "Relation client et négociation-vente" },
           { name: "Relation client à distance et digitalisation" },
@@ -266,41 +262,37 @@ export const formations: Formation[] = [
         ],
       },
       {
-        title: "Année 2 — L'approfondissement",
+        title: "Année 2 : l'approfondissement",
         modules: [
           { name: "Relation client et animation de réseaux" },
-          { name: "Négociation avancée et closing" },
-          { name: "Culture économique, juridique et managériale appliquée" },
-          { name: "Marketing digital et social selling" },
+          { name: "Culture générale et expression" },
+          { name: "Langue vivante étrangère (anglais)" },
+          { name: "Culture économique, juridique et managériale" },
+          { name: "Atelier de professionnalisation" },
           { name: "Préparation à l'examen et dossiers professionnels" },
         ],
       },
     ],
     careers: [
       {
-        title: "Business developer",
-        description: "Tu prospectes de nouveaux marchés et développes le chiffre d'affaires de l'entreprise.",
-        salary: "25 000 - 40 000\u00a0€ brut/an",
+        title: "Négociateur(trice) ou délégué(e) commercial(e)",
+        description: "Tu prospectes de nouveaux clients, présentes l'offre et négocies les contrats.",
       },
       {
         title: "Commercial(e) terrain",
         description: "Tu vas à la rencontre des clients, présentes les solutions et négocies les contrats.",
-        salary: "23 000 - 35 000\u00a0€ brut/an",
       },
       {
-        title: "Chargé(e) d'affaires",
-        description: "Tu gères un portefeuille de clients professionnels et construis des relations durables.",
-        salary: "26 000 - 38 000\u00a0€ brut/an",
+        title: "Chargé(e) d'affaires ou de clientèle",
+        description: "Tu gères un portefeuille de clients et construis des relations durables.",
       },
       {
-        title: "Responsable e-commerce",
-        description: "Tu pilotes la relation client en ligne, du premier clic à la fidélisation.",
-        salary: "26 000 - 36 000\u00a0€ brut/an",
+        title: "Animateur(trice) commercial(e) e-commerce",
+        description: "Tu animes la relation client d'un site marchand : offres, contacts, suivi et fidélisation.",
       },
       {
         title: "Conseiller(ère) commercial(e)",
         description: "Tu accueilles, conseilles et orientes les clients vers les solutions adaptées à leurs besoins.",
-        salary: "22 000 - 28 000\u00a0€ brut/an",
       },
     ],
     furtherStudies: [
@@ -314,7 +306,7 @@ export const formations: Formation[] = [
     prerequisites: [
       "Baccalauréat général (toutes spécialités)",
       "Baccalauréat technologique STMG",
-      "Baccalauréat professionnel Commerce / Vente / ARCU",
+      "Baccalauréat professionnel Métiers du commerce et de la vente ou Métiers de l'accueil",
       "Réorientation post-bac / reconversion",
     ],
     faq: [
@@ -326,7 +318,7 @@ export const formations: Formation[] = [
       {
         question: "Quels métiers après un BTS NDRC ?",
         answer:
-          "Le BTS NDRC mène aux métiers de la vente et de la négociation : business developer, commercial terrain, chargé d'affaires, conseiller commercial ou responsable e-commerce. Avec de l'expérience, tu peux évoluer vers des postes de directeur commercial.",
+          "Dès l'obtention du BTS : commercial terrain, négociateur, délégué commercial, chargé d'affaires ou de clientèle, technico-commercial, conseiller client à distance, animateur commercial e-commerce ou animateur réseau. Avec de l'expérience, la fiche officielle du diplôme cite notamment superviseur, responsable d'équipe, responsable e-commerce, responsable de secteur et chef de réseau.",
       },
       {
         question: "Quelle est la différence entre BTS NDRC et BTS MCO ?",
@@ -351,7 +343,7 @@ export const formations: Formation[] = [
       {
         question: "Peut-on faire du BTS NDRC en e-commerce ?",
         answer:
-          "Oui. Le BTS NDRC inclut un volet important de relation client à distance et de digitalisation. Tu apprends le social selling, le marketing digital et la gestion de la relation client en ligne, des compétences directement applicables en e-commerce.",
+          "Oui. Le bloc « Relation client à distance et digitalisation » t'apprend à maîtriser la relation omnicanale, à animer la relation client digitale et à développer la relation client en e-commerce : des compétences directement utiles sur un site marchand.",
       },
       {
         question: "Quel est le rythme de l'alternance au CADP ?",
@@ -397,9 +389,9 @@ export const formations: Formation[] = [
     shortName: "BTS GPME",
     heroTitle: "Le bras droit dont chaque PME a besoin. C'est toi.",
     heroSubtitle:
-      "Le BTS GPME te forme à la gestion administrative, commerciale et RH d'une petite ou moyenne entreprise. Tu deviens le couteau suisse indispensable au dirigeant.",
+      "Le BTS GPME te forme à la relation clients et fournisseurs, à la démarche qualité, à la gestion des risques et aux ressources humaines d'une petite ou moyenne entreprise. Tu deviens le couteau suisse indispensable au dirigeant.",
     shortDescription:
-      "Gère, organise, administre. Le BTS GPME te rend indispensable dans une PME : compta, RH, communication, gestion de projet. Le poste polyvalent par excellence.",
+      "Gère, organise, administre. Le BTS GPME te rend indispensable dans une PME : clients et fournisseurs, qualité, RH, communication. Le poste polyvalent par excellence.",
     duration: "2 ans",
     level: "Bac+2 — Niveau 5",
     rncp: "RNCP38363",
@@ -413,91 +405,92 @@ export const formations: Formation[] = [
     },
     competenceBlocks: [
       {
-        title: "Gérer la relation avec les clients et les fournisseurs de la PME",
+        title: "Gérer la relation clients et fournisseurs de la PME",
         competences: [
-          "Rechercher des clients par prospection ou suivi de la clientèle",
-          "Traiter la demande du client",
-          "Informer, conseiller, orienter et traiter les réclamations",
-          "Rechercher et sélectionner les fournisseurs",
-          "Passer les commandes d'achat et suivre l'exécution",
+          "Rechercher la clientèle par prospection ou par réponse à un appel d'offres",
+          "Administrer les ventes de la PME",
+          "Maintenir et développer la relation avec les clients de la PME",
+          "Rechercher et choisir des fournisseurs pour la PME",
+          "Suivre et contrôler les opérations d'achats de la PME",
+          "Suivre les opérations commerciales en comptabilité et suivre la trésorerie",
         ],
       },
       {
-        title: "Participer à la gestion des risques de la PME",
+        title: "Participer à la démarche qualité et à la gestion des risques de la PME",
         competences: [
-          "Conduire une veille",
-          "Accompagner la mise en place d'un travail en mode projet",
-          "Identifier, évaluer les risques et proposer des actions correctives",
-          "Évaluer et suivre les risques financiers",
+          "Conduire une veille au service de la démarche qualité et de la gestion des risques",
+          "Participer à la mise en place d'un travail en mode projet",
+          "Contribuer à la mise en place d'une démarche qualité au sein de la PME",
+          "Contribuer à la mise en place ou au renouvellement d'une certification, d'une norme ou d'un label",
+          "Prévenir les risques liés à la santé, à la sécurité et aux conditions de travail",
+          "Protéger les données et sensibiliser à la cybersécurité",
+          "Accompagner la transition écologique dans la PME",
         ],
       },
       {
-        title: "Gérer le personnel et contribuer à la GRH de la PME",
+        title: "Participer au fonctionnement et au développement de la PME",
         competences: [
-          "Assurer le suivi administratif du personnel",
-          "Préparer les éléments de la paie et communiquer sur ces éléments",
-          "Organiser les élections des représentants du personnel",
-          "Participer à la démarche qualité de vie au travail",
+          "Organiser les activités de la PME avec des outils adaptés",
+          "Participer au développement commercial de la PME",
+          "Contribuer à la mise en œuvre de la communication stratégique de la PME",
+          "Participer à l'analyse de l'activité de la PME",
+          "Participer au diagnostic financier de la PME",
+          "Participer à l'élaboration de tableaux de bord de la PME",
         ],
       },
       {
-        title: "Soutenir le fonctionnement et le développement de la PME",
+        title: "Contribuer à la gestion des ressources humaines de la PME",
         competences: [
-          "Représenter, analyser, améliorer le système d'information de la PME",
-          "Améliorer les processus support et organiser et suivre les activités",
-          "Participer au développement commercial national ou international",
-          "Contribuer à la mise en œuvre de la communication",
+          "Recruter et intégrer les salariés",
+          "Prendre en charge la gestion administrative des ressources humaines et les données associées",
+          "Accompagner le développement des compétences et le parcours professionnel",
+          "Contribuer aux relations collectives et au dialogue social",
         ],
       },
     ],
     program: [
       {
-        title: "Année 1 — Les fondamentaux",
+        title: "Année 1 : les fondamentaux",
         modules: [
-          { name: "Gérer la relation avec les clients et les fournisseurs" },
-          { name: "Participer à la gestion des risques de la PME" },
+          { name: "Gérer la relation clients et fournisseurs de la PME" },
+          { name: "Participer à la démarche qualité et à la gestion des risques de la PME" },
           { name: "Culture générale et expression" },
           { name: "Langue vivante étrangère (anglais)" },
           { name: "Culture économique, juridique et managériale" },
-          { name: "Outils numériques et gestion de projet" },
         ],
       },
       {
-        title: "Année 2 — L'approfondissement",
+        title: "Année 2 : l'approfondissement",
         modules: [
-          { name: "Gérer le personnel et contribuer à la GRH" },
-          { name: "Soutenir le fonctionnement et le développement de la PME" },
-          { name: "Culture économique, juridique et managériale appliquée" },
-          { name: "Communication interne et externe" },
+          { name: "Participer au fonctionnement et au développement de la PME" },
+          { name: "Contribuer à la gestion des ressources humaines de la PME" },
+          { name: "Culture générale et expression" },
+          { name: "Langue vivante étrangère (anglais)" },
+          { name: "Culture économique, juridique et managériale" },
           { name: "Préparation à l'examen et dossiers professionnels" },
         ],
       },
     ],
     careers: [
       {
-        title: "Assistant(e) de gestion PME",
-        description: "Tu gères l'administratif, le commercial et les RH d'une PME au quotidien.",
-        salary: "22 000 - 28 000\u00a0€ brut/an",
+        title: "Assistant(e) de gestion",
+        description: "Tu gères l'administratif, le commercial et le suivi des clients et des fournisseurs d'une PME au quotidien.",
       },
       {
-        title: "Assistant(e) RH",
-        description: "Tu contribues au recrutement, à la paie, aux congés et au suivi administratif du personnel.",
-        salary: "23 000 - 30 000\u00a0€ brut/an",
+        title: "Assistant(e) administratif(ve) et commercial(e)",
+        description: "Tu suis les devis, les commandes, la facturation et les relances, en lien avec les clients et les fournisseurs.",
       },
       {
-        title: "Office manager",
-        description: "Tu coordonnes le fonctionnement du bureau : services généraux, accueil, organisation.",
-        salary: "25 000 - 32 000\u00a0€ brut/an",
+        title: "Assistant(e) qualité",
+        description: "Tu participes à la démarche qualité de la PME : procédures, suivi des améliorations, préparation d'une certification ou d'un label.",
       },
       {
         title: "Assistant(e) de direction",
         description: "Tu assistes le dirigeant dans l'organisation, la communication et le suivi des projets.",
-        salary: "24 000 - 32 000\u00a0€ brut/an",
       },
       {
-        title: "Gestionnaire administratif(ve)",
-        description: "Tu traites les dossiers administratifs, la facturation et le suivi comptable de l'entreprise.",
-        salary: "22 000 - 27 000\u00a0€ brut/an",
+        title: "Coordinateur(trice) administratif(ve)",
+        description: "Tu organises les dossiers administratifs de l'entreprise et fais le lien entre les services et la direction.",
       },
     ],
     furtherStudies: [
@@ -511,7 +504,7 @@ export const formations: Formation[] = [
     prerequisites: [
       "Baccalauréat général (toutes spécialités)",
       "Baccalauréat technologique STMG (toutes spécialités)",
-      "Baccalauréat professionnel Gestion-Administration / AGOrA",
+      "Baccalauréat professionnel AGOrA (Assistance à la gestion des organisations et de leurs activités)",
       "Réorientation post-bac / reconversion",
     ],
     faq: [
@@ -523,12 +516,12 @@ export const formations: Formation[] = [
       {
         question: "Quels métiers après un BTS GPME ?",
         answer:
-          "Le BTS GPME mène à des postes polyvalents en PME : assistant de gestion, assistant RH, office manager, assistant de direction ou gestionnaire administratif. Tu peux aussi poursuivre vers une licence pro RH, management ou comptabilité.",
+          "Le référentiel du diplôme cite notamment : assistant de gestion, assistant polyvalent, assistant administratif et commercial, assistant commercial, assistant achat, assistant qualité, chargé de clientèle ou d'administration des ventes, coordinateur administratif, assistant de direction et secrétaire de direction. Tu peux aussi poursuivre vers une licence pro RH, management ou comptabilité.",
       },
       {
         question: "Quelle est la différence entre BTS GPME et BTS CG ?",
         answer:
-          "Le BTS GPME est polyvalent : gestion, RH, commercial, communication. Le BTS CG est spécialisé en comptabilité et finance. Si tu veux toucher à tout dans une PME, c'est le GPME. Si tu veux te concentrer sur les chiffres, c'est le CG.",
+          "Le BTS GPME est polyvalent : relation clients et fournisseurs, qualité et gestion des risques, RH, communication. Le BTS CG est spécialisé en comptabilité et finance. Si tu veux toucher à tout dans une PME, c'est le GPME. Si tu veux te concentrer sur les chiffres, c'est le CG.",
       },
       {
         question: "Le BTS GPME est-il difficile ?",
@@ -548,12 +541,17 @@ export const formations: Formation[] = [
       {
         question: "Le BTS GPME permet-il de travailler en RH ?",
         answer:
-          "Oui. Le BTS GPME inclut un volet important de gestion du personnel : recrutement, paie, formation, droit du travail. C'est une excellente porte d'entrée vers les métiers RH, surtout en PME où le poste est souvent polyvalent.",
+          "Oui. Un bloc entier du BTS GPME porte sur les ressources humaines : recruter et intégrer les salariés, gérer l'administration du personnel, accompagner le développement des compétences, contribuer au dialogue social. C'est une bonne porte d'entrée vers les métiers RH, surtout en PME où le poste est souvent polyvalent.",
       },
       {
         question: "Quel est le rythme de l'alternance au CADP en BTS GPME ?",
         answer:
           "Le rythme est de 2 jours au campus (lundi-mardi) et 3 jours en entreprise (mercredi, jeudi, vendredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. En PME, tu es rapidement impliqué dans toutes les missions de l'entreprise, ce qui accélère ta montée en compétences.",
+      },
+      {
+        question: "Le BTS GPME change-t-il pour la rentrée 2027 ?",
+        answer:
+          "Oui. Un nouveau référentiel, fixé par l'arrêté du 9 octobre 2026, s'applique aux étudiants qui entrent en septembre 2027 : leur examen aura lieu en 2029. Il compte quatre blocs professionnels, dont un bloc consacré à la démarche qualité et à la gestion des risques (santé et sécurité au travail, cybersécurité, transition écologique). Les blocs présentés sur cette page sont ceux du nouveau BTS.",
       },
       {
         question: "Peut-on poursuivre ses études après un BTS GPME ?",
@@ -609,80 +607,88 @@ export const formations: Formation[] = [
     },
     competenceBlocks: [
       {
-        title: "Traitement et contrôle des opérations comptables, fiscales et sociales",
+        title: "Analyse comptable, fiscale et sociale",
         competences: [
-          "Contrôler les documents commerciaux",
-          "Enregistrer et suivre les opérations comptables",
-          "Produire l'information fiscale",
-          "Gérer les relations sociales (paie, déclarations)",
+          "Comprendre le système d'information comptable et son contexte professionnel",
+          "Effectuer les traitements liés aux obligations comptables, fiscales et sociales",
+          "Appliquer les procédures de travail et de contrôle",
+          "Utiliser une documentation de référence et justifier ses choix",
         ],
       },
       {
-        title: "Situations de contrôle de gestion et d'analyse financière",
+        title: "Pratiques comptables fiscales et sociales",
         competences: [
-          "Analyser les résultats et la performance de l'entreprise",
-          "Établir et présenter les états financiers",
-          "Contribuer au contrôle de gestion",
-          "Élaborer des prévisions budgétaires",
+          "S'approprier un contexte professionnel et ses procédures",
+          "Utiliser les ressources du système d'information comptable pour gagner en efficacité",
+          "Expliquer et justifier les productions réalisées et la démarche suivie",
         ],
       },
       {
-        title: "Parcours de professionnalisation",
+        title: "Analyse de gestion et analyse financière",
         competences: [
-          "Analyser les processus de l'organisation",
-          "Utiliser le système d'information comptable",
-          "Contribuer à la fiabilisation de l'information comptable",
+          "Calculer et analyser les coûts de revient",
+          "Assurer la prévision et le suivi de l'activité, mettre en place une gestion budgétaire",
+          "Élaborer des tableaux de bord opérationnels",
+          "Analyser la performance, la rentabilité d'un investissement et l'équilibre financier",
+          "Analyser la trésorerie, la solvabilité et les modalités de financement",
+        ],
+      },
+      {
+        title: "Organisation du système d'information comptable",
+        competences: [
+          "Analyser le système d'information comptable",
+          "Contribuer à la performance et à la sécurisation du traitement des opérations",
+          "Assurer une veille réglementaire, fiscale et sociale",
+          "Rechercher et gérer les informations de l'organisation",
+          "Contribuer à la qualité du système d'information",
         ],
       },
     ],
     program: [
       {
-        title: "Année 1 — Les fondamentaux",
+        title: "Année 1 : les fondamentaux",
         modules: [
-          { name: "Contrôle et traitement comptable des opérations commerciales" },
-          { name: "Contrôle et production de l'information financière" },
+          { name: "Analyse comptable, fiscale et sociale" },
+          { name: "Pratiques comptables fiscales et sociales" },
           { name: "Culture générale et expression" },
           { name: "Langue vivante étrangère (anglais)" },
           { name: "Culture économique, juridique et managériale" },
-          { name: "Mathématiques appliquées à la gestion" },
+          { name: "Mathématiques" },
         ],
       },
       {
-        title: "Année 2 — L'approfondissement",
+        title: "Année 2 : l'approfondissement",
         modules: [
-          { name: "Gestion des obligations fiscales" },
-          { name: "Gestion des relations sociales (paie, déclarations)" },
-          { name: "Analyse et prévision de l'activité" },
-          { name: "Fiabilisation de l'information comptable et du SI" },
+          { name: "Analyse de gestion et analyse financière" },
+          { name: "Organisation du système d'information comptable" },
+          { name: "Culture générale et expression" },
+          { name: "Langue vivante étrangère (anglais)" },
+          { name: "Culture économique, juridique et managériale" },
+          { name: "Mathématiques" },
           { name: "Préparation à l'examen et dossiers professionnels" },
         ],
       },
     ],
     careers: [
       {
-        title: "Comptable",
-        description: "Tu tiens la comptabilité courante, établis les déclarations fiscales et prépares les bilans.",
-        salary: "24 000 - 32 000\u00a0€ brut/an",
+        title: "Assistant(e) comptable ou comptable unique",
+        description: "Tu tiens la comptabilité courante, prépares les déclarations fiscales et participes aux travaux de fin d'exercice.",
       },
       {
-        title: "Collaborateur en cabinet comptable",
+        title: "Collaborateur(trice) comptable en cabinet",
         description: "Tu gères un portefeuille de clients, de la saisie comptable jusqu'à la révision des comptes.",
-        salary: "24 000 - 34 000\u00a0€ brut/an",
       },
       {
         title: "Gestionnaire de paie",
         description: "Tu établis les bulletins de salaire, gères les déclarations sociales et le suivi des absences.",
-        salary: "24 000 - 30 000\u00a0€ brut/an",
       },
       {
-        title: "Assistant(e) de gestion financière",
+        title: "Assistant(e) en gestion financière et comptable",
         description: "Tu participes au suivi budgétaire, à la trésorerie et au reporting financier de l'entreprise.",
-        salary: "23 000 - 28 000\u00a0€ brut/an",
       },
       {
-        title: "Contrôleur de gestion junior",
-        description: "Tu analyses les coûts, construis les tableaux de bord et aides à la prise de décision.",
-        salary: "26 000 - 35 000\u00a0€ brut/an",
+        title: "Assistant(e) contrôleur(euse) de gestion",
+        description: "Tu analyses les coûts, construis des tableaux de bord et aides à la prise de décision.",
       },
     ],
     furtherStudies: [
@@ -695,7 +701,7 @@ export const formations: Formation[] = [
     prerequisites: [
       "Baccalauréat général (spécialité Mathématiques recommandée)",
       "Baccalauréat technologique STMG (spécialité Gestion-Finance recommandée)",
-      "Baccalauréat professionnel Métiers de la Gestion Administrative",
+      "Baccalauréat professionnel AGOrA (Assistance à la gestion des organisations et de leurs activités)",
       "Réorientation post-bac / reconversion",
     ],
     faq: [
@@ -707,7 +713,7 @@ export const formations: Formation[] = [
       {
         question: "Quels métiers après un BTS CG ?",
         answer:
-          "Le BTS CG mène aux métiers de la comptabilité et de la gestion : comptable, collaborateur en cabinet, gestionnaire de paie, assistant de gestion financière ou contrôleur de gestion junior. Avec de l'expérience ou une poursuite d'études, tu peux viser des postes de responsable comptable.",
+          "Le BTS CG mène aux métiers de la comptabilité et de la gestion : assistant comptable, comptable unique, collaborateur comptable en cabinet, gestionnaire comptable, comptable clients ou fournisseurs, gestionnaire de paie, assistant contrôleur de gestion ou assistant en gestion financière et comptable. Avec une poursuite d'études (DCG, puis DSCG), tu peux viser des postes à plus grandes responsabilités.",
       },
       {
         question: "Peut-on devenir expert-comptable avec un BTS CG ?",
@@ -780,7 +786,7 @@ export const formations: Formation[] = [
     heroSubtitle:
       "Le BTS MOS te forme au management des équipes de sécurité, à la gestion des risques et à la réglementation. Tu deviens le responsable qui sécurise les personnes et les biens.",
     shortDescription:
-      "Manage des équipes de sécurité, gère les risques, pilote les opérations. Le BTS MOS te prépare à devenir responsable dans un secteur qui recrute massivement.",
+      "Manage des équipes de sécurité, gère les risques, pilote les opérations. Le BTS MOS te prépare aux premiers postes d'encadrement de la sécurité privée.",
     duration: "2 ans",
     level: "Bac+2 — Niveau 5",
     rncp: "RNCP41000",
@@ -794,87 +800,93 @@ export const formations: Formation[] = [
     },
     competenceBlocks: [
       {
-        title: "Préparation et mise en œuvre d'une prestation de sécurité",
+        title: "Préparer et mettre en œuvre une prestation de sécurité",
         competences: [
-          "Préparer la prestation de sécurité",
-          "Mettre en œuvre la prestation de sécurité",
-          "Contrôler et évaluer la prestation de sécurité",
+          "Prendre en compte les besoins du client",
+          "Analyser les risques propres au site et à l'activité",
+          "Déterminer les moyens techniques et humains nécessaires",
+          "Établir une proposition de prestation et un dossier de sécurité",
+          "Construire des rétro-plannings",
+          "Mettre en œuvre une démarche qualité pour la prestation",
         ],
       },
       {
-        title: "Management des ressources humaines",
+        title: "Manager des ressources humaines",
         competences: [
-          "Gérer les plannings et les ressources humaines",
-          "Recruter et intégrer de nouveaux agents",
-          "Animer et manager les équipes de sécurité",
-          "Former et faire monter en compétences les agents",
+          "Recenser les ressources humaines disponibles et évaluer les besoins en compétences",
+          "Répartir les missions et planifier les activités",
+          "Transmettre les consignes et conduire une réunion de service",
+          "Participer au recrutement et établir des contrats de travail adaptés",
+          "Motiver les équipes, évaluer les salariés et gérer les conflits",
+          "Analyser, prévenir et gérer les risques au travail",
         ],
       },
       {
-        title: "Gestion de la relation client",
+        title: "Gérer la relation client",
         competences: [
-          "Analyser les besoins du client",
-          "Proposer des solutions de sécurité adaptées",
-          "Assurer le suivi et la satisfaction client",
+          "Élaborer une offre commerciale et la présenter avec des arguments",
+          "Mettre en place des outils de suivi de la prestation",
+          "Conduire une réunion avec le client",
+          "Gérer les relations avec les autres prestataires",
+          "Identifier les incidents et gérer leurs conséquences",
+          "Proposer des améliorations de la prestation",
         ],
       },
       {
-        title: "Participation à la gestion des risques",
+        title: "Participer à la sécurité globale",
         competences: [
-          "Identifier et évaluer les risques",
-          "Mettre en œuvre les mesures de prévention",
-          "Gérer les situations de crise et d'urgence",
+          "Identifier les risques liés au site ou à l'événement",
+          "Clarifier les responsabilités et la coordination avec les services de l'État",
+          "Appliquer les procédures et réglementations des partenaires institutionnels",
+          "Organiser des exercices de sécurité et de sûreté",
+          "Évaluer un risque ou une menace et mettre en œuvre les procédures adaptées",
+          "Analyser une situation d'accident et rédiger un rapport",
         ],
       },
     ],
     program: [
       {
-        title: "Année 1 — Les fondamentaux",
+        title: "Année 1 : les fondamentaux",
         modules: [
-          { name: "Préparation et mise en œuvre d'une prestation de sécurité" },
-          { name: "Management des ressources humaines de sécurité" },
+          { name: "Préparer et mettre en œuvre une prestation de sécurité" },
+          { name: "Manager des ressources humaines" },
           { name: "Culture générale et expression" },
           { name: "Langue vivante étrangère (anglais)" },
           { name: "Culture économique, juridique et managériale" },
-          { name: "Réglementation et cadre juridique de la sécurité" },
         ],
       },
       {
-        title: "Année 2 — L'approfondissement",
+        title: "Année 2 : l'approfondissement",
         modules: [
-          { name: "Gestion des risques et des situations de crise" },
-          { name: "Gestion de la relation client et développement commercial" },
-          { name: "Culture économique, juridique et managériale appliquée" },
-          { name: "Pilotage des activités de sécurité" },
+          { name: "Gérer la relation client" },
+          { name: "Participer à la sécurité globale" },
+          { name: "Culture générale et expression" },
+          { name: "Langue vivante étrangère (anglais)" },
+          { name: "Culture économique, juridique et managériale" },
           { name: "Préparation à l'examen et dossiers professionnels" },
         ],
       },
     ],
     careers: [
       {
-        title: "Responsable sécurité",
-        description: "Tu diriges les opérations de sécurité d'un site : équipes, plannings, procédures, incidents.",
-        salary: "26 000 - 38 000\u00a0€ brut/an",
+        title: "Chef de site ou chef de secteur",
+        description: "Tu encadres les agents d'un ou de plusieurs sites : plannings, consignes, contrôle de la prestation.",
       },
       {
-        title: "Chef de poste sécurité",
-        description: "Tu coordonnes les agents sur le terrain, gères les rondes et les interventions.",
-        salary: "24 000 - 32 000\u00a0€ brut/an",
+        title: "Chef de site nucléaire",
+        description: "Tu coordonnes la sécurité d'un site nucléaire, dans un cadre réglementaire strict.",
       },
       {
-        title: "Chargé(e) de prévention des risques",
-        description: "Tu identifies les menaces, mets en place les plans de prévention et formes les équipes.",
-        salary: "25 000 - 34 000\u00a0€ brut/an",
+        title: "Chef d'équipe en télésurveillance ou vidéoprotection",
+        description: "Tu encadres une équipe d'opérateurs et organises le traitement des alarmes et des images.",
       },
       {
-        title: "Responsable d'exploitation sécurité",
-        description: "Tu pilotes plusieurs sites, gères les contrats clients et assures la qualité des prestations.",
-        salary: "28 000 - 42 000\u00a0€ brut/an",
+        title: "Assistant(e) ou responsable d'exploitation",
+        description: "Tu suis l'exploitation de plusieurs sites, les contrats clients et la qualité des prestations.",
       },
       {
-        title: "Commercial(e) en sécurité privée",
-        description: "Tu développes le portefeuille clients et proposes des solutions de sécurité adaptées.",
-        salary: "25 000 - 40 000\u00a0€ brut/an",
+        title: "Chargé(e) d'affaires en sécurité privée",
+        description: "Tu développes le portefeuille clients et proposes des prestations de sécurité adaptées.",
       },
     ],
     furtherStudies: [
@@ -882,13 +894,12 @@ export const formations: Formation[] = [
       "Licence professionnelle Sécurité des biens et des personnes",
       "Licence professionnelle Management et gestion des organisations",
       "Bachelor Responsable sécurité",
-      "Titre professionnel Manager en sécurité (niveau 6)",
     ],
     prerequisites: [
       "Baccalauréat général ou technologique",
       "Baccalauréat professionnel Métiers de la Sécurité",
       "CQP Agent de sécurité + expérience",
-      "Réorientation / reconversion (carte professionnelle obligatoire)",
+      "Réorientation / reconversion",
     ],
     faq: [
       {
@@ -899,22 +910,22 @@ export const formations: Formation[] = [
       {
         question: "Quels métiers après un BTS MOS ?",
         answer:
-          "Le BTS MOS mène aux postes d'encadrement en sécurité privée : responsable sécurité, chef de poste, chargé de prévention des risques, responsable d'exploitation ou commercial en sécurité. C'est un secteur en forte demande de cadres.",
+          "Dès l'obtention du BTS, la fiche officielle du diplôme cite notamment : chef de site ou de secteur, chef de site nucléaire, chef d'équipe en télésurveillance ou en vidéoprotection, assistant ou responsable d'exploitation, chargé d'affaires ou de clientèle, coordinateur de sites. Avec de l'expérience : chef de service de sécurité incendie, chef ou directeur d'agence, responsable régional.",
       },
       {
         question: "Le BTS MOS donne-t-il la carte professionnelle de sécurité ?",
         answer:
-          "Le BTS MOS te permet d'obtenir la carte professionnelle délivrée par le CNAPS, obligatoire pour exercer dans la sécurité privée. Le diplôme est reconnu comme qualification suffisante pour l'obtention de cette carte.",
+          "Pas à lui seul. Le titulaire du BTS peut demander au CNAPS la carte professionnelle « Surveillance humaine et gardiennage » s'il a aussi obtenu au moins 10/20 à l'épreuve facultative du même nom et suivi le module facultatif correspondant (attestation d'assiduité). Cette carte est obligatoire pour exercer comme agent dans la sécurité privée.",
       },
       {
         question: "Faut-il avoir un casier judiciaire vierge pour le BTS MOS ?",
         answer:
-          "Oui, un casier judiciaire vierge (bulletin n°2) est requis pour obtenir la carte professionnelle du CNAPS. C'est une condition d'accès au secteur de la sécurité privée en France.",
+          "Pas forcément vierge, mais compatible avec le métier. Le CNAPS vérifie le bulletin n° 2 du casier judiciaire : une condamnation qui y figure et qui est incompatible avec l'exercice des fonctions peut entraîner un refus. Ce contrôle a lieu avant l'entrée dans une formation qui donne l'aptitude professionnelle d'agent (autorisation préalable), puis lors de la demande de carte professionnelle.",
       },
       {
-        question: "Le secteur de la sécurité recrute-t-il vraiment ?",
+        question: "Où travaille-t-on après un BTS MOS ?",
         answer:
-          "Oui, massivement. Le secteur de la sécurité privée en France emploie plus de 180 000 agents et manque cruellement de cadres formés. Le BTS MOS forme exactement les profils recherchés : des managers opérationnels capables de gérer des équipes.",
+          "La fiche officielle du diplôme cite trois types d'employeurs : les entreprises de sécurité privée, les services internes de sécurité des grandes entreprises (grande distribution, sites industriels, sites touristiques, sites tertiaires) et les services de sécurité des administrations, des hôpitaux et des collectivités. Autour de Pierrelatte, le bassin du Tricastin réunit de nombreux sites industriels.",
       },
       {
         question: "Comment trouver une entreprise pour l'alternance en BTS MOS ?",
@@ -924,7 +935,7 @@ export const formations: Formation[] = [
       {
         question: "Le BTS MOS est-il reconnu par l'État ?",
         answer:
-          "Oui, le BTS MOS est un diplôme national inscrit au RNCP (niveau 5, Bac+2). Au CADP, tu le prépares en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr). Le BTS MOS est reconnu par le CNAPS pour l'obtention de la carte professionnelle.",
+          "Oui, le BTS MOS est un diplôme national inscrit au RNCP (niveau 5, Bac+2). Au CADP, tu le prépares en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr). Avec l'épreuve facultative « Surveillance humaine et gardiennage », il permet de demander la carte professionnelle au CNAPS.",
       },
       {
         question: "Peut-on poursuivre ses études après un BTS MOS ?",
@@ -944,7 +955,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS MOS au CADP ?",
         answer:
-          "Candidature en ligne, entretien de motivation, vérification du casier judiciaire, puis accompagnement dans ta recherche d'entreprise. Places limitées à 12 par promo.",
+          "Candidature en ligne, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Selon ton parcours, une autorisation préalable du CNAPS peut être demandée avant l'entrée en formation : on fait le point avec toi. Places limitées à 12 par promo.",
       },
     ],
     testimonial: {
@@ -956,7 +967,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS MOS en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS Management Opérationnel de la Sécurité en alternance au CADP à Pierrelatte. Promos de 12 étudiants, secteur qui recrute massivement.",
+      "Prépare ton BTS Management Opérationnel de la Sécurité en alternance au CADP à Pierrelatte. Promos de 12 étudiants, premiers postes d'encadrement.",
   },
 
   // ============================================================
@@ -1058,7 +1069,7 @@ export const formations: Formation[] = [
         salary: "22 400 - 24 000\u00a0€ brut/an",
       },
       {
-        title: "Aide à domicile",
+        title: "Agent(e) à domicile",
         description: "Vous intervenez chez les personnes âgées ou en situation de handicap pour l'entretien du logement et l'accompagnement.",
         salary: "22 400 - 24 000\u00a0€ brut/an",
       },
@@ -1068,7 +1079,7 @@ export const formations: Formation[] = [
         salary: "22 400 - 23 000\u00a0€ brut/an",
       },
       {
-        title: "Auxiliaire de vie sociale",
+        title: "Auxiliaire de vie",
         description: "Vous accompagnez les personnes dépendantes dans le maintien de leur autonomie et de leur vie sociale.",
         salary: "22 400 - 25 000\u00a0€ brut/an",
       },
@@ -1125,7 +1136,7 @@ export const formations: Formation[] = [
       {
         question: "Le TP ADVF se fait-il en alternance ?",
         answer:
-          "Oui, uniquement en contrat d'apprentissage. Vous êtes salarié(e) d'une structure d'aide à domicile, d'une association ou d'un EHPAD, payé(e) chaque mois, et la formation est gratuite pour vous. Le contrat d'apprentissage est ouvert de 16 à 29 ans. Au-delà, des dérogations existent, notamment pour les personnes reconnues travailleurs handicapés (RQTH), pour qui il n'y a pas de limite d'âge : nous étudions votre situation avec vous.",
+          "Oui, uniquement en contrat d'apprentissage. Vous êtes salarié(e) d'un service d'aide à domicile, d'une association, d'une entreprise de services à la personne ou d'un particulier employeur, payé(e) chaque mois, et la formation est gratuite pour vous. Le contrat d'apprentissage est ouvert de 16 à 29 ans. Au-delà, des dérogations existent, notamment pour les personnes reconnues travailleurs handicapés (RQTH), pour qui il n'y a pas de limite d'âge : nous étudions votre situation avec vous.",
       },
       {
         question: "Quelles qualités faut-il pour être ADVF ?",
@@ -1140,7 +1151,7 @@ export const formations: Formation[] = [
       {
         question: "Comment se déroule l'examen du TP ADVF ?",
         answer:
-          "L'examen dure 2h20 et comprend une mise en situation professionnelle (1h15) avec un comédien jouant la personne aidée, un entretien technique (50 min) sur le handicap et l'enfant, et un entretien final (15 min) sur votre dossier professionnel.",
+          "L'examen dure 2h20 et comprend une mise en situation professionnelle (1h15), un entretien technique (50 min) et un entretien final (15 min) sur votre dossier professionnel.",
       },
       {
         question: "Comment s'inscrire au TP ADVF au CADP ?",
