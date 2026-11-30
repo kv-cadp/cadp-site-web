@@ -250,18 +250,19 @@ En apprentissage, la limite est de 29 ans révolus, avec des exceptions (travail
     category: "orientation",
     date: "Avril 2026",
     dateISO: "2026-04-04",
+    updatedDateISO: "2026-11-30",
     excerpt: "C'est la question qu'on nous pose le plus souvent au CADP. Les deux BTS sont dans l'univers du commerce, mais ils ne préparent pas du tout au même quotidien.",
     cta: "candidat",
     content: `
-<p>C'est la question qu'on nous pose le plus souvent au CADP. Et c'est normal : les deux BTS sont dans l'univers du commerce, les deux se font en alternance sur 2 ans, les deux mènent à des métiers bien payés. Alors pourquoi deux diplômes différents ? Parce qu'ils ne préparent pas du tout au même quotidien.</p>
+<p>C'est la question qu'on nous pose le plus souvent au CADP. Et c'est normal : les deux BTS sont dans l'univers du commerce, les deux se font en alternance sur 2 ans, les deux mènent à l'emploi dans le commerce. Alors pourquoi deux diplômes différents ? Parce qu'ils ne préparent pas du tout au même quotidien.</p>
 
 <h2>Le MCO gère un lieu. Le NDRC gère une relation.</h2>
 
 <p>La façon la plus simple de comprendre la différence : imagine-toi dans 3 ans.</p>
 
-<p>Avec un <strong>BTS MCO</strong>, tu es responsable d'un magasin, d'un rayon ou d'un espace commercial. Tu gères une équipe, tu organises la mise en rayon, tu analyses les chiffres de vente, tu animes des opérations commerciales. Ton terrain de jeu, c'est un point de vente — physique ou en ligne.</p>
+<p>Avec un <strong>BTS MCO</strong>, tu travailles dans un magasin, un rayon ou un espace commercial. Tu secondes le responsable, tu encadres une partie de l'équipe, tu organises la mise en rayon, tu analyses les chiffres de vente, tu animes des opérations commerciales. Ton terrain de jeu, c'est un point de vente, physique ou en ligne.</p>
 
-<p>Avec un <strong>BTS NDRC</strong>, tu es dehors. Tu prospectes de nouveaux clients, tu décroches des rendez-vous, tu négocies des contrats, tu développes un portefeuille. Ton terrain de jeu, c'est la relation client — en face-à-face, au téléphone ou sur le digital.</p>
+<p>Avec un <strong>BTS NDRC</strong>, tu es dehors. Tu prospectes de nouveaux clients, tu décroches des rendez-vous, tu négocies des contrats, tu développes un portefeuille. Ton terrain de jeu, c'est la relation client, en face-à-face, au téléphone ou sur le digital.</p>
 
 <h2>Le bon test en 3 questions</h2>
 
@@ -281,9 +282,9 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 
 <h2>Et en termes de débouchés ?</h2>
 
-<p>Les deux BTS ouvrent des portes. Le MCO mène aux postes de manager de rayon, responsable de magasin, chef de secteur, responsable e-commerce. Le NDRC mène aux postes de commercial terrain, business developer, chargé d'affaires, conseiller commercial.</p>
+<p>Les deux BTS mènent à un emploi dès la sortie. Le MCO ouvre les postes de manageur adjoint, second de rayon, manageur d'une unité commerciale de proximité, chargé de clientèle ou vendeur-conseiller e-commerce. Le NDRC ouvre les postes de commercial terrain, négociateur, délégué commercial, chargé d'affaires ou conseiller client à distance. Avec de l'expérience, les fiches officielles citent chef de rayon ou responsable e-commerce pour le MCO, responsable de secteur ou chef de réseau pour le NDRC.</p>
 
-<p>En termes de salaire, les fourchettes sont comparables en début de carrière (22 000 à 28 000\u00a0€ brut/an). La différence se joue à moyen terme : les profils NDRC performants accèdent souvent à des rémunérations variables (commissions) qui peuvent significativement augmenter le package.</p>
+<p>Côté rémunération, les deux métiers démarrent à des niveaux proches. Dans la vente, une partie variable (commissions) s'ajoute souvent au fixe.</p>
 
 <h2>Au CADP, qu'est-ce qui change ?</h2>
 
@@ -682,7 +683,8 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
     category: "orientation",
     date: "Avril 2026",
     dateISO: "2026-04-05",
-    excerpt: "Tu aimes toucher à tout ? Le BTS Gestion de la PME te forme à la compta, aux RH, à la com' et au commercial. Le profil polyvalent par excellence.",
+    updatedDateISO: "2026-11-30",
+    excerpt: "Tu aimes toucher à tout ? Le BTS Gestion de la PME te forme à la relation clients et fournisseurs, à la qualité, aux RH et à la communication. Le profil polyvalent par excellence.",
     cta: "candidat",
     content: `
 <p>Tu aimes toucher à tout ? Tu veux comprendre comment fonctionne une entreprise de l'intérieur — la compta, les RH, la com', les fournisseurs, les clients ? Le BTS Gestion de la PME est fait pour toi. Et en alternance, c'est encore mieux : tu apprends le métier en le faisant.</p>
@@ -703,15 +705,17 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <h2>Ce que tu apprends au CADP</h2>
 
-<p>La formation est organisée autour de 4 grands blocs de compétences :</p>
+<p>Pour les étudiants qui entrent en septembre 2027, le BTS GPME change de référentiel (arrêté du 9 octobre 2026, premier examen en 2029). La formation s'organise autour de 4 blocs de compétences professionnels :</p>
 
-<p><strong>Gérer la relation clients et fournisseurs (GRCF)</strong> — Tu apprends à gérer le cycle commercial complet : devis, commandes, factures, relances, litiges. Tu travailles sur des logiciels professionnels (EBP, Suite Office) et tu apprends à communiquer efficacement à l'oral comme à l'écrit.</p>
+<p><strong>Gérer la relation clients et fournisseurs de la PME.</strong> Tu recherches des clients par prospection ou en répondant à un appel d'offres, tu administres les ventes, tu choisis les fournisseurs, tu suis les achats, les opérations commerciales en comptabilité et la trésorerie. Tu travailles sur des logiciels professionnels (EBP, Suite Office).</p>
 
-<p><strong>Participer à la gestion des risques (GRI)</strong> — Tu identifies les risques de l'entreprise (financiers, juridiques, informatiques) et tu mets en place des procédures pour les réduire. C'est un bloc qui surprend souvent les étudiants par son côté stratégique.</p>
+<p><strong>Participer à la démarche qualité et à la gestion des risques de la PME.</strong> C'est le bloc qui change le plus. Tu conduis une veille, tu participes au travail en mode projet, à la démarche qualité et à l'obtention d'une certification, d'une norme ou d'un label. Tu contribues aussi à prévenir les risques pour la santé et la sécurité au travail, à protéger les données (cybersécurité) et à accompagner la transition écologique de l'entreprise.</p>
 
-<p><strong>Gérer les ressources humaines (GRH)</strong> — Tu participes au recrutement, tu gères les absences, tu prépares les éléments de paie, tu organises les formations. Dans une PME, les RH ne sont pas un service à part — c'est une compétence que tu maîtrises.</p>
+<p><strong>Participer au fonctionnement et au développement de la PME.</strong> Tu organises les activités avec des outils adaptés, tu participes au développement commercial et à la communication, à l'analyse de l'activité, au diagnostic financier et aux tableaux de bord du dirigeant.</p>
 
-<p><strong>Soutenir le fonctionnement et le projet de développement de la PME (SFPME)</strong> — Tu analyses la situation financière de l'entreprise, tu participes au montage de projets (ouverture d'un nouveau point de vente, lancement d'un produit), tu assistes le dirigeant dans ses décisions.</p>
+<p><strong>Contribuer à la gestion des ressources humaines de la PME.</strong> Tu participes au recrutement et à l'intégration des salariés, à la gestion administrative du personnel, au développement des compétences et au dialogue social. Dans une PME, les RH ne sont pas un service à part : c'est une compétence que tu maîtrises.</p>
+
+<p>S'y ajoutent la culture générale et expression, une langue vivante étrangère et la culture économique, juridique et managériale.</p>
 
 <h2>Pourquoi le GPME est idéal en alternance</h2>
 
@@ -731,7 +735,7 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <p><strong>Associations et collectivités</strong> — Les structures associatives et les petites collectivités recrutent des profils polyvalents capables de gérer à la fois l'administratif, la compta et la communication.</p>
 
-<p>En termes de salaire, un assistant de gestion PME débute entre 22 000 et 26 000\u00a0€ brut annuel. Avec 3-5 ans d'expérience, un office manager ou responsable administratif atteint 28 000 à 35 000\u00a0€.</p>
+<p>Les postes cités par le référentiel : assistant de gestion, assistant administratif et commercial, assistant commercial ou achat, assistant qualité, chargé d'administration des ventes, coordinateur administratif, assistant ou secrétaire de direction.</p>
 
 <h2>Le BTS GPME au CADP — ce qui fait la différence</h2>
 
@@ -743,9 +747,9 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <h2>Et après le BTS GPME ?</h2>
 
-<p>Tu peux entrer directement dans la vie active — c'est le choix de la majorité de nos diplômés, souvent embauchés dans leur entreprise d'alternance.</p>
+<p>Tu peux entrer directement dans la vie active, avec deux ans d'expérience dans ton entreprise d'alternance.</p>
 
-<p>Tu peux aussi poursuivre en licence professionnelle (gestion des organisations, RH, management) ou en bachelor (école de commerce, IAE). Le BTS GPME ouvre des portes vers des postes d'office manager, de responsable administratif et financier, ou de chargé de projet.</p>
+<p>Tu peux aussi poursuivre en licence professionnelle (gestion des organisations, RH, management) ou en bachelor (école de commerce, IAE). Au CADP, tu peux enchaîner sur le Bachelor RQSE (titre de niveau 6) : le bloc qualité et gestion des risques du BTS en est une bonne porte d'entrée.</p>
 `,
   },
   {
@@ -756,10 +760,11 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
     category: "orientation",
     date: "Avril 2026",
     dateISO: "2026-04-05",
-    excerpt: "La comptabilité a une réputation injuste. La réalité en 2026 : un métier en tension, digitalisé, au cœur de la stratégie des entreprises — et un des meilleurs taux d'insertion.",
+    updatedDateISO: "2026-11-30",
+    excerpt: "La comptabilité a une réputation injuste. La réalité en 2026 : un métier digitalisé, au cœur de la stratégie des entreprises, avec des cabinets qui peinent à recruter.",
     cta: "candidat",
     content: `
-<p>La comptabilité a une réputation injuste : ennuyeuse, répétitive, austère. La réalité en 2026, c'est un métier en tension, digitalisé, au cœur de la stratégie des entreprises — et un des BTS avec le meilleur taux d'insertion professionnelle en France.</p>
+<p>La comptabilité a une réputation injuste : ennuyeuse, répétitive, austère. La réalité en 2026, c'est un métier digitalisé, au cœur de la stratégie des entreprises, et des cabinets qui peinent à recruter.</p>
 
 <h2>Ce que fait un titulaire du BTS CG</h2>
 
@@ -777,7 +782,7 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <h2>Pourquoi le BTS CG est un choix stratégique</h2>
 
-<p><strong>Un marché de l'emploi en tension.</strong> Les cabinets d'expertise comptable peinent à recruter. En Drôme-Ardèche, la pénurie est réelle : les cabinets de Montélimar, Valence, Pierrelatte, Privas cherchent des collaborateurs formés. Un alternant en BTS CG qui fait ses preuves pendant 2 ans se voit proposer un CDI dans la grande majorité des cas.</p>
+<p><strong>Un marché de l'emploi en tension.</strong> Les cabinets d'expertise comptable peinent à recruter des collaborateurs formés. Un alternant qui a fait ses preuves pendant deux ans dans un cabinet ou un service comptable part avec une longueur d'avance.</p>
 
 <p><strong>Un diplôme qui ouvre la voie vers l'expertise.</strong> Le BTS CG est la première marche vers le DCG (Diplôme de Comptabilité et de Gestion) puis le DSCG et l'expertise comptable. Pour ceux qui visent loin, c'est un parcours balisé avec des perspectives de carrière et de rémunération excellentes.</p>
 
@@ -785,21 +790,17 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <h2>Ce que tu apprends au CADP</h2>
 
-<p>La formation couvre 6 processus complémentaires :</p>
+<p>Le BTS CG a été rénové : depuis la rentrée 2024, la formation s'organise autour de 4 blocs de compétences.</p>
 
-<p><strong>P1 — Contrôle et traitement comptable des opérations commerciales.</strong> Achats, ventes, TVA, suivi des créances et des dettes. C'est le socle du métier.</p>
+<p><strong>Analyse comptable, fiscale et sociale.</strong> Tu comprends le système d'information comptable et tu effectues les traitements liés aux obligations comptables, fiscales et sociales : achats, ventes, TVA, paie, déclarations. Tu appliques les procédures de contrôle et tu justifies tes choix.</p>
 
-<p><strong>P2 — Contrôle et production de l'information financière.</strong> Inventaire, écritures de régularisation, élaboration des comptes annuels. Tu apprends à produire un bilan et un compte de résultat.</p>
+<p><strong>Pratiques comptables fiscales et sociales.</strong> Tu t'appropries le contexte et les procédures d'une entreprise ou d'un cabinet, tu utilises les outils du système d'information comptable pour gagner en efficacité, et tu expliques ta démarche.</p>
 
-<p><strong>P3 — Gestion des obligations fiscales.</strong> Déclarations de TVA, d'IS, de CVAE, liasse fiscale. La fiscalité est un domaine où la précision et la rigueur sont essentielles.</p>
+<p><strong>Analyse de gestion et analyse financière.</strong> Coûts de revient, budgets, tableaux de bord, rentabilité d'un investissement, équilibre financier, trésorerie : c'est ici que la comptabilité devient un outil de pilotage. Tu apprends à lire la santé d'une entreprise comme un médecin lit une radio.</p>
 
-<p><strong>P4 — Gestion des relations sociales.</strong> Paie, contrats de travail, déclarations sociales, droit du travail. Un bloc de compétences de plus en plus valorisé par les employeurs.</p>
+<p><strong>Organisation du système d'information comptable.</strong> Tu analyses le système d'information, tu contribues à sécuriser le traitement des opérations, tu assures une veille réglementaire, fiscale et sociale et tu participes à la qualité de l'information.</p>
 
-<p><strong>P5 — Analyse et prévision de l'activité.</strong> Calcul de coûts, budgets, seuils de rentabilité, analyse de la performance. C'est ici que la comptabilité devient un outil de pilotage stratégique.</p>
-
-<p><strong>P6 — Analyse de la situation financière.</strong> Analyse du bilan, tableau de financement, ratios financiers. Tu apprends à lire la santé d'une entreprise comme un médecin lit une radio.</p>
-
-<p>À ça s'ajoutent les mathématiques appliquées (statistiques, probabilités, suites numériques) qui sont un vrai outil de travail en gestion.</p>
+<p>S'y ajoutent la culture générale et expression, une langue vivante étrangère, la culture économique, juridique et managériale et les mathématiques, un vrai outil de travail en gestion.</p>
 
 <h2>Le BTS CG en alternance — l'avantage concret</h2>
 
@@ -809,23 +810,21 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <h2>Les débouchés en Drôme-Ardèche</h2>
 
-<p><strong>Cabinets d'expertise comptable</strong> — C'est le débouché principal. Les cabinets de Montélimar, Valence, Pierrelatte, Aubenas recrutent en permanence. Un alternant formé sur leurs méthodes et leurs outils est un candidat idéal.</p>
+<p><strong>Cabinets d'expertise comptable</strong> : c'est le débouché principal. Un alternant formé aux méthodes et aux outils d'un cabinet est un candidat idéal pour y rester.</p>
 
 <p><strong>PME et ETI industrielles</strong> — Les entreprises du Tricastin, de la vallée du Rhône et de la Drôme provençale ont besoin de comptables juniors pour renforcer leurs services financiers.</p>
 
-<p><strong>Banques et assurances</strong> — Les compétences en analyse financière sont valorisées dans le secteur bancaire pour les postes de chargé de clientèle professionnelle.</p>
-
 <p><strong>Associations et collectivités</strong> — Comptabilité associative, gestion budgétaire publique : des postes stables et accessibles.</p>
 
-<p>En termes de rémunération, un comptable junior débute entre 24 000 et 28 000\u00a0€ brut annuel. Un collaborateur confirmé en cabinet atteint 32 000 à 40 000\u00a0€. Un expert-comptable diplômé : 50 000\u00a0€ et plus.</p>
+<p>Les premiers postes cités par la fiche officielle du diplôme : assistant comptable, comptable unique, collaborateur comptable, gestionnaire comptable, gestionnaire de paie, assistant contrôleur de gestion, assistant en gestion financière et comptable.</p>
 
 <h2>Le BTS CG au CADP — ce qui fait la différence</h2>
 
 <p><strong>Des promos de 12 étudiants.</strong> La comptabilité demande de la rigueur et de la compréhension — pas du par cœur. En petit groupe, le formateur pourra reprendre chaque point de blocage, vérifier que chaque étudiant maîtrise les mécanismes avant de passer au suivant.</p>
 
-<p><strong>Des formateurs issus du terrain.</strong> Les intervenants prévus pour le BTS CG auront une expérience réelle en cabinet et en entreprise. Ils enseigneront la comptabilité telle qu'elle se pratique, pas telle qu'elle s'écrit dans un manuel.</p>
+<p><strong>Des formateurs issus du terrain.</strong> Les intervenants du BTS CG ont une expérience réelle en cabinet et en entreprise. Ils enseignent la comptabilité telle qu'elle se pratique, pas telle qu'elle s'écrit dans un manuel.</p>
 
-<p><strong>Un accompagnement concret vers l'emploi.</strong> Notre réseau de cabinets comptables partenaires sur la Drôme et l'Ardèche préparera l'accueil de nos futurs alternants CG. On te mettra en relation directe.</p>
+<p><strong>Un accompagnement concret vers l'emploi.</strong> On t'accompagne dans ta recherche d'entreprise ou de cabinet, avec les Alternance Dating et notre réseau de partenaires en Drôme et en Ardèche.</p>
 
 <h2>Et après le BTS CG ?</h2>
 
@@ -836,16 +835,17 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
   },
   {
     slug: "bts-mos-alternance-securite-pierrelatte",
-    title: "BTS MOS en alternance à Pierrelatte : la sécurité, un secteur qui ne connaît pas le chômage",
+    title: "BTS MOS en alternance à Pierrelatte : manager la sécurité au cœur du Tricastin",
     metaTitle: "BTS MOS en alternance : sécurité et Tricastin",
     metaDescription: "BTS MOS en alternance à Pierrelatte, au cœur du Tricastin. Management de la sécurité, débouchés nucléaire et industrie, salaires. Guide complet CADP.",
     category: "orientation",
     date: "Avril 2026",
     dateISO: "2026-04-05",
-    excerpt: "185 000 salariés, une croissance continue, et un manque de cadres qualifiés. Le BTS MOS forme les managers de la sécurité — et à Pierrelatte, les débouchés sont à la porte du campus.",
+    updatedDateISO: "2026-11-30",
+    excerpt: "Le BTS MOS forme les encadrants de la sécurité privée. Et à Pierrelatte, au cœur du Tricastin, les sites industriels sont à la porte du campus.",
     cta: "candidat",
     content: `
-<p>La sécurité privée en France, c'est 185 000 salariés, un chiffre d'affaires en croissance continue, et un problème récurrent : le manque de cadres qualifiés. Le BTS Management Opérationnel de la Sécurité (MOS) forme ces cadres. Et à Pierrelatte, au cœur du bassin nucléaire du Tricastin, les débouchés sont à la porte du campus.</p>
+<p>La sécurité privée a besoin d'encadrants formés : chefs de site, chefs de secteur, responsables d'exploitation. Le BTS Management Opérationnel de la Sécurité (MOS) forme ces profils. Et à Pierrelatte, au cœur du bassin industriel et nucléaire du Tricastin, les employeurs sont à la porte du campus.</p>
 
 <h2>Ce que fait un titulaire du BTS MOS</h2>
 
@@ -866,7 +866,7 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <h2>Pourquoi Pierrelatte est l'endroit idéal pour un BTS MOS</h2>
 
-<p>Le site nucléaire du Tricastin est le plus grand site nucléaire d'Europe. Il concentre des dizaines de sous-traitants en sécurité et sûreté qui opèrent 24h/24, 365 jours par an. Les besoins en encadrement sécurité sont permanents et croissants.</p>
+<p>Le site nucléaire du Tricastin, à quelques kilomètres du campus, fonctionne 24 heures sur 24, toute l'année, avec de nombreux prestataires, dont la sécurité et la sûreté. La fiche officielle du BTS MOS cite d'ailleurs le poste de chef de site nucléaire parmi les premiers emplois.</p>
 
 <p>Mais ce n'est pas le seul débouché local :</p>
 
@@ -875,22 +875,24 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 <li><strong>Événementiel</strong> : festivals, salons professionnels, événements sportifs.</li>
 <li><strong>Grande distribution</strong> : responsables sécurité de centres commerciaux et d'hypermarchés.</li>
 <li><strong>Collectivités</strong> : sécurité des bâtiments publics, vidéoprotection urbaine.</li>
-<li><strong>Entreprises de sécurité privée</strong> : Securitas, Fiducial, ICTS, Onet Sécurité — toutes présentes sur le bassin.</li>
+<li><strong>Entreprises de sécurité privée</strong> : gardiennage, télésurveillance, sûreté de sites industriels.</li>
 </ul>
 
 <p>Former un cadre en sécurité à Pierrelatte, c'est le former là où les employeurs se trouvent.</p>
 
 <h2>Ce que tu apprends au CADP</h2>
 
-<p><strong>DA1 — Réalisation d'un diagnostic de sécurité et de sûreté.</strong> Tu apprends à analyser un site, identifier les menaces (intrusion, vol, incendie, actes de malveillance), évaluer les vulnérabilités et proposer des solutions adaptées. C'est la compétence qui différencie un cadre d'un exécutant.</p>
+<p>Le BTS MOS a été rénové pour la rentrée 2025. Il s'organise autour de 4 blocs de compétences.</p>
 
-<p><strong>DA3 — Gestion de la relation client.</strong> La sécurité est un service. Tu apprends à répondre à un appel d'offre, à rédiger une proposition commerciale, à gérer la relation avec le donneur d'ordre, à mesurer la satisfaction client.</p>
+<p><strong>Préparer et mettre en œuvre une prestation de sécurité.</strong> Tu prends en compte les besoins du client, tu analyses les risques propres au site et à l'activité, tu détermines les moyens humains et techniques et tu établis une proposition de prestation et un dossier de sécurité. C'est la compétence qui différencie un cadre d'un exécutant.</p>
 
-<p><strong>DA4 — Management et gestion de la sécurité globale.</strong> Tu apprends à planifier les ressources, à encadrer une équipe, à gérer un budget, à mettre en place une démarche qualité. C'est le cœur du management opérationnel.</p>
+<p><strong>Manager des ressources humaines.</strong> Tu planifies les activités, tu répartis les missions, tu transmets les consignes, tu participes au recrutement, tu motives et tu évalues les équipes, tu gères les conflits et tu préviens les risques au travail.</p>
 
-<p><strong>GRH mutualisée</strong> — Le module de gestion des ressources humaines te donne les bases du droit du travail, du recrutement et de la gestion d'équipe — des compétences indispensables quand tu encadres des agents sur le terrain.</p>
+<p><strong>Gérer la relation client.</strong> La sécurité est un service. Tu élabores une offre commerciale, tu suis la prestation avec le client, tu conduis les réunions, tu gères les incidents et les autres prestataires, et tu proposes des améliorations.</p>
 
-<p>En parallèle, tu passes ta carte professionnelle du CNAPS (obligatoire pour travailler dans la sécurité privée) et tu acquiers des compétences en SST (Sauveteur Secouriste du Travail).</p>
+<p><strong>Participer à la sécurité globale.</strong> Tu identifies les risques d'un site ou d'un événement, tu coordonnes ton action avec les services de l'État, tu organises des exercices de sécurité et de sûreté et tu rédiges les rapports d'accident ou d'incident.</p>
+
+<p>La carte professionnelle du CNAPS, obligatoire pour exercer comme agent, ne s'obtient pas avec le seul BTS : le titulaire peut la demander s'il a aussi obtenu au moins 10/20 à l'épreuve facultative « Surveillance humaine et gardiennage » et suivi le module correspondant.</p>
 
 <h2>L'alternance en sécurité : apprendre en conditions réelles</h2>
 
@@ -898,27 +900,24 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <p>En entreprise, tu es encadré par des professionnels expérimentés. Tu participes aux rondes, aux contrôles d'accès, aux levées de doute — puis progressivement tu prends des responsabilités d'encadrement. Au bout de deux ans, tu as géré de vraies situations, pas des cas d'école.</p>
 
-<p>Au CADP, ton formateur principal en BTS MOS est lui-même issu du terrain : pompier volontaire, auditeur sécurité, formateur SST. Il apporte à ses étudiants ce qu'aucun manuel ne peut enseigner.</p>
+<h2>Les débouchés</h2>
 
-<h2>Les débouchés et la rémunération</h2>
-
-<p>Le BTS MOS ouvre des postes d'encadrement intermédiaire dès la sortie :</p>
+<p>Le BTS MOS ouvre des postes d'encadrement dès la sortie. La fiche officielle du diplôme cite notamment :</p>
 
 <ul>
-<li>Chef de poste / Chef d'équipe sécurité</li>
-<li>Responsable de site</li>
-<li>Chargé de sécurité en entreprise</li>
-<li>Assistant responsable sûreté</li>
-<li>Coordinateur événementiel sécurité</li>
+<li>Chef de site ou chef de secteur</li>
+<li>Chef de site nucléaire</li>
+<li>Chef d'équipe en télésurveillance ou en vidéoprotection</li>
+<li>Assistant ou responsable d'exploitation</li>
+<li>Chargé d'affaires ou de clientèle</li>
+<li>Coordinateur de sites</li>
 </ul>
 
-<p>En termes de rémunération, un chef de poste débute entre 24 000 et 28 000\u00a0€ brut annuel. Un responsable de site expérimenté atteint 32 000 à 40 000\u00a0€. Les postes de responsable sûreté en milieu industriel (nucléaire, SEVESO) peuvent dépasser 45 000\u00a0€ avec l'expérience.</p>
-
-<p>La particularité du secteur : les perspectives d'évolution sont rapides. Un titulaire du BTS MOS performant peut accéder à un poste de directeur d'agence en 5-7 ans.</p>
+<p>Avec de l'expérience, elle cite des postes de chef de service de sécurité incendie, de chef ou directeur d'agence et de responsable régional.</p>
 
 <h2>Et après le BTS MOS ?</h2>
 
-<p><strong>L'insertion directe</strong> — C'est le choix majoritaire. Les entreprises de sécurité recrutent activement et les postes d'encadrement sont accessibles dès l'obtention du diplôme.</p>
+<p><strong>L'insertion directe</strong> : les premiers postes d'encadrement sont accessibles dès l'obtention du diplôme.</p>
 
 <p><strong>La poursuite d'études</strong> — Licence professionnelle en sécurité, bachelor management de la sécurité, ou passerelle vers les métiers de la défense et de la protection civile.</p>
 `,
