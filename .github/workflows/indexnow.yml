@@ -1,0 +1,43 @@
+# Prévient Bing et les moteurs IndexNow après chaque mise en ligne (lot GEO-1, 30/11/2026).
+# La clé IndexNow est publique par nature : elle est servie à https://cadp.pro/24f16359067e15d085f4995cb64d738d.txt.
+# Aucune donnée personnelle n'est transmise : seulement les adresses des pages du sitemap.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Attendre la mise en ligne Vercel
+        run: sleep 240
+      - name: Envoyer les pages du sitemap à IndexNow
+        env:
+          KEY: 24f16359067e15d085f4995cb64d738d
+        run: |
+          set -euo pipefail
+          curl -sSf https://cadp.pro/sitemap.xml -o sitemap.xml
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
+          key = os.environ["KEY"]
+          body = json.dumps({
+              "host": "cadp.pro",
+              "key": key,
+              "keyLocation": f"https://cadp.pro/{key}.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=body,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+          )
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print(f"IndexNow : {len(urls)} adresses envoyées, réponse {r.status}")
+          PY

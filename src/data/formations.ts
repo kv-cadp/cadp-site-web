@@ -967,7 +967,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS MOS en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS Management Opérationnel de la Sécurité en alternance au CADP à Pierrelatte. Promos de 12 étudiants, premiers postes d'encadrement.",
+      "BTS MOS en alternance à Pierrelatte : management d'équipes de sécurité, TFP Agent de prévention et de sécurité proposé en début de formation. Promos de 12.",
   },
 
   // ============================================================
@@ -1164,7 +1164,7 @@ export const formations: Formation[] = [
           "Oui. Le TP ADVF est un titre professionnel du Ministère du Travail (code TP-00391), inscrit au RNCP (niveau 3). À Pierrelatte comme à Guilherand-Granges, vous le préparez en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr).",
       },
     ],
-    metaTitle: "ADVF en alternance, Pierrelatte et Guilherand-Granges",
+    metaTitle: "TP ADVF en alternance, Pierrelatte et Guilherand",
     metaDescription:
       "Titre Professionnel ADVF en 12 mois, en apprentissage, à Pierrelatte (Drôme) et Guilherand-Granges (Ardèche). Aucun diplôme exigé, formation gratuite.",
     definition:

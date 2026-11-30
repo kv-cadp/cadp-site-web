@@ -56,6 +56,38 @@
         {
           "@type": "AdministrativeArea",
           "name": "Gard"
+        },
+        {
+          "@type": "City",
+          "name": "Pierrelatte"
+        },
+        {
+          "@type": "City",
+          "name": "Montélimar"
+        },
+        {
+          "@type": "City",
+          "name": "Donzère"
+        },
+        {
+          "@type": "City",
+          "name": "Saint-Paul-Trois-Châteaux"
+        },
+        {
+          "@type": "City",
+          "name": "Bollène"
+        },
+        {
+          "@type": "City",
+          "name": "Orange"
+        },
+        {
+          "@type": "City",
+          "name": "Valréas"
+        },
+        {
+          "@type": "City",
+          "name": "Bagnols-sur-Cèze"
         }
       ],
       "numberOfEmployees": {

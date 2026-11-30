@@ -11,9 +11,9 @@ import { candidatureUrl } from "@/lib/inscription";
 import { RENTREE } from "@/data/rentree";
 
 export const metadata = createPageMetadata({
-  title: "Bachelor RQSE en alternance à Pierrelatte",
+  title: "Bachelor QSE (RQSE) en alternance à Pierrelatte",
   description:
-    "Bachelor RQSE en alternance au CADP à Pierrelatte : Bac+3 en 12 mois après un Bac+2, ou parcours en 3 ans après un BTS. Audits ISO, prévention des risques.",
+    "Bachelor QSE en alternance à Pierrelatte : titre Responsable QSE (RQSE, RNCP40563), Bac+3 en 12 mois après un Bac+2, ou parcours en 3 ans après un BTS.",
   path: "/formations/bachelor-rqse",
 });
 
@@ -178,6 +178,16 @@ const faq = [
     question: "Le Bachelor RQSE est-il reconnu par l'État ?",
     answer:
       "Oui. Le titre de Responsable Qualité Sécurité Environnement est enregistré au RNCP sous le numéro 40563 (niveau 6, Bac+3), délivré par la CCI Portes de Normandie. Au CADP, tu le prépares en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr).",
+  },
+  {
+    question: "Bachelor QSE, RQSE ou QHSE : quelle différence ?",
+    answer:
+      "Ce sont des noms courants pour la même famille de formations. Au CADP, tu prépares le titre de Responsable Qualité Sécurité Environnement (RQSE), enregistré au RNCP sous le numéro 40563, de niveau 6 (Bac+3) : on parle souvent de Bachelor QSE. Le sigle QHSE ajoute l'hygiène ; le titre RQSE couvre la qualité, la santé et la sécurité au travail et l'environnement.",
+  },
+  {
+    question: "Combien coûte le Bachelor RQSE pour l'entreprise ?",
+    answer:
+      "La formation est financée par l'OPCO de l'entreprise. Comme pour tout diplôme ou titre de niveau Bac+3 ou plus, l'employeur verse depuis le 1er juillet 2025 une participation forfaitaire de 750\u00a0€ par contrat d'apprentissage, facturée par le CFA. Pour l'alternant, la formation est gratuite.",
   },
 ];
 

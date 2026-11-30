@@ -32,6 +32,7 @@ export const articles: BlogArticle[] = [
     category: "entreprise",
     date: "Mai 2026",
     dateISO: "2026-05-19",
+    updatedDateISO: "2026-11-30",
     excerpt:
       "« Je n'ai pas 35h à donner à un apprenti. » C'est la phrase qu'on entend le plus souvent côté employeurs. Et le Code du travail prévoit pourtant trois solutions pour partager un contrat d'apprentissage entre plusieurs entreprises.",
     cta: "entreprise-dating",
@@ -115,6 +116,9 @@ export const articles: BlogArticle[] = [
 <h3>Que se passe-t-il si l'une des deux entreprises veut sortir du montage ?</h3>
 <p>La convention tripartite peut être résiliée selon les modalités qu'elle prévoit elle-même — c'est l'un des points clés à anticiper dès sa rédaction. Le contrat d'apprentissage, lui, continue avec l'employeur principal, qui doit alors soit absorber le temps d'entreprise correspondant, soit identifier une nouvelle entreprise d'accueil dans la limite des deux entreprises maximum.</p>
 
+<h3>Combien d'apprentis un maître d'apprentissage peut-il encadrer ?</h3>
+<p>Deux au plus en même temps, plus un apprenti dont la formation est prolongée après un échec à l'examen (article R6223-6 du code du travail). Dans un montage avec une entreprise d'accueil, l'apprenti compte dans ce maximum dans chacune des deux entreprises (article R6223-10).</p>
+
 <hr/>
 
 <p>Cet article fait partie d'une série consacrée à l'alternance pour les employeurs, après <a href="https://cadp.pro/blog/combien-coute-un-alternant-entreprise">Combien coûte un alternant à une entreprise en 2026 ?</a> et <a href="https://cadp.pro/blog/alternance-valorisation-tuteur">Recruter un alternant, c'est faire grandir votre tuteur</a>. D'autres angles suivront.</p>
@@ -153,6 +157,11 @@ export const articles: BlogArticle[] = [
           "Que se passe-t-il si l'une des deux entreprises veut sortir du montage ?",
         answer:
           "La convention tripartite peut être résiliée selon les modalités qu'elle prévoit elle-même — c'est l'un des points clés à anticiper dès sa rédaction. Le contrat d'apprentissage, lui, continue avec l'employeur principal, qui doit alors soit absorber le temps d'entreprise correspondant, soit identifier une nouvelle entreprise d'accueil dans la limite des deux entreprises maximum.",
+      },
+      {
+        question: "Combien d'apprentis un maître d'apprentissage peut-il encadrer ?",
+        answer:
+          "Deux au plus en même temps, plus un apprenti dont la formation est prolongée après un échec à l'examen (article R6223-6 du code du travail). Dans un montage avec une entreprise d'accueil, l'apprenti compte dans ce maximum dans chacune des deux entreprises (article R6223-10).",
       },
     ],
   },
@@ -301,13 +310,17 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
     category: "entreprise",
     date: "Avril 2026",
     dateISO: "2026-04-04",
-    updatedDateISO: "2026-06-24",
+    updatedDateISO: "2026-11-30",
     excerpt: "La réponse surprend presque toujours : un alternant en BTS coûte beaucoup moins cher qu'un recrutement classique, et les aides de l'État réduisent encore la facture.",
     cta: "entreprise-dating",
     faqQuestions: [
       {
         question: "Faut-il payer quelque chose au CFA ou au CADP ?",
-        answer: "Non. La formation est intégralement financée par votre OPCO via la taxe d'apprentissage que vous versez déjà. Vous n'avez aucun frais à régler au CADP ni au CFA IFIR.",
+        answer: "Pour un BTS, non : la formation est financée par votre OPCO via la taxe d'apprentissage que vous versez déjà, et vous n'avez rien à régler au CADP ni au CFA IFIR. Pour un diplôme ou un titre de niveau Bac+3 ou plus, comme le Bachelor RQSE, la loi impose depuis le 1er juillet 2025 une participation forfaitaire de 750\u00a0€ par contrat d'apprentissage, facturée par le CFA (article R6332-25-1 du code du travail).",
+      },
+      {
+        question: "Quel est le tarif d'un CFA pour une entreprise ?",
+        answer: "Le coût de la formation est couvert par le niveau de prise en charge (NPEC) que l'OPCO de l'entreprise verse au CFA. Pour un BTS, l'entreprise ne paie rien en plus. Pour un Bac+3 ou plus, elle verse une participation forfaitaire de 750\u00a0€ par contrat, depuis le 1er juillet 2025. Le vrai coût reste le salaire de l'apprenti, en partie compensé par l'aide à l'embauche.",
       },
       {
         question: "Mon alternant compte-t-il dans l'effectif de l'entreprise ?",
@@ -415,7 +428,9 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 
 <h2>Ce qui est inclus dans le « gratuit »</h2>
 
-<p>La formation elle-même est financée par l'OPCO de l'entreprise, via la taxe d'apprentissage (NPEC, niveau de prise en charge entre 5 000\u00a0€ et 7 000\u00a0€ selon le diplôme et l'OPCO). L'entreprise n'a rien à payer directement au CADP ni au CFA IFIR.</p>
+<p>La formation elle-même est financée par l'OPCO de l'entreprise, via la taxe d'apprentissage (NPEC, niveau de prise en charge entre 5 000\u00a0€ et 7 000\u00a0€ selon le diplôme et l'OPCO). Pour un BTS, l'entreprise n'a rien à payer au CADP ni au CFA IFIR.</p>
+
+<p>Exception : pour un diplôme ou un titre de niveau Bac+3 ou plus (le Bachelor RQSE au CADP), l'employeur verse depuis le 1er juillet 2025 une participation forfaitaire de 750\u00a0€ par contrat, facturée par le CFA. Les BTS ne sont pas concernés.</p>
 
 <h2>Apprentissage ou contrat de professionnalisation ?</h2>
 
@@ -451,7 +466,10 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 <h2>Questions fréquentes des employeurs</h2>
 
 <h3>Faut-il payer quelque chose au CFA ou au CADP ?</h3>
-<p>Non. La formation est intégralement financée par votre OPCO via la taxe d'apprentissage que vous versez déjà. Vous n'avez aucun frais à régler au CADP ni au CFA IFIR.</p>
+<p>Pour un BTS, non : la formation est financée par votre OPCO via la taxe d'apprentissage que vous versez déjà, et vous n'avez rien à régler au CADP ni au CFA IFIR. Pour un diplôme ou un titre de niveau Bac+3 ou plus, comme le Bachelor RQSE, la loi impose depuis le 1er juillet 2025 une participation forfaitaire de 750\u00a0€ par contrat d'apprentissage, facturée par le CFA (article R6332-25-1 du code du travail).</p>
+
+<h3>Quel est le tarif d'un CFA pour une entreprise ?</h3>
+<p>Le coût de la formation est couvert par le niveau de prise en charge (NPEC) que l'OPCO de l'entreprise verse au CFA. Pour un BTS, l'entreprise ne paie rien en plus. Pour un Bac+3 ou plus, elle verse une participation forfaitaire de 750\u00a0€ par contrat, depuis le 1er juillet 2025. Le vrai coût reste le salaire de l'apprenti, en partie compensé par l'aide à l'embauche.</p>
 
 <h3>Mon alternant compte-t-il dans l'effectif de l'entreprise ?</h3>
 <p>Non. Les apprentis sont exclus du calcul de l'effectif de l'entreprise pour la majorité des seuils sociaux et fiscaux, pendant toute la durée de leur contrat.</p>
