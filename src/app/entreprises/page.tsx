@@ -206,7 +206,8 @@ export default function EntreprisesPage() {
           <p className="text-gray-mid text-center mb-10 max-w-2xl mx-auto leading-relaxed">
             Pour une PME de moins de 250 salariés qui recrute un alternant en BTS de 20 ans : le coût net est d&apos;environ{" "}
             <strong className="text-navy-deep">500&nbsp;€ par mois</strong>{" "}la première année, aide de l&apos;État déduite.
-            La formation est intégralement financée par votre OPCO : le CADP ne vous facture rien.
+            Pour un BTS, la formation est financée par votre OPCO : le CADP ne vous facture rien. Pour un Bac+3, une participation de{" "}
+            750&nbsp;€ par contrat est due depuis juillet 2025.
           </p>
 
           {/* Tableau */}

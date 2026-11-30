@@ -6,7 +6,8 @@ import FormationsOverview from "@/components/home/FormationsOverview";
 import PartenariatIfir from "@/components/home/PartenariatIfir";
 import Testimonials from "@/components/home/Testimonials";
 import UpcomingEvents from "@/components/home/UpcomingEvents";
-import { JsonLd, generateFullGraphJsonLd } from "@/lib/structured-data";
+import HomeFaq, { HOME_FAQ } from "@/components/home/HomeFaq";
+import { JsonLd, generateFullGraphJsonLd, generateFAQJsonLd } from "@/lib/structured-data";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
@@ -22,12 +23,14 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={generateFullGraphJsonLd()} />
+      <JsonLd data={generateFAQJsonLd(HOME_FAQ)} />
       <HeroSection />
       <OrientationSection />
       <KeyFigures />
       <ResultatsPromo />
       <FormationsOverview />
       <PartenariatIfir />
+      <HomeFaq />
       <Testimonials />
       <UpcomingEvents />
     </>

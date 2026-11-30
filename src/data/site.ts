@@ -21,6 +21,6 @@ export const SITE = {
     linkedin: "https://fr.linkedin.com/company/campus-dr%C3%B4me-provence",
     facebook: "https://www.facebook.com/p/Campus-Dr%C3%B4me-Provence-61565073280869/",
   },
-  hours: "Du lundi au vendredi, 8h30 - 17h00",
+  hours: "Du lundi au vendredi, 8 h - 17 h",
   areaServed: ["Drôme", "Ardèche", "Vaucluse", "Gard"],
 } as const;

@@ -12,7 +12,7 @@ export default function HeroSection() {
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 text-center">
         <h1 className="text-gold font-semibold text-sm uppercase tracking-widest mb-6 animate-fade-in">
-          BTS et Bachelor en alternance à Pierrelatte
+          Formations en alternance à Pierrelatte, du CAP au Bac+3
         </h1>
 
         <p className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white max-w-4xl mx-auto leading-tight mb-6">

@@ -92,7 +92,7 @@ export function generateContactJsonLd() {
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "08:30",
+      opens: "08:00",
       closes: "17:00",
     },
     contactPoint: {
