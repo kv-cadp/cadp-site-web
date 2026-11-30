@@ -892,7 +892,7 @@ Tu as envoyé 20 CV et pas de réponse ? Relance une semaine après. La relance 
 
 <p><strong>Participer à la sécurité globale.</strong> Tu identifies les risques d'un site ou d'un événement, tu coordonnes ton action avec les services de l'État, tu organises des exercices de sécurité et de sûreté et tu rédiges les rapports d'accident ou d'incident.</p>
 
-<p>La carte professionnelle du CNAPS, obligatoire pour exercer comme agent, ne s'obtient pas avec le seul BTS : le titulaire peut la demander s'il a aussi obtenu au moins 10/20 à l'épreuve facultative « Surveillance humaine et gardiennage » et suivi le module correspondant.</p>
+<p>La carte professionnelle du CNAPS est obligatoire pour exercer comme agent, et le BTS seul ne la donne pas. Au CADP, on te propose de passer dès le début de ta formation le titre à finalité professionnelle Agent de prévention et de sécurité (TFP APS), avec un organisme partenaire habilité et une prise en charge par le campus sous conditions. On t'accompagne aussi dans les formalités auprès du CNAPS.</p>
 
 <h2>L'alternance en sécurité : apprendre en conditions réelles</h2>
 

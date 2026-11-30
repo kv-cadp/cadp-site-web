@@ -62,7 +62,7 @@ const profils: Profil[] = [
   {
     besoin: "un chef d'équipe sécurité",
     formation: "BTS MOS",
-    desc: "Il prépare les prestations de sécurité, encadre les agents et gère les incidents.",
+    desc: "Il prépare les prestations de sécurité, encadre les agents et gère les incidents. Le CADP lui propose de passer sa carte professionnelle d'agent dès le début de sa formation.",
     secteurs: "Sécurité privée, sites industriels dont le Tricastin, grande distribution, hôpitaux, collectivités.",
     slug: "bts-mos",
   },
