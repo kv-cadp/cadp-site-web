@@ -279,7 +279,7 @@ export default function BachelorRQSEPage() {
           <div className="bg-gold/10 border border-gold/20 rounded-xl p-6 md:p-8 text-center">
             <h2 className="font-serif text-2xl text-navy-deep mb-3">Le parcours Qualité en 3 ans</h2>
             <p className="text-gray-dark leading-relaxed">
-              Tu commences par n&apos;importe quel BTS du CADP (MCO, NDRC, GPME, CG, MOS ou AMRH), puis tu enchaînes sur le Bachelor RQSE en 12 mois. Trois ans en alternance, sans frais, pour un titre de niveau 6 (Bac+3) dans la qualité, la sécurité et l&apos;environnement.
+              Tu commences par n&apos;importe quel BTS du CADP (MCO, NDRC, GPME, CG, MOS ou AMRH), puis tu enchaînes sur le Bachelor RQSE en 12 mois. Trois ans en alternance, sans frais, pour un titre de niveau 6 (Bac+3) dans la qualité, la sécurité et l&apos;environnement. Deux BTS y préparent le plus directement : le GPME, dont un bloc porte sur la démarche qualité et la gestion des risques (santé et sécurité au travail, transition écologique), et le MOS, avec la sécurité globale.
             </p>
           </div>
         </div>

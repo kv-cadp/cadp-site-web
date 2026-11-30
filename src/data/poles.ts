@@ -69,7 +69,7 @@ export const POLES: Pole[] = [
     employeurs:
       "PME et TPE du territoire, cabinets d'expertise comptable, entreprises industrielles du Tricastin, associations et collectivités.",
     passerelles:
-      "Les trois BTS du pôle partagent une culture économique, juridique et managériale commune. Après le BTS, le Bachelor RQSE du CADP ouvre un parcours en 3 ans ; une licence professionnelle ou un Bachelor en gestion ou en RH sont aussi possibles.",
+      "Les trois BTS du pôle partagent une culture économique, juridique et managériale commune. Après le BTS, le Bachelor RQSE du CADP ouvre un parcours en 3 ans : le BTS GPME y prépare directement avec son bloc consacré à la démarche qualité et à la gestion des risques. Une licence professionnelle ou un Bachelor en gestion ou en RH sont aussi possibles.",
     formations: [
       { slug: "bts-gpme", label: "BTS GPME", fullName: "Gestion de la PME", niveau: "Bac+2" },
       { slug: "bts-cg", label: "BTS CG", fullName: "Comptabilité et gestion", niveau: "Bac+2" },
@@ -94,7 +94,7 @@ export const POLES: Pole[] = [
     employeurs:
       "Sites industriels du Tricastin, entreprises de sécurité privée, sociétés de services à l'industrie, établissements recevant du public, PME engagées dans une démarche ISO.",
     passerelles:
-      "Parcours en 3 ans : un BTS du CADP puis le Bachelor RQSE (titre de niveau 6) en 12 mois. Le BTS MOS y mène naturellement, mais tous les BTS du campus donnent accès au Bachelor.",
+      "Parcours en 3 ans : un BTS du CADP puis le Bachelor RQSE (titre de niveau 6) en 12 mois. Le BTS MOS et le BTS GPME, avec son bloc qualité et gestion des risques, y mènent naturellement, mais tous les BTS du campus donnent accès au Bachelor.",
     formations: [
       { slug: "bts-mos", label: "BTS MOS", fullName: "Management opérationnel de la sécurité", niveau: "Bac+2" },
       { slug: "bachelor-rqse", label: "Bachelor RQSE", fullName: "Responsable qualité, sécurité, environnement", niveau: "Bac+3" },

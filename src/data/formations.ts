@@ -494,7 +494,7 @@ export const formations: Formation[] = [
       },
     ],
     furtherStudies: [
-      "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
+      "Bachelor RQSE au CADP : un parcours Qualité en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3), que le bloc qualité et gestion des risques du BTS GPME prépare directement",
       "Licence professionnelle Métiers de la GRH",
       "Licence professionnelle Management et gestion des organisations",
       "Bachelor Chargé de gestion et management",
@@ -556,7 +556,7 @@ export const formations: Formation[] = [
       {
         question: "Peut-on poursuivre ses études après un BTS GPME ?",
         answer:
-          "Oui. Tu peux intégrer une licence professionnelle en management, RH, comptabilité ou administration. Des Bachelors en école de commerce sont aussi accessibles. Le BTS GPME offre une base solide pour un Bac+3.",
+          "Oui. Au CADP, tu peux enchaîner sur le Bachelor RQSE (titre de niveau 6, Bac+3) : le bloc du BTS consacré à la démarche qualité et à la gestion des risques en est une bonne préparation, pour un parcours Qualité en 3 ans. Tu peux aussi intégrer une licence professionnelle en management, RH, comptabilité ou administration, ou un Bachelor en école de commerce.",
       },
       {
         question: "Quel est le taux de réussite du BTS GPME au CADP ?",
@@ -915,12 +915,12 @@ export const formations: Formation[] = [
       {
         question: "Le BTS MOS donne-t-il la carte professionnelle de sécurité ?",
         answer:
-          "Pas à lui seul. Le titulaire du BTS peut demander au CNAPS la carte professionnelle « Surveillance humaine et gardiennage » s'il a aussi obtenu au moins 10/20 à l'épreuve facultative du même nom et suivi le module facultatif correspondant (attestation d'assiduité). Cette carte est obligatoire pour exercer comme agent dans la sécurité privée.",
+          "Pas à lui seul, mais au CADP tu peux la préparer dès le début de ta formation. On te propose de passer le titre à finalité professionnelle Agent de prévention et de sécurité (TFP APS) avec un organisme partenaire habilité, avec une prise en charge par le campus sous conditions. Ce titre permet de demander au CNAPS la carte professionnelle, obligatoire pour exercer comme agent dans la sécurité privée, et on t'accompagne dans les formalités.",
       },
       {
         question: "Faut-il avoir un casier judiciaire vierge pour le BTS MOS ?",
         answer:
-          "Pas forcément vierge, mais compatible avec le métier. Le CNAPS vérifie le bulletin n° 2 du casier judiciaire : une condamnation qui y figure et qui est incompatible avec l'exercice des fonctions peut entraîner un refus. Ce contrôle a lieu avant l'entrée dans une formation qui donne l'aptitude professionnelle d'agent (autorisation préalable), puis lors de la demande de carte professionnelle.",
+          "Pas forcément vierge, mais compatible avec le métier. Le CNAPS vérifie le bulletin n° 2 du casier judiciaire : une condamnation qui y figure et qui est incompatible avec l'exercice des fonctions peut entraîner un refus. Ce contrôle a lieu avant l'entrée dans une formation qui donne l'aptitude professionnelle d'agent (autorisation préalable), puis lors de la demande de carte professionnelle. Au CADP, on t'accompagne dans ces formalités.",
       },
       {
         question: "Où travaille-t-on après un BTS MOS ?",
@@ -935,7 +935,7 @@ export const formations: Formation[] = [
       {
         question: "Le BTS MOS est-il reconnu par l'État ?",
         answer:
-          "Oui, le BTS MOS est un diplôme national inscrit au RNCP (niveau 5, Bac+2). Au CADP, tu le prépares en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr). Avec l'épreuve facultative « Surveillance humaine et gardiennage », il permet de demander la carte professionnelle au CNAPS.",
+          "Oui, le BTS MOS est un diplôme national inscrit au RNCP (niveau 5, Bac+2). Au CADP, tu le prépares en apprentissage, en partenariat avec le CFA IFIR (www.ifir.fr). Pour la carte professionnelle, le CADP te propose de passer le TFP Agent de prévention et de sécurité en début de formation.",
       },
       {
         question: "Peut-on poursuivre ses études après un BTS MOS ?",
@@ -955,7 +955,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS MOS au CADP ?",
         answer:
-          "Candidature en ligne, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Selon ton parcours, une autorisation préalable du CNAPS peut être demandée avant l'entrée en formation : on fait le point avec toi. Places limitées à 12 par promo.",
+          "Candidature en ligne, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Pour passer le TFP Agent de prévention et de sécurité, il faut obtenir une autorisation préalable du CNAPS : on t'accompagne dans la démarche. Places limitées à 12 par promo.",
       },
     ],
     testimonial: {
