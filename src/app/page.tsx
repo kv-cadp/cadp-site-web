@@ -11,10 +11,10 @@ import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
   title: {
-    absolute: "CADP Pierrelatte — BTS en alternance Drôme Provence",
+    absolute: "CADP Pierrelatte : BTS en alternance, du CAP au Bac+3",
   },
   description:
-    "Campus d'alternance à Pierrelatte : 5 BTS (MCO, NDRC, GPME, CG, MOS), Bachelor RQSE et TP ADVF. Promos de 12, pédagogie humaine.",
+    "Alternance à Pierrelatte : 6 BTS dont le nouveau BTS AMRH en 2027, Bachelor RQSE, TP ADVF. CAP et titres pro dès avril 2027, sous réserve d'habilitation.",
   path: "/",
 });
 

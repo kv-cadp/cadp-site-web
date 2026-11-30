@@ -2,9 +2,9 @@ import { createPageMetadata } from "@/lib/metadata";
 import CandidaterForm from "./CandidaterForm";
 
 export const metadata = createPageMetadata({
-  title: "Je candidate — Campus Alternance Drôme Provence",
+  title: "Je candidate en alternance à Pierrelatte",
   description:
-    "Candidatez en alternance au CADP à Pierrelatte. BTS MCO, NDRC, GPME, CG, MOS, Bachelor RQSE et TP ADVF. Promos de 12 étudiants, accompagnement individualisé.",
+    "Candidate en alternance à Pierrelatte : 6 BTS dont l'AMRH en 2027, Bachelor RQSE, TP ADVF ; CAP et titres pro dès avril 2027, sous réserve d'habilitation.",
   path: "/candidater",
 });
 

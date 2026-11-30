@@ -3,7 +3,7 @@ export const SITE = {
   shortName: "CADP",
   url: "https://cadp.pro",
   description:
-    "Centre de formation en alternance à Pierrelatte. BTS MCO, NDRC, GPME, CG, MOS, Bachelor RQSE et TP ADVF en promos de 12 étudiants. Accompagnement individualisé et Alternance Dating.",
+    "Centre de formation en alternance à Pierrelatte (Drôme), du CAP au Bac+3, en promos de 12. BTS, Bachelor RQSE et titres pro. Partenaire du CFA IFIR.",
   address: {
     street: "2 Boulevard Frédéric Mistral",
     postalCode: "26700",
@@ -15,7 +15,6 @@ export const SITE = {
   phoneHref: "tel:+33475003456",
   email: "contact@cadp.pro",
   cfa: "CFA IFIR",
-  qualiopi: true,
   founded: 2024,
   social: {
     instagram: "https://www.instagram.com/cadp_pierrelatte/",
