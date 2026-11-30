@@ -5,7 +5,7 @@ import SectionTitle from "@/components/ui/SectionTitle";
  * Questions fréquentes de l'accueil (lot GEO-1, 30/11/2026).
  * Réponses courtes et vérifiables, reprises telles quelles en données
  * structurées FAQPage par la page d'accueil. Accès au campus confirmés par
- * Kévin le 30/11 ; communes reprises de la fiche Google de l'établissement.
+ * Kévin le 30/11 (gare à 10 minutes à pied, aligné sur la page de l'IFIR) ; communes reprises de la fiche Google de l'établissement.
  */
 export const HOME_FAQ = [
   {
@@ -26,7 +26,7 @@ export const HOME_FAQ = [
   {
     question: "Comment venir au campus ?",
     answer:
-      "Le campus est à 15 minutes à pied de la gare de Pierrelatte et à 20 minutes de Montélimar. Un parking gratuit se trouve devant le campus. Accueil du lundi au vendredi, de 8 h à 17 h.",
+      "Le campus est à 10 minutes à pied de la gare de Pierrelatte et à 20 minutes de Montélimar. Un parking gratuit se trouve devant le campus. Accueil du lundi au vendredi, de 8 h à 17 h.",
   },
   {
     question: "D'où viennent les apprentis et les entreprises ?",
