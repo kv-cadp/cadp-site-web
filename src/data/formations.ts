@@ -494,7 +494,7 @@ export const formations: Formation[] = [
       },
     ],
     furtherStudies: [
-      "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
+      "Bachelor RQSE au CADP : un parcours Qualité en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3), que le bloc qualité et gestion des risques du BTS GPME prépare directement",
       "Licence professionnelle Métiers de la GRH",
       "Licence professionnelle Management et gestion des organisations",
       "Bachelor Chargé de gestion et management",
@@ -556,7 +556,7 @@ export const formations: Formation[] = [
       {
         question: "Peut-on poursuivre ses études après un BTS GPME ?",
         answer:
-          "Oui. Tu peux intégrer une licence professionnelle en management, RH, comptabilité ou administration. Des Bachelors en école de commerce sont aussi accessibles. Le BTS GPME offre une base solide pour un Bac+3.",
+          "Oui. Au CADP, tu peux enchaîner sur le Bachelor RQSE (titre de niveau 6, Bac+3) : le bloc du BTS consacré à la démarche qualité et à la gestion des risques en est une bonne préparation, pour un parcours Qualité en 3 ans. Tu peux aussi intégrer une licence professionnelle en management, RH, comptabilité ou administration, ou un Bachelor en école de commerce.",
       },
       {
         question: "Quel est le taux de réussite du BTS GPME au CADP ?",

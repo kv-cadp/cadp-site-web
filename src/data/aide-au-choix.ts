@@ -142,7 +142,7 @@ export const formationsChoix: Record<string, FormationChoix> = {
     intitule: "Responsable qualité sécurité environnement",
     niveau: "Bac+3 (niveau 6)", duree: "12 mois", entree: RENTREE_BTS,
     acces: ["bac2", "bac3"],
-    raisonAcces: "accessible après un Bac+2 : avec le bac, on commence par un BTS du CADP, puis le Bachelor (parcours Qualité en 3 ans)",
+    raisonAcces: "accessible après un Bac+2 : avec le bac, on commence par un BTS du CADP (le GPME et le MOS y préparent le plus directement), puis le Bachelor (parcours Qualité en 3 ans)",
     contraintes: [],
   },
 };
