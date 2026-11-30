@@ -48,8 +48,8 @@ export function getTopBannerMessage(now: Date = new Date()): TopBannerMessage {
   }
 
   return {
-    desktop: `Rentrée ${RENTREE.annee} — 12 places par formation, pas une de plus.`,
-    mobile: `Rentrée ${RENTREE.annee} — 12 places par promo.`,
+    desktop: `Rentrée ${RENTREE.annee} : 12 places par formation, pas une de plus.`,
+    mobile: `Rentrée ${RENTREE.annee} : 12 places par promo.`,
     href: RENTREE.href,
     cta: "En savoir plus →",
   };

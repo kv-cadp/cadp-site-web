@@ -48,9 +48,9 @@ const dmMono = localFont({
  */
 export const revalidate = 3600;
 
-const SEO_TITLE = "CADP Pierrelatte — Formations BTS en alternance Drôme";
+const SEO_TITLE = "CADP Pierrelatte : formations en alternance, Drôme Provence";
 const SEO_DESCRIPTION =
-  "Centre de formation en alternance à Pierrelatte (26). BTS MCO, NDRC, GPME en promos de 12. Accompagnement individualisé. Partenaire du CFA IFIR.";
+  "Centre de formation en alternance à Pierrelatte (Drôme), du CAP au Bac+3, en promos de 12. BTS, Bachelor RQSE et titres pro. Partenaire du CFA IFIR.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://cadp.pro"),

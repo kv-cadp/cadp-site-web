@@ -11,7 +11,7 @@ import { formatRhythmShort } from "@/lib/format-rhythm";
 export const metadata = createPageMetadata({
   title: "Nos formations en alternance à Pierrelatte",
   description:
-    "5 BTS, 1 Bachelor et 1 titre professionnel en alternance à Pierrelatte. Promos de 12, formation 100\u00a0% financée. Compare nos formations.",
+    "12 formations en alternance à Pierrelatte, du CAP au Bac+3, dont 4 à partir d'avril 2027 sous réserve d'habilitation. Promos de 12, formation financée.",
   path: "/formations",
 });
 
@@ -308,8 +308,8 @@ export default function FormationsHubPage() {
             <div className="bg-cream rounded-xl p-6">
               <h3 className="font-serif text-lg text-navy-deep mb-3">BTS ou TP ADVF ?</h3>
               <p className="text-gray-mid text-sm leading-relaxed">
-                Les 5 BTS mènent à un Bac+2 en 2 ans et visent des métiers tertiaires (commerce, gestion, sécurité). Le{" "}
-                <strong className="text-navy-deep">TP ADVF</strong>{" "}est un titre de niveau 3 (CAP/BEP) sur 12 mois, orienté vers les métiers de l&apos;aide à la personne. Ce sont deux univers différents — le bon choix dépend de ton projet, pas de ton niveau.
+                Les 6 BTS mènent à un Bac+2 en 2 ans et visent des métiers tertiaires (commerce, gestion, sécurité). Le{" "}
+                <strong className="text-navy-deep">TP ADVF</strong>{" "}est un titre de niveau 3 (CAP/BEP) sur 12 mois, orienté vers les métiers de l&apos;aide à la personne. Ce sont deux univers différents : le bon choix dépend de ton projet, pas de ton niveau.
               </p>
             </div>
 

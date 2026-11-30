@@ -31,7 +31,7 @@ const heure = (hhmm: string) => {
 };
 
 export const metadata = createPageMetadata({
-  title: `Rentrée ${annee} — Candidatures ouvertes`,
+  title: `Rentrée ${annee} : candidatures ouvertes`,
   description:
     `Rentrée de septembre ${annee} au CADP à Pierrelatte : ${formations.length} formations en alternance, promos de 12, formation financée. Candidatures ouvertes.`,
   path: RENTREE.href,

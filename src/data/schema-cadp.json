@@ -23,7 +23,7 @@
       "url": "https://cadp.pro",
       "logo": "https://cadp.pro/logo-cadp-square.png",
       "image": "https://cadp.pro/og-default.png",
-      "description": "Centre de formation en alternance à Pierrelatte (Drôme). BTS MCO, NDRC, GPME, CG, MOS, Bachelor RQSE et TP ADVF en promos de 12 étudiants. Organisme de formation partenaire du CFA IFIR (Lyon) pour ses formations en apprentissage.",
+      "description": "Centre de formation en alternance à Pierrelatte (Drôme), du CAP au Bac+3, en promos de 12. BTS MCO, NDRC, GPME, CG et MOS, Bachelor RQSE, TP ADVF ; BTS AMRH à la rentrée de septembre 2027 ; à partir d'avril 2027, sous réserve d'habilitation : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS. Organisme de formation partenaire du CFA IFIR pour ses formations en apprentissage.",
       "foundingDate": "2024-09-02",
       "telephone": "+33475003456",
       "email": "contact@cadp.pro",
@@ -58,11 +58,6 @@
           "name": "Gard"
         }
       ],
-      "parentOrganization": {
-        "@type": "EducationalOrganization",
-        "name": "CFA IFIR Lyon",
-        "url": "https://www.ifir.fr"
-      },
       "numberOfEmployees": {
         "@type": "QuantitativeValue",
         "minValue": 5,
@@ -150,7 +145,7 @@
       "courseMode": "blended",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
-      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise — aucun frais pour l'alternant",
+      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise, aucun frais pour l'alternant",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -206,7 +201,7 @@
       "courseMode": "blended",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
-      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise — aucun frais pour l'alternant",
+      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise, aucun frais pour l'alternant",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -245,7 +240,7 @@
       "@type": "Course",
       "@id": "https://cadp.pro/formations/bts-gpme#course",
       "name": "BTS Gestion de la PME (GPME)",
-      "description": "Formation en alternance à la gestion administrative, comptable et commerciale des PME. Le bras droit du dirigeant. Diplôme d'État niveau Bac+2.",
+      "description": "Formation en alternance à la relation clients et fournisseurs, à la démarche qualité et à la gestion des risques, au fonctionnement et au développement de la PME et à la gestion des ressources humaines. Diplôme d'État de niveau Bac+2, référentiel rénové pour les entrants de septembre 2027.",
       "url": "https://cadp.pro/formations/bts-gpme",
       "provider": {
         "@id": "https://cadp.pro/#organization"
@@ -262,7 +257,7 @@
       "courseMode": "blended",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
-      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise — aucun frais pour l'alternant",
+      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise, aucun frais pour l'alternant",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -318,7 +313,7 @@
       "courseMode": "blended",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
-      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise — aucun frais pour l'alternant",
+      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise, aucun frais pour l'alternant",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -357,7 +352,7 @@
       "@type": "Course",
       "@id": "https://cadp.pro/formations/bts-mos#course",
       "name": "BTS Management Opérationnel de la Sécurité (MOS)",
-      "description": "Formation en alternance au management de la sécurité privée, encadrement d'agents et gestion de la sûreté. Diplôme d'État niveau Bac+2. Idéal pour les sites industriels du Tricastin.",
+      "description": "Formation en alternance à la préparation des prestations de sécurité, au management des équipes, à la relation client et à la sécurité globale. Diplôme d'État de niveau Bac+2.",
       "url": "https://cadp.pro/formations/bts-mos",
       "provider": {
         "@id": "https://cadp.pro/#organization"
@@ -374,7 +369,7 @@
       "courseMode": "blended",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
-      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise — aucun frais pour l'alternant",
+      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise, aucun frais pour l'alternant",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -485,7 +480,7 @@
       "courseMode": "blended",
       "inLanguage": "fr",
       "isAccessibleForFree": true,
-      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise — aucun frais pour l'alternant",
+      "financialAidEligible": "Formation financée par l'OPCO de l'entreprise, aucun frais pour l'alternant",
       "offers": {
         "@type": "Offer",
         "price": "0",
