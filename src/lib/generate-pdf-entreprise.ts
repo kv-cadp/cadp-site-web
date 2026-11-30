@@ -118,9 +118,9 @@ const rythmes: Record<string, string> = {
 const debouches: Record<string, string[]> = {
   mco: ["Manageur adjoint", "Second de rayon", "Vendeur conseiller e-commerce", "Chargé de clientèle"],
   ndrc: ["Commercial terrain", "Chargé d'affaires", "Conseiller client à distance", "Commercial e-commerce"],
-  gpme: ["Assistant de gestion", "Office manager", "Assistant RH", "Assistant de direction"],
-  cg: ["Comptable", "Collaborateur en cabinet", "Gestionnaire de paie", "Assistant contrôleur de gestion"],
-  mos: ["Responsable sécurité", "Chef de poste", "Chargé de prévention", "Responsable d'exploitation"],
+  gpme: ["Assistant de gestion", "Assistant qualité", "Assistant commercial", "Assistant de direction"],
+  cg: ["Assistant comptable", "Collaborateur en cabinet", "Gestionnaire de paie", "Assistant contrôleur de gestion"],
+  mos: ["Chef de site", "Chef de secteur", "Responsable d'exploitation", "Chargé d'affaires"],
   advf: ["Auxiliaire de vie", "Assistant de vie", "Aide à domicile", "Garde d'enfants à domicile"],
   amrh: ["Assistant RH", "Assistant de direction", "Gestionnaire administratif", "Chargé de recrutement junior"],
   cshcr: ["Serveur", "Employé de restaurant", "Employé de brasserie", "Employé d'étage"],
