@@ -38,9 +38,9 @@ export const metadata = createPageMetadata({
 });
 
 const timeline = [
-  { date: `Maintenant → Juillet ${annee}`, title: "Candidatures ouvertes", desc: "Les inscriptions sont ouvertes pour toutes les formations. Chaque promo est limitée à 12 étudiants — quand c'est complet, c'est complet." },
-  { date: "Dès ta candidature", title: "Entretien de motivation", desc: "On te propose un rendez-vous dès qu'on reçoit ta candidature, sans attendre une date de session. Ce n'est pas un concours — c'est une conversation." },
-  { date: `Juin — Août ${annee}`, title: "Signature des contrats", desc: "Avec l'appui de notre réseau de 50+ entreprises partenaires, tu signes ton contrat d'apprentissage." },
+  { date: `Maintenant → Juillet ${annee}`, title: "Candidatures ouvertes", desc: "Les inscriptions sont ouvertes pour toutes les formations. Chaque promo est limitée à 12 étudiants\u00a0: quand c'est complet, c'est complet." },
+  { date: "Dès ta candidature", title: "Entretien de motivation", desc: "On te propose un rendez-vous dès qu'on reçoit ta candidature, sans attendre une date de session. Ce n'est pas un concours, c'est une conversation." },
+  { date: `Juin à août ${annee}`, title: "Signature des contrats", desc: "Avec l'appui de notre réseau de 50+ entreprises partenaires, tu signes ton contrat d'apprentissage." },
   { date: `Septembre ${annee}`, title: "Rentrée au campus", desc: "Début des cours et de l'alternance. C'est parti." },
 ];
 
@@ -60,7 +60,7 @@ export default function RentreePage() {
         data={{
           "@context": "https://schema.org",
           "@type": "WebPage",
-          name: `Rentrée ${annee} — Candidatures ouvertes | CADP Pierrelatte`,
+          name: `Rentrée ${annee}\u00a0: candidatures ouvertes | CADP Pierrelatte`,
           description: `Les candidatures pour la rentrée de septembre ${annee} au Campus Alternance Drôme Provence sont ouvertes.`,
           url: `https://cadp.pro${RENTREE.href}`,
           provider: { "@id": "https://cadp.pro/#organization" },
@@ -111,7 +111,7 @@ export default function RentreePage() {
                   <h3 className="font-serif text-lg text-navy-deep mb-1 group-hover:underline group-hover:decoration-gold group-hover:decoration-2 group-hover:underline-offset-4">
                     {f.name}
                   </h3>
-                  <p className="text-gray-mid text-xs mb-3">{f.niveau} — {f.duree}</p>
+                  <p className="text-gray-mid text-xs mb-3">{f.niveau} · {f.duree}</p>
                   <span className="text-navy-deep font-semibold text-sm flex items-center gap-1 underline decoration-gold decoration-2 underline-offset-4 group-hover:gap-2 transition-all">
                     En savoir plus
                     <svg aria-hidden="true" focusable="false" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -285,13 +285,13 @@ export default function RentreePage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button href="/entreprise-besoin" variant="gold">
-              Décrire mon besoin — 2 min
+              Décrire mon besoin (2 min)
             </Button>
             <a
               href="tel:+33475003456"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-navy-deep text-navy-deep rounded-lg font-semibold hover:bg-navy-deep hover:text-white transition-all"
             >
-              <span>Appeler Laurent — <span className="whitespace-nowrap">04 75 00 34 56</span></span>
+              <span>Appeler Laurent au <span className="whitespace-nowrap">04 75 00 34 56</span></span>
             </a>
           </div>
         </div>

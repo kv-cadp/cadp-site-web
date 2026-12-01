@@ -63,7 +63,7 @@ export default function ProgramSection({
                   : "bg-cream text-gray-mid hover:bg-gold-pale"
               )}
             >
-              {year.title.split("—")[0].trim()}
+              {year.onglet ?? year.title}
             </button>
           ))}
         </div>

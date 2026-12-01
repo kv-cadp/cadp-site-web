@@ -27,7 +27,7 @@ export default function ResultatsBlock({ formation }: { formation?: Formation })
           Nos résultats
         </h2>
         <p className="text-gray-mid text-sm mb-8">
-          {formation.shortName} — Promotion {resultats.promotion}
+          {formation.shortName} · Promotion {resultats.promotion}
         </p>
         <StatNumber
           value={resultats.taux}

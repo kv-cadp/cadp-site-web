@@ -22,7 +22,7 @@ export default function FormationTestimonial({ testimonial }: FormationTestimoni
           <div>
             <p className="text-gold font-semibold">{testimonial.name}</p>
             <p className="text-cream/50 text-sm">
-              {testimonial.formation} — {testimonial.year}
+              {testimonial.formation} · {testimonial.year}
             </p>
           </div>
         </div>

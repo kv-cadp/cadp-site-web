@@ -244,7 +244,7 @@ export default function BachelorRQSEPage() {
           <FormationHeroActions href={candidatureUrl("rqse", "site_fiche_hero")} />
           <div className="flex flex-wrap justify-center gap-3 mb-10">
             <span className="px-4 py-2 bg-navy-light rounded-lg text-cream text-sm font-medium">
-              Bac+3 — Niveau 6
+              Bac+3 · Niveau 6
             </span>
             <span className="px-4 py-2 bg-navy-light rounded-lg text-cream text-sm font-medium">
               12 mois en alternance

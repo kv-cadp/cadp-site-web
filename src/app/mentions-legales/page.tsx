@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/metadata";
 import NewTabHint from "@/components/ui/NewTabHint";
 
 export const metadata = createPageMetadata({
-  title: "Mentions légales — Campus Alternance Drôme Provence",
+  title: "Mentions légales du Campus Alternance Drôme Provence",
   description:
     "Mentions légales de cadp.pro : SAS Campus Alternance Drôme Provence, Pierrelatte, SIRET 932 985 922 00024. Éditeur, hébergeur, propriété intellectuelle.",
   path: "/mentions-legales",
@@ -28,8 +28,8 @@ export default function MentionsLegalesPage() {
               <p><strong className="text-gray-dark">Siège social :</strong> 2 Boulevard Frédéric Mistral, 26700 Pierrelatte</p>
               <p><strong className="text-gray-dark">Téléphone :</strong> <a href="tel:+33475003456" className="text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep">04 75 00 34 56</a></p>
               <p><strong className="text-gray-dark">Email :</strong> <a href="mailto:contact@cadp.pro" className="text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep">contact@cadp.pro</a></p>
-              <p><strong className="text-gray-dark">Directeur de la publication :</strong> Laurent Aubret — laurent.aubret@cadp.pro</p>
-              <p><strong className="text-gray-dark">Directeur général et responsable pédagogique :</strong> Kévin Vidard — kevin.vidard@cadp.pro</p>
+              <p><strong className="text-gray-dark">Directeur de la publication :</strong> Laurent Aubret, laurent.aubret@cadp.pro</p>
+              <p><strong className="text-gray-dark">Directeur général et responsable pédagogique :</strong> Kévin Vidard, kevin.vidard@cadp.pro</p>
             </div>
           </div>
 
@@ -100,7 +100,7 @@ export default function MentionsLegalesPage() {
                 Le CADP s&apos;engage à rendre ses formations accessibles aux personnes en situation de handicap. Un accompagnement personnalisé est proposé pour adapter le parcours de formation.
               </p>
               <p>
-                <strong className="text-gray-dark">Référent handicap :</strong> Laurent Aubret —{" "}
+                <strong className="text-gray-dark">Référent handicap :</strong> Laurent Aubret,{" "}
                 <a href="mailto:laurent.aubret@cadp.pro" className="text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep">laurent.aubret@cadp.pro</a>
               </p>
             </div>

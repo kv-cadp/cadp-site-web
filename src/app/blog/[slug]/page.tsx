@@ -59,7 +59,7 @@ export default async function BlogArticlePage({
             </span>
             <span className="text-cream/50 text-xs">
               {article.updatedDateISO
-                ? `${article.date} — Mis à jour le ${new Date(article.updatedDateISO).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}`
+                ? `${article.date} · Mis à jour le ${new Date(article.updatedDateISO).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}`
                 : article.date}
             </span>
           </div>

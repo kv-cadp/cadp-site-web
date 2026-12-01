@@ -16,18 +16,18 @@ type Status = "idle" | "submitting" | "success" | "error";
 type Resultat = "cree" | "existant" | "email";
 
 const formationsList = [
-  { code: "mco", label: "BTS MCO — Management Commercial Opérationnel" },
-  { code: "ndrc", label: "BTS NDRC — Négociation et Digitalisation de la Relation Client" },
-  { code: "gpme", label: "BTS GPME — Gestion de la PME" },
-  { code: "cg", label: "BTS CG — Comptabilité et Gestion" },
-  { code: "mos", label: "BTS MOS — Management Opérationnel de la Sécurité" },
-  { code: "rqse", label: "Bachelor RQSE — Responsable Qualité Sécurité Environnement" },
-  { code: "advf", label: "TP ADVF — Assistant de vie aux familles" },
-  { code: "amrh", label: "BTS AMRH : Administration, management et ressources humaines (rentrée 2027)" },
-  { code: "cshcr", label: "CAP CSHCR : Commercialisation et services en hôtel-café-restaurant (avril 2027)" },
-  { code: "psr", label: "CAP PSR : Production et service en restaurations (avril 2027)" },
+  { code: "mco", label: "BTS MCO\u00a0: Management Commercial Opérationnel" },
+  { code: "ndrc", label: "BTS NDRC\u00a0: Négociation et Digitalisation de la Relation Client" },
+  { code: "gpme", label: "BTS GPME\u00a0: Gestion de la PME" },
+  { code: "cg", label: "BTS CG\u00a0: Comptabilité et Gestion" },
+  { code: "mos", label: "BTS MOS\u00a0: Management Opérationnel de la Sécurité" },
+  { code: "rqse", label: "Bachelor RQSE\u00a0: Responsable Qualité Sécurité Environnement" },
+  { code: "advf", label: "TP ADVF\u00a0: Assistant de vie aux familles" },
+  { code: "amrh", label: "BTS AMRH\u00a0: Administration, management et ressources humaines (rentrée 2027)" },
+  { code: "cshcr", label: "CAP CSHCR\u00a0: Commercialisation et services en hôtel-café-restaurant (avril 2027)" },
+  { code: "psr", label: "CAP PSR\u00a0: Production et service en restaurations (avril 2027)" },
   { code: "recep", label: "TP Réceptionniste hôtellerie et hôtellerie de plein air (avril 2027)" },
-  { code: "asms", label: "TP ASMS : Agent de service médico-social (avril 2027)" },
+  { code: "asms", label: "TP ASMS\u00a0: Agent de service médico-social (avril 2027)" },
 ];
 
 const inputClass =
@@ -488,7 +488,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                   <select id="situation" name="situation" value={situation}
                     onChange={(e) => setSituation(e.target.value)}
                     className={`${inputClass} bg-white`}>
-                    <option value="">— Sélectionne —</option>
+                    <option value="">Sélectionne</option>
                     <option value="Lycéen(ne)">Lycéen(ne)</option>
                     <option value="Étudiant(e)">Étudiant(e)</option>
                     <option value="Salarié(e)">Salarié(e)</option>

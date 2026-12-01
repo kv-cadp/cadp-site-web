@@ -5,6 +5,8 @@ export interface ProgramModule {
 
 export interface ProgramYear {
   title: string;
+  /** Libellé court de l'onglet (ex. « CCP 1 ») ; à défaut, le titre complet. */
+  onglet?: string;
   modules: ProgramModule[];
 }
 

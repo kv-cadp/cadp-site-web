@@ -31,7 +31,7 @@ const rhythmBySlug: Record<string, string> = Object.fromEntries(
 const formations = [
   {
     slug: "bts-mco", code: "MCO", name: "BTS MCO", full: "Management Commercial Opérationnel",
-    niveau: "Bac+2 — Niveau 5", duree: "2 ans", rncp: "RNCP38362",
+    niveau: "Bac+2 · Niveau 5", duree: "2 ans", rncp: "RNCP38362",
     enUnMot: "Tu manages une équipe et un point de vente.",
     profil: "À l'aise avec les gens, leadership naturel, sens du commerce.",
     metiers: "Manageur adjoint, second de rayon, chargé de clientèle",
@@ -41,7 +41,7 @@ const formations = [
   },
   {
     slug: "bts-ndrc", code: "NDRC", name: "BTS NDRC", full: "Négociation et Digitalisation de la Relation Client",
-    niveau: "Bac+2 — Niveau 5", duree: "2 ans", rncp: "RNCP38368",
+    niveau: "Bac+2 · Niveau 5", duree: "2 ans", rncp: "RNCP38368",
     enUnMot: "Tu prospectes, tu négocies, tu signes.",
     profil: "Persuasif, à l'aise à l'oral, goût du challenge.",
     metiers: "Commercial terrain, négociateur, chargé d'affaires",
@@ -51,7 +51,7 @@ const formations = [
   },
   {
     slug: "bts-gpme", code: "GPME", name: "BTS GPME", full: "Gestion de la PME",
-    niveau: "Bac+2 — Niveau 5", duree: "2 ans", rncp: "RNCP38363",
+    niveau: "Bac+2 · Niveau 5", duree: "2 ans", rncp: "RNCP38363",
     enUnMot: "Tu es le bras droit du dirigeant.",
     profil: "Organisé, polyvalent, rigoureux, à l'aise avec les chiffres et les mots.",
     metiers: "Assistant de gestion, assistant qualité, assistant de direction",
@@ -61,7 +61,7 @@ const formations = [
   },
   {
     slug: "bts-cg", code: "CG", name: "BTS CG", full: "Comptabilité et Gestion",
-    niveau: "Bac+2 — Niveau 5", duree: "2 ans", rncp: "RNCP39159",
+    niveau: "Bac+2 · Niveau 5", duree: "2 ans", rncp: "RNCP39159",
     enUnMot: "Tu maîtrises les chiffres et tu pilotes la performance.",
     profil: "Rigoureux, analytique, à l'aise avec les chiffres, méthodique.",
     metiers: "Assistant comptable, gestionnaire de paie, collaborateur en cabinet",
@@ -71,7 +71,7 @@ const formations = [
   },
   {
     slug: "bts-mos", code: "MOS", name: "BTS MOS", full: "Management Opérationnel de la Sécurité",
-    niveau: "Bac+2 — Niveau 5", duree: "2 ans", rncp: "RNCP41000",
+    niveau: "Bac+2 · Niveau 5", duree: "2 ans", rncp: "RNCP41000",
     enUnMot: "Tu diriges des équipes de sécurité et tu gères les risques.",
     profil: "Sens des responsabilités, sang-froid, leadership, rigueur.",
     metiers: "Chef de site, chef de secteur, responsable d'exploitation",
@@ -81,7 +81,7 @@ const formations = [
   },
   {
     slug: "bachelor-rqse", code: "RQSE", name: "Bachelor RQSE", full: "Responsable Qualité Sécurité Environnement",
-    niveau: "Bac+3 — Niveau 6", duree: "12 mois", rncp: "RNCP40563",
+    niveau: "Bac+3 · Niveau 6", duree: "12 mois", rncp: "RNCP40563",
     enUnMot: "Tu pilotes la qualité, la sécurité et l'environnement.",
     profil: "Rigoureux, méthodique, à l'aise avec les normes et le dialogue transversal.",
     metiers: "Animateur, coordinateur ou responsable QSE",

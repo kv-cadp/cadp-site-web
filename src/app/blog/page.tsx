@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/metadata";
 import { articles, categoryLabels } from "@/data/blog";
 
 export const metadata = createPageMetadata({
-  title: "Blog — Alternance, orientation et recrutement",
+  title: "Blog\u00a0: alternance, orientation et recrutement",
   description:
     "Conseils pratiques sur l'alternance, l'orientation et le recrutement en Drôme-Ardèche. Articles du Campus Alternance Drôme Provence (CADP) à Pierrelatte.",
   path: "/blog",
@@ -24,7 +24,7 @@ export default function BlogPage() {
             Nos conseils pour réussir
           </h1>
           <p className="text-cream/70 max-w-lg mx-auto">
-            Orientation, alternance, recrutement — des articles pratiques pour les candidats, les parents et les entreprises.
+            Orientation, alternance, recrutement&nbsp;: des articles pratiques pour les candidats, les parents et les entreprises.
           </p>
         </div>
       </section>

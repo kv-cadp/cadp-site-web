@@ -6,7 +6,7 @@ import { JsonLd, generateContactJsonLd } from "@/lib/structured-data";
 import NewTabHint from "@/components/ui/NewTabHint";
 
 export const metadata = createPageMetadata({
-  title: "Contacter le CADP — Campus Alternance Drôme Provence",
+  title: "Contacter le Campus Alternance Drôme Provence (CADP)",
   description:
     "Contacter le Campus Alternance Drôme Provence à Pierrelatte : formulaire, 04 75 00 34 56, contact@cadp.pro. Renseignements sur nos formations.",
   path: "/contact",

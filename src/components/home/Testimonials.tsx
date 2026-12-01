@@ -36,7 +36,7 @@ export default function Testimonials() {
                 <div>
                   <p className="text-gold font-semibold text-sm">{t.name}</p>
                   <p className="text-cream/50 text-xs">
-                    {t.formation} — {t.year}
+                    {t.formation} · {t.year}
                   </p>
                 </div>
               </div>

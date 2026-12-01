@@ -35,7 +35,7 @@ export default function ContactMap() {
     return (
       <div className="rounded-xl overflow-hidden shadow-sm">
         <iframe
-          title={`${CADP_ORG_NAME} — ${CADP_ADDRESS_LINE}`}
+          title={`${CADP_ORG_NAME}, ${CADP_ADDRESS_LINE}`}
           src={MAP_EMBED_SRC}
           width="100%"
           height="280"

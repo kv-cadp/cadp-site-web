@@ -4,7 +4,7 @@ import { JsonLd } from "@/lib/structured-data";
 import Button from "@/components/ui/Button";
 
 export const metadata = createPageMetadata({
-  title: "Qui sommes-nous — L'équipe du CADP",
+  title: "Qui sommes-nous\u00a0? L'équipe du CADP",
   description:
     "L'équipe du CADP à Pierrelatte : direction, formateurs et valeurs d'un campus à taille humaine, fondé en 2024 pour l'alternance en Drôme-Ardèche.",
   path: "/equipe",
@@ -26,7 +26,7 @@ const direction = [
     role: "Directeur Général & Responsable Pédagogique",
     initials: "KV",
     email: "kevin.vidard@cadp.pro",
-    bio: "Formateur avant d'être directeur. Kévin a enseigné dans plusieurs filières BTS — GPME, NDRC, Assurance — avant de cofonder le CADP en 2024 avec une conviction : un étudiant qu'on connaît par son prénom est un étudiant qui réussit. Il continue d'enseigner en BTS GPME et BTS NDRC, conçoit les progressions pédagogiques de toutes les formations et coordonne l'ensemble de l'activité du campus.",
+    bio: "Formateur avant d'être directeur. Kévin a enseigné dans plusieurs filières BTS (GPME, NDRC, Assurance) avant de cofonder le CADP en 2024 avec une conviction : un étudiant qu'on connaît par son prénom est un étudiant qui réussit. Il continue d'enseigner en BTS GPME et BTS NDRC, conçoit les progressions pédagogiques de toutes les formations et coordonne l'ensemble de l'activité du campus.",
   },
   {
     name: "Laurent Aubret",
@@ -61,13 +61,13 @@ const equipe: MembreEquipe[] = [
   },
   {
     name: "Isabelle Marchand",
-    role: "Formatrice ADVF — Co-responsable du pôle Sanitaire & Social",
+    role: "Formatrice ADVF · Co-responsable du pôle Sanitaire & Social",
     initials: "IM",
     accroche: "Des années d'accompagnement d'enfants en tant qu'ATSEM. Isabelle transmet son savoir-faire avec la douceur et la bienveillance qui font la différence dans les métiers du soin.",
   },
   {
     name: "Anaïs Amato",
-    role: "Assistante de direction — Communication & Événements",
+    role: "Assistante de direction · Communication & Événements",
     initials: "AA",
     accroche: "Ancienne alternante en BTS GPME devenue indispensable. Anaïs organise les événements du CADP, gère la communication et veille sur les alternants avec une attention que tout le campus lui reconnaît.",
   },
@@ -134,7 +134,7 @@ export default function EquipePage() {
           </h2>
           <div className="space-y-6 text-gray-mid leading-relaxed">
             <p>
-              Avant de créer le CADP, nous avons passé des années dans des centres de formation où l&apos;étudiant est un numéro. Des promos surchargées, des relations impersonnelles, des parcours standardisés — et un bassin du Tricastin qui manquait cruellement de formations en alternance accessibles à taille humaine.
+              Avant de créer le CADP, nous avons passé des années dans des centres de formation où l&apos;étudiant est un numéro. Des promos surchargées, des relations impersonnelles, des parcours standardisés, et un bassin du Tricastin qui manquait cruellement de formations en alternance accessibles à taille humaine.
             </p>
             <p>
               En 2024, on a ouvert le Campus Alternance Drôme Provence avec une conviction simple : proposer une formation de qualité, axée sur l&apos;humain, où on a le droit de se tromper, d&apos;échouer, de recommencer pour trouver sa voie. Pas de promo à 40. Pas de cours magistral devant un amphi. Ici, chaque étudiant a un prénom, un projet, et une équipe qui s&apos;en souvient.
@@ -196,7 +196,7 @@ export default function EquipePage() {
                   {person.source ? `"${person.accroche}"` : person.accroche}
                 </p>
                 {person.source && (
-                  <p className="text-gray-mid text-xs mt-2">— {person.source}</p>
+                  <p className="text-gray-mid text-xs mt-2">{person.source}</p>
                 )}
               </div>
             ))}

@@ -360,7 +360,7 @@ export default function EntrepriseQuiz() {
                     { v: "tp", l: "Niveau CAP / Bac (CAP ou titre professionnel)", d: "12 à 24 mois, missions d'exécution et d'assistance" },
                     { v: "bts", l: "Niveau Bac+2 (BTS)", d: "24 mois, technicien supérieur polyvalent" },
                     { v: "bachelor", l: "Niveau Bac+3 (Bachelor)", d: "12 mois, cycle court après un Bac+2" },
-                    { v: "indifferent", l: "Indifférent — conseillez-moi", d: "Le profil compte plus que le diplôme" },
+                    { v: "indifferent", l: "Indifférent, conseillez-moi", d: "Le profil compte plus que le diplôme" },
                   ].map((opt) => (
                     <button key={opt.v} type="button" onClick={() => toggle(niveaux, opt.v, setNiveaux)} aria-pressed={niveaux.has(opt.v)}
                       className={`text-left px-4 py-3 rounded-lg border-2 transition-all flex items-start gap-3 ${niveaux.has(opt.v) ? "border-gold bg-gold/5" : "border-gray-200 hover:border-gray-300"}`}>
@@ -436,7 +436,7 @@ export default function EntrepriseQuiz() {
                         </span>
                       )}
                       <h3 className="font-serif text-lg text-navy-deep">{f.name}</h3>
-                      <p className="text-xs text-gray-mid mb-2">{f.full} — {f.niveau} — {f.duree} — Aide employeur : {aide.toLocaleString("fr-FR")} €</p>
+                      <p className="text-xs text-gray-mid mb-2">{f.full} · {f.niveau} · {f.duree} · Aide employeur&nbsp;: {aide.toLocaleString("fr-FR")} €</p>
                       <p className="text-gray-mid text-sm mb-3">{f.desc}</p>
                       <div className="bg-white p-3 rounded-lg text-xs text-gray-mid">
                         <strong className="text-gray-dark block mb-1">Missions confiables à ce profil :</strong>
@@ -508,12 +508,12 @@ export default function EntrepriseQuiz() {
                   <div className="bg-white rounded-xl p-4">
                     <p className="text-xs text-gray-mid mb-1">Coût CDI équivalent</p>
                     <p className="text-lg font-bold text-gray-dark">{fmt(sim.coutCDI)}</p>
-                    <p className="text-[10px] text-gray-mid">sur {sim.duree} mois — {Math.round(sim.hEnt)}h en entreprise</p>
+                    <p className="text-[10px] text-gray-mid">sur {sim.duree} mois, {Math.round(sim.hEnt)}h en entreprise</p>
                   </div>
                   <div className="bg-white rounded-xl p-4">
                     <p className="text-xs text-gray-mid mb-1">Coût alternant</p>
                     <p className="text-lg font-bold text-navy-deep">{fmt(sim.coutNet)}</p>
-                    <p className="text-[10px] text-gray-mid">sur {sim.duree} mois — aide de {fmt(sim.aide)} déduite</p>
+                    <p className="text-[10px] text-gray-mid">sur {sim.duree} mois, aide de {fmt(sim.aide)} déduite</p>
                   </div>
                   <div className="bg-success/5 rounded-xl p-4">
                     <p className="text-xs text-gray-mid mb-1">Économie estimée</p>
@@ -661,7 +661,7 @@ export default function EntrepriseQuiz() {
                   </div>
                   <h3 className="font-serif text-navy-deep text-lg mb-2">Demande bien reçue !</h3>
                   <p className="text-gray-mid text-sm">L&apos;équipe de direction du campus vous rappellera rapidement.</p>
-                  <p className="text-xs text-gray-mid mt-2">04 75 00 34 56 — contact@cadp.pro</p>
+                  <p className="text-xs text-gray-mid mt-2">04 75 00 34 56 · contact@cadp.pro</p>
                 </div>
               )}
             </div>
@@ -669,7 +669,7 @@ export default function EntrepriseQuiz() {
         </div>
 
         <div className="text-center text-xs text-gray-mid py-4 px-6 border-t border-gray-200">
-          CADP — Campus Alternance Drôme Provence — Données confidentielles
+          CADP · Campus Alternance Drôme Provence · Données confidentielles
         </div>
       </div>
     </div>

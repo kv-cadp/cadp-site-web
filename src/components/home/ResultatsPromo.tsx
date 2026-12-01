@@ -23,7 +23,7 @@ export default function ResultatsPromo() {
             <span className="font-semibold text-navy-deep">
               {r.admis} admis
             </span>{" "}
-            sur {r.presentes} présentés — promotion {r.promotion}.
+            sur {r.presentes} présentés, promotion {r.promotion}.
           </p>
           <p className="mx-auto mt-3 max-w-2xl text-center text-xs text-gray-mid">
             100&nbsp;% en BTS GPME et BTS MOS, 86&nbsp;% en BTS NDRC. Diplômes préparés au

@@ -14,7 +14,7 @@ export default function EntrepriseBesoinPage() {
     <>
       <JsonLd
         data={generateWebApplicationJsonLd(
-          "Outil de matching alternant-entreprise — CADP",
+          "Outil de matching alternant-entreprise du CADP",
           "Décrivez vos missions en quelques clics. Le CADP vous recommande le profil d'alternant et la formation adaptés, avec estimation du coût employeur.",
           "/entreprise-besoin"
         )}

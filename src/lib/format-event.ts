@@ -110,7 +110,7 @@ export function buildEventLocationLine(
   endTime?: string,
 ): string {
   if (!startTime || !endTime) return location;
-  return `${location} — ${formatEventTime(startTime)} à ${formatEventTime(endTime)}`;
+  return `${location} · ${formatEventTime(startTime)} à ${formatEventTime(endTime)}`;
 }
 
 /**

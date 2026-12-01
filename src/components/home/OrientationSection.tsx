@@ -33,7 +33,7 @@ export default function OrientationSection() {
             </h3>
             <p className="text-cream text-[0.95rem] leading-relaxed mb-8 flex-1">
               Décrivez vos besoins en 2 minutes. Pas besoin de connaître
-              les diplômes — on vous recommande le bon profil.
+              les diplômes&nbsp;: on vous recommande le bon profil.
             </p>
             <Link
               href="/entreprises"

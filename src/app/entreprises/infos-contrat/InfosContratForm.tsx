@@ -12,7 +12,7 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const IDCC_REGEX = /^\d{1,4}$/;
 
 const RGPD_NOTICE =
-  "Les informations recueillies via ce formulaire sont transmises par e-mail au Campus Alternance Drôme Provence (CADP) et à son CFA partenaire IFIR, aux seules fins d'établissement et de gestion du contrat d'apprentissage de l'alternant(e) concerné(e) (article 6.1.b du RGPD — mesures précontractuelles et exécution du contrat). Le cas échéant, ce formulaire recueille l'information selon laquelle l'alternant(e) bénéficie d'une reconnaissance de la qualité de travailleur handicapé (RQTH), aux seules fins d'établissement du contrat et de mise en place d'éventuels aménagements (article 9.2.b du RGPD — obligations en matière de droit du travail et de la sécurité sociale). Elles ne sont pas conservées sur ce site. Elles sont conservées par le CADP et le CFA IFIR pendant la durée du contrat et les durées légales applicables. Vous disposez de droits d'accès, de rectification, d'effacement et de limitation, à exercer auprès de dpo@cadp.pro.";
+  "Les informations recueillies via ce formulaire sont transmises par e-mail au Campus Alternance Drôme Provence (CADP) et à son CFA partenaire IFIR, aux seules fins d'établissement et de gestion du contrat d'apprentissage de l'alternant(e) concerné(e) (article 6.1.b du RGPD\u00a0: mesures précontractuelles et exécution du contrat). Le cas échéant, ce formulaire recueille l'information selon laquelle l'alternant(e) bénéficie d'une reconnaissance de la qualité de travailleur handicapé (RQTH), aux seules fins d'établissement du contrat et de mise en place d'éventuels aménagements (article 9.2.b du RGPD\u00a0: obligations en matière de droit du travail et de la sécurité sociale). Elles ne sont pas conservées sur ce site. Elles sont conservées par le CADP et le CFA IFIR pendant la durée du contrat et les durées légales applicables. Vous disposez de droits d'accès, de rectification, d'effacement et de limitation, à exercer auprès de dpo@cadp.pro.";
 
 type FormValues = {
   apprenti_prenom: string;
@@ -484,7 +484,7 @@ export default function InfosContratForm() {
           >
             contact@cadp.pro
           </a>{" "}
-          —{" "}
+          ou{" "}
           <a
             href="tel:+33475003456"
             className="text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep"
@@ -586,7 +586,7 @@ export default function InfosContratForm() {
             aria-describedby={describedBy("formation")}
             className={inputClass(!!err.formation)}
           >
-            <option value="">— Sélectionnez —</option>
+            <option value="">Sélectionnez</option>
             {FORMATIONS_CONTRAT.map((f) => (
               <option key={f} value={f}>
                 {f}
@@ -707,7 +707,7 @@ export default function InfosContratForm() {
             </Button>
           </div>
           <HelpText id="help-siret">
-            14 chiffres — établissement où l&apos;alternant(e) travaillera, qui
+            14 chiffres. Établissement où l&apos;alternant(e) travaillera, qui
             peut différer du siège.
           </HelpText>
           {siretWarning && (
@@ -716,12 +716,12 @@ export default function InfosContratForm() {
           {siretLookup.status === "ok" && (
             <p className="text-xs text-[#2E7D4F] font-medium mt-1">
               ✓ {siretLookup.raisonSociale}
-              {siretLookup.adresse ? ` — ${siretLookup.adresse}` : ""}
+              {siretLookup.adresse ? `, ${siretLookup.adresse}` : ""}
             </p>
           )}
           {siretLookup.status === "error" && (
             <p className="text-xs text-gray-mid mt-1">
-              Vérification indisponible pour le moment — vous pouvez saisir les
+              Vérification indisponible pour le moment. Vous pouvez saisir les
               informations manuellement.
             </p>
           )}
@@ -835,7 +835,7 @@ export default function InfosContratForm() {
             aria-describedby={describedBy("opco", "help-opco")}
             className={inputClass(!!err.opco)}
           >
-            <option value="">— Sélectionnez —</option>
+            <option value="">Sélectionnez</option>
             {OPCO_LIST.map((o) => (
               <option key={o} value={o}>
                 {o}
@@ -1145,7 +1145,7 @@ export default function InfosContratForm() {
             aria-describedby={describedBy("ma_diplome_niveau")}
             className={inputClass(!!err.ma_diplome_niveau)}
           >
-            <option value="">— Sélectionnez —</option>
+            <option value="">Sélectionnez</option>
             {NIVEAUX_DIPLOME.map((n) => (
               <option key={n} value={n}>
                 {n}

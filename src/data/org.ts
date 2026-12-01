@@ -22,4 +22,4 @@ export const CADP_ADDRESS_LINE = `${CADP_STREET}, ${CADP_POSTAL_CODE} ${CADP_CIT
  * Adresse complète avec entité organisationnelle pour usages emails/PDF.
  * Format : "CADP Pierrelatte — 2 Boulevard Frédéric Mistral, 26700 Pierrelatte"
  */
-export const CADP_VENUE_LINE = `${CADP_ORG_SHORT} ${CADP_CITY} — ${CADP_ADDRESS_LINE}`;
+export const CADP_VENUE_LINE = `${CADP_ORG_SHORT} ${CADP_CITY}, ${CADP_ADDRESS_LINE}`;

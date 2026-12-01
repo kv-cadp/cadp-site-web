@@ -31,7 +31,7 @@ export const CATALOGUE: CatalogueCard[] = [
     fullName: "Bachelor Responsable QSE",
     shortDescription:
       "Pilote la démarche qualité, sécurité et environnement d'une entreprise : conformité, audits ISO, prévention des risques. Un Bac+3 en 12 mois.",
-    level: "Bac+3 — Niveau 6",
+    level: "Bac+3 · Niveau 6",
     duration: "12 mois",
   },
 ];

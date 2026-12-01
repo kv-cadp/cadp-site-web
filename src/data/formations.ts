@@ -16,7 +16,7 @@ export const formations: Formation[] = [
     shortDescription:
       "Manage une équipe, anime un point de vente, développe ton sens commercial. Le BTS MCO t'ouvre les portes du retail, de l'e-commerce et du management.",
     duration: "2 ans",
-    level: "Bac+2 — Niveau 5",
+    level: "Bac+2 · Niveau 5",
     rncp: "RNCP38362",
     rhythm: {
       schoolDays: 2,
@@ -212,7 +212,7 @@ export const formations: Formation[] = [
     shortDescription:
       "Prospecte, négocie, digitalise la relation client. Le BTS NDRC fait de toi un commercial nouvelle génération, aussi à l'aise en face-à-face que derrière un écran.",
     duration: "2 ans",
-    level: "Bac+2 — Niveau 5",
+    level: "Bac+2 · Niveau 5",
     rncp: "RNCP38368",
     rhythm: {
       schoolDays: 2,
@@ -393,7 +393,7 @@ export const formations: Formation[] = [
     shortDescription:
       "Gère, organise, administre. Le BTS GPME te rend indispensable dans une PME : clients et fournisseurs, qualité, RH, communication. Le poste polyvalent par excellence.",
     duration: "2 ans",
-    level: "Bac+2 — Niveau 5",
+    level: "Bac+2 · Niveau 5",
     rncp: "RNCP38363",
     rhythm: {
       schoolDays: 2,
@@ -498,7 +498,7 @@ export const formations: Formation[] = [
       "Licence professionnelle Métiers de la GRH",
       "Licence professionnelle Management et gestion des organisations",
       "Bachelor Chargé de gestion et management",
-      "DCG (Diplôme de Comptabilité et de Gestion) — passerelle",
+      "DCG (Diplôme de Comptabilité et de Gestion), passerelle",
       "Licence 3 Gestion / AES",
     ],
     prerequisites: [
@@ -595,7 +595,7 @@ export const formations: Formation[] = [
     shortDescription:
       "Comptabilité, fiscalité, paie, gestion financière. Le BTS CG te donne les clés pour maîtriser les chiffres et piloter la performance d'une entreprise.",
     duration: "2 ans",
-    level: "Bac+2 — Niveau 5",
+    level: "Bac+2 · Niveau 5",
     rncp: "RNCP39159",
     rhythm: {
       schoolDays: 2,
@@ -693,7 +693,7 @@ export const formations: Formation[] = [
     ],
     furtherStudies: [
       "Bachelor RQSE au CADP : un parcours en 3 ans, BTS puis titre RQSE de niveau 6 (Bac+3)",
-      "DCG (Diplôme de Comptabilité et de Gestion) — voie royale, dispenses d'épreuves",
+      "DCG (Diplôme de Comptabilité et de Gestion), voie royale, dispenses d'épreuves",
       "Licence professionnelle Métiers de la comptabilité",
       "Licence CCA (Comptabilité, Contrôle, Audit)",
       "Bachelor Comptabilité / Finance",
@@ -788,7 +788,7 @@ export const formations: Formation[] = [
     shortDescription:
       "Manage des équipes de sécurité, gère les risques, pilote les opérations. Le BTS MOS te prépare aux premiers postes d'encadrement de la sécurité privée.",
     duration: "2 ans",
-    level: "Bac+2 — Niveau 5",
+    level: "Bac+2 · Niveau 5",
     rncp: "RNCP41000",
     rhythm: {
       schoolDays: 2,
@@ -1002,7 +1002,7 @@ export const formations: Formation[] = [
     },
     competenceBlocks: [
       {
-        title: "CCP 1 — Entretenir le logement et le linge d'un particulier",
+        title: "CCP 1\u00a0: Entretenir le logement et le linge d'un particulier",
         competences: [
           "Établir une relation professionnelle dans le cadre d'une prestation d'entretien chez un particulier",
           "Entretenir le logement avec les techniques et les gestes professionnels appropriés",
@@ -1010,7 +1010,7 @@ export const formations: Formation[] = [
         ],
       },
       {
-        title: "CCP 2 — Accompagner la personne dans ses activités essentielles du quotidien et dans ses projets",
+        title: "CCP 2\u00a0: Accompagner la personne dans ses activités essentielles du quotidien et dans ses projets",
         competences: [
           "Établir une relation professionnelle avec la personne et son entourage",
           "Prévenir les risques, mettre en place un relais et faire face aux situations d'urgence",
@@ -1021,7 +1021,7 @@ export const formations: Formation[] = [
         ],
       },
       {
-        title: "CCP 3 — Assurer le relai du parent dans la garde de l'enfant à domicile",
+        title: "CCP 3\u00a0: Assurer le relai du parent dans la garde de l'enfant à domicile",
         competences: [
           "Définir avec le parent le cadre de l'intervention auprès de l'enfant",
           "Prévenir les risques et assurer la sécurité de l'enfant",
@@ -1032,7 +1032,8 @@ export const formations: Formation[] = [
     ],
     program: [
       {
-        title: "CCP 1 — Entretien du logement et du linge",
+        title: "CCP 1\u00a0: Entretien du logement et du linge",
+        onglet: "CCP 1",
         modules: [
           { name: "Relation professionnelle dans le cadre de l'entretien chez un particulier" },
           { name: "Techniques et gestes professionnels d'entretien du logement" },
@@ -1041,7 +1042,8 @@ export const formations: Formation[] = [
         ],
       },
       {
-        title: "CCP 2 — Accompagnement de la personne",
+        title: "CCP 2\u00a0: Accompagnement de la personne",
+        onglet: "CCP 2",
         modules: [
           { name: "Relation professionnelle avec la personne aidée et son entourage" },
           { name: "Prévention des risques et gestion des situations d'urgence" },
@@ -1052,7 +1054,8 @@ export const formations: Formation[] = [
         ],
       },
       {
-        title: "CCP 3 — Garde d'enfants à domicile",
+        title: "CCP 3\u00a0: Garde d'enfants à domicile",
+        onglet: "CCP 3",
         modules: [
           { name: "Cadre de l'intervention auprès de l'enfant" },
           { name: "Sécurité de l'enfant et prévention des risques" },

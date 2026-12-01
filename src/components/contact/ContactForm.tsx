@@ -115,7 +115,7 @@ export default function ContactForm() {
           {lastObjet === "Je suis une entreprise" ? "On vous recontacte sous 48h." : "On te recontacte sous 48h."}
         </p>
         <p className="text-gray-mid text-sm">
-          Campus Alternance Drôme Provence — 04 75 00 34 56
+          Campus Alternance Drôme Provence · 04 75 00 34 56
         </p>
         {lastObjet === "Je cherche une formation" && (
           <Link
@@ -240,7 +240,7 @@ export default function ContactForm() {
           onChange={(e) => handleChange("objet", e.target.value)}
           className="w-full px-4 py-3 rounded-lg border-2 border-gray-200 text-base sm:text-sm bg-white focus:outline-none focus:border-navy-deep transition-all"
         >
-          <option value="">— Choisir un objet —</option>
+          <option value="">Choisir un objet</option>
           <option value="Je cherche une formation">Je cherche une formation</option>
           <option value="Je suis une entreprise">Je suis une entreprise</option>
           <option value="Demande d'information générale">Demande d&apos;information g&eacute;n&eacute;rale</option>
