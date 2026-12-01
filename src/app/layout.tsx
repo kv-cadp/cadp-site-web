@@ -7,6 +7,7 @@ import { getTopBannerMessage } from "@/lib/top-banner";
 import { getMenuFormations } from "@/lib/menu-formations";
 import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
 import MesureAudience from "@/components/layout/MesureAudience";
+import FocusApresNavigation from "@/components/layout/FocusApresNavigation";
 import "./globals.css";
 
 const dmSans = localFont({
@@ -115,6 +116,7 @@ export default function RootLayout({
         <main id="contenu" tabIndex={-1} className="flex-1 pt-30 md:pt-34 focus:outline-none">{children}</main>
         <Footer />
         <MesureAudience />
+        <FocusApresNavigation />
       </body>
     </html>
   );

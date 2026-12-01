@@ -61,7 +61,7 @@ export default function Header({ menuFormations }: { menuFormations: MenuFormati
                 aria-expanded={dropdownOpen}
               >
                 Formations
-                <svg
+                <svg aria-hidden="true" focusable="false"
                   className={`size-4 transition-transform ${dropdownOpen ? "rotate-180" : ""}`}
                   fill="none"
                   viewBox="0 0 24 24"
@@ -142,7 +142,7 @@ export default function Header({ menuFormations }: { menuFormations: MenuFormati
             onClick={() => setMobileOpen(true)}
             aria-label="Ouvrir le menu"
           >
-            <svg className="size-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <svg aria-hidden="true" focusable="false" className="size-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
           </button>

@@ -114,7 +114,7 @@ export default function RentreePage() {
                   <p className="text-gray-mid text-xs mb-3">{f.niveau} — {f.duree}</p>
                   <span className="text-navy-deep font-semibold text-sm flex items-center gap-1 underline decoration-gold decoration-2 underline-offset-4 group-hover:gap-2 transition-all">
                     En savoir plus
-                    <svg className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <svg aria-hidden="true" focusable="false" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                     </svg>
                   </span>
@@ -316,9 +316,9 @@ export default function RentreePage() {
           </div>
           <p className="text-cream/70 text-sm">
             Des questions ? Appelle-nous au{" "}
-            <a href="tel:+33475003456" className="text-gold hover:text-gold-light">04 75 00 34 56</a>{" "}
+            <a href="tel:+33475003456" className="text-gold underline underline-offset-4 hover:text-gold-light">04 75 00 34 56</a>{" "}
             ou écris-nous à{" "}
-            <a href="mailto:contact@cadp.pro" className="text-gold hover:text-gold-light">contact@cadp.pro</a>
+            <a href="mailto:contact@cadp.pro" className="text-gold underline underline-offset-4 hover:text-gold-light">contact@cadp.pro</a>
           </p>
         </div>
       </section>

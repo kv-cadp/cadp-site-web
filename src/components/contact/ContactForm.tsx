@@ -23,7 +23,7 @@ interface FormData {
 type FormStatus = "idle" | "submitting" | "success" | "error";
 
 const inputClass = (hasError: boolean) =>
-  `w-full px-4 py-3 rounded-lg border-2 text-base sm:text-sm transition-all focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent ${
+  `w-full px-4 py-3 rounded-lg border-2 text-base sm:text-sm transition-all focus:outline-none focus:border-navy-deep ${
     hasError ? "border-error" : "border-gray-200"
   }`;
 
@@ -106,7 +106,7 @@ export default function ContactForm() {
     return (
       <div className="bg-[#E8F5E9] border border-[#2E7D4F]/20 rounded-xl p-8 text-center">
         <div className="size-14 rounded-full bg-[#2E7D4F]/10 inline-flex items-center justify-center mb-4">
-          <svg className="size-7 text-[#2E7D4F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+          <svg aria-hidden="true" focusable="false" className="size-7 text-[#2E7D4F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
           </svg>
         </div>
@@ -238,7 +238,7 @@ export default function ContactForm() {
           name="objet"
           value={data.objet}
           onChange={(e) => handleChange("objet", e.target.value)}
-          className="w-full px-4 py-3 rounded-lg border-2 border-gray-200 text-base sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent transition-all"
+          className="w-full px-4 py-3 rounded-lg border-2 border-gray-200 text-base sm:text-sm bg-white focus:outline-none focus:border-navy-deep transition-all"
         >
           <option value="">— Choisir un objet —</option>
           <option value="Je cherche une formation">Je cherche une formation</option>
@@ -282,7 +282,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="w-full px-6 py-3.5 bg-gold text-navy-deep rounded-lg font-semibold text-base hover:bg-gold-light transition-all focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed"
+        className="w-full px-6 py-3.5 bg-gold text-navy-deep rounded-lg font-semibold text-base hover:bg-gold-light transition-all disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {status === "submitting" ? "Envoi en cours..." : "Envoyer mon message"}
       </button>

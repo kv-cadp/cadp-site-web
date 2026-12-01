@@ -4,7 +4,7 @@
  */
 
 export function inputClass(hasError: boolean): string {
-  return `w-full px-4 py-3 rounded-lg border-2 bg-white text-base sm:text-sm text-gray-dark transition-all focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent ${
+  return `w-full px-4 py-3 rounded-lg border-2 bg-white text-base sm:text-sm text-gray-dark transition-all focus:outline-none focus:border-navy-deep ${
     hasError ? "border-error" : "border-gray-200"
   }`;
 }
@@ -128,7 +128,7 @@ export function ChoiceGroup({
         {options.map((option) => (
           <label
             key={option.value}
-            className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border-2 cursor-pointer text-sm text-gray-dark transition-colors has-[:checked]:border-navy-deep has-[:checked]:bg-navy-deep has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-gold ${
+            className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border-2 cursor-pointer text-sm text-gray-dark transition-colors has-[:checked]:border-navy-deep has-[:checked]:bg-navy-deep has-[:checked]:text-white has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-navy-deep ${
               errors?.length ? "border-error" : "border-gray-200 hover:border-gold-pale"
             }`}
           >
@@ -169,7 +169,7 @@ export function SuccessPanel({
     >
       <div className="flex items-center gap-3 mb-4">
         <span className="size-10 shrink-0 rounded-full bg-success/10 inline-flex items-center justify-center">
-          <svg
+          <svg focusable="false"
             className="size-5 text-success"
             fill="none"
             viewBox="0 0 24 24"

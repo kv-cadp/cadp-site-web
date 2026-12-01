@@ -72,6 +72,8 @@ export default function EntrepriseQuiz() {
   const [contactRefus, setContactRefus] = useState<string | null>(null);
   // Message de CADP Connect quand trop de demandes sont envoyées (429), affiché tel quel
   const [contactLimite, setContactLimite] = useState<string | null>(null);
+  // Saisie incomplète ou invalide, signalée dans la page (lot V3 : plus d'alert() du navigateur)
+  const [contactSaisie, setContactSaisie] = useState<{ message: string; champs: string[] } | null>(null);
 
   const progress = phase === "results" ? 100 : (step / totalSteps) * 100;
   const next = () => { if (step < totalSteps) { setStep(step + 1); window.scrollTo(0, 0); } };
@@ -117,25 +119,34 @@ export default function EntrepriseQuiz() {
     setNiveaux(new Set()); setQuand(""); setRythme(""); setPermisReq(""); setSamedi("");
     setResults([]); setShowContact(false); setContactSent(false);
     setContactForm({ entreprise: "", commune: "", nom: "", prenom: "", email: "", telephone: "", fonction: "", commentaire: "" });
-    setContactEnvoi("idle"); setContactRefus(null); setContactLimite(null);
+    setContactEnvoi("idle"); setContactRefus(null); setContactLimite(null); setContactSaisie(null);
     window.scrollTo(0, 0);
   };
 
   const submitContact = async () => {
     const f = contactForm;
-    if (!f.entreprise.trim() || !f.commune.trim() || !f.prenom.trim() || !f.nom.trim() || !f.email.trim() || !f.telephone.trim()) {
-      alert("Merci de remplir au minimum : entreprise, commune, prénom, nom, email et téléphone.");
+    // Message dans la page, champs marqués invalides, focus sur le premier d'entre eux
+    const signaler = (message: string, champs: string[]) => {
+      setContactSaisie({ message, champs });
+      document.getElementById(`contact-${champs[0]}`)?.focus();
+    };
+    const manquants = (["entreprise", "commune", "prenom", "nom", "email", "telephone"] as const).filter(
+      (k) => !f[k].trim(),
+    );
+    if (manquants.length > 0) {
+      signaler("Merci de remplir au minimum\u00a0: entreprise, commune, prénom, nom, email et téléphone.", [...manquants]);
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) {
-      alert("L'email n'est pas valide.");
+      signaler("L'email n'est pas valide.", ["email"]);
       return;
     }
     const tel = f.telephone.trim();
     if (tel.length < 6 || tel.length > 30) {
-      alert("Le numéro de téléphone n'est pas valide.");
+      signaler("Le numéro de téléphone n'est pas valide.", ["telephone"]);
       return;
     }
+    setContactSaisie(null);
     setContactEnvoi("submitting");
     setContactRefus(null);
     setContactLimite(null);
@@ -314,7 +325,7 @@ export default function EntrepriseQuiz() {
                         className={`text-left px-4 py-3 rounded-lg border-2 transition-all flex items-start gap-3 ${section.set.has(m.value) ? "border-gold bg-gold/5" : "border-gray-200 hover:border-gray-300"}`}>
                         <div className={`size-5 rounded border-2 flex items-center justify-center shrink-0 mt-0.5 transition-colors ${section.set.has(m.value) ? "bg-gold border-gold" : "border-gray-300"}`}>
                           {section.set.has(m.value) && (
-                            <svg className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                            <svg aria-hidden="true" focusable="false" className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                             </svg>
                           )}
@@ -354,7 +365,7 @@ export default function EntrepriseQuiz() {
                     <button key={opt.v} type="button" onClick={() => toggle(niveaux, opt.v, setNiveaux)} aria-pressed={niveaux.has(opt.v)}
                       className={`text-left px-4 py-3 rounded-lg border-2 transition-all flex items-start gap-3 ${niveaux.has(opt.v) ? "border-gold bg-gold/5" : "border-gray-200 hover:border-gray-300"}`}>
                       <div className={`size-5 rounded border-2 flex items-center justify-center shrink-0 mt-0.5 ${niveaux.has(opt.v) ? "bg-gold border-gold" : "border-gray-300"}`}>
-                        {niveaux.has(opt.v) && <svg className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>}
+                        {niveaux.has(opt.v) && <svg aria-hidden="true" focusable="false" className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>}
                       </div>
                       <div>
                         <span className="text-sm font-semibold text-gray-dark block">{opt.l}</span>
@@ -531,7 +542,7 @@ export default function EntrepriseQuiz() {
                     href="tel:+33475003456"
                     className="inline-flex items-center gap-2 px-6 py-3 bg-gold text-navy-deep rounded-lg font-semibold text-sm hover:bg-gold-light transition-all"
                   >
-                    <svg className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <svg aria-hidden="true" focusable="false" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
                     </svg>
                     Obtenir un calcul précis
@@ -601,9 +612,11 @@ export default function EntrepriseQuiz() {
                         </label>
                         <input id={`contact-${field.id}`} type={field.type || "text"} maxLength={field.max}
                           autoComplete={field.auto} required={field.required}
+                          aria-invalid={contactSaisie?.champs.includes(field.id) || undefined}
+                          aria-describedby={contactSaisie?.champs.includes(field.id) ? "contact-saisie" : undefined}
                           value={contactForm[field.id as keyof typeof contactForm]}
                           onChange={(e) => setContactForm({ ...contactForm, [field.id]: e.target.value })}
-                          className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm focus:outline-none focus:border-navy-deep" />
+                          className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm focus:outline-none focus:border-navy-deep aria-invalid:border-error" />
                       </div>
                     ))}
                   </div>
@@ -613,6 +626,11 @@ export default function EntrepriseQuiz() {
                       onChange={(e) => setContactForm({ ...contactForm, commentaire: e.target.value })}
                       className="w-full px-3 py-2.5 border-2 border-gray-200 rounded-lg text-sm focus:outline-none focus:border-navy-deep resize-none" />
                   </div>
+                  {contactSaisie && (
+                    <div id="contact-saisie" role="alert" className="bg-error/10 border border-error/20 rounded-lg p-4 text-error text-sm mb-4">
+                      {contactSaisie.message}
+                    </div>
+                  )}
                   {contactEnvoi === "error" && (
                     <div role="alert" className="bg-error/10 border border-error/20 rounded-lg p-4 text-error text-sm mb-4">
                       {contactLimite !== null
@@ -637,7 +655,7 @@ export default function EntrepriseQuiz() {
               {contactSent && (
                 <div className="text-center py-10 animate-fade-in">
                   <div className="size-14 rounded-full bg-success/10 inline-flex items-center justify-center mb-4">
-                    <svg className="size-7 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                    <svg aria-hidden="true" focusable="false" className="size-7 text-success" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>

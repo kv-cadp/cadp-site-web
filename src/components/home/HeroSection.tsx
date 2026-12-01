@@ -40,7 +40,7 @@ export default function HeroSection() {
 
         {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce-subtle">
-          <svg
+          <svg aria-hidden="true" focusable="false"
             className="size-8 text-gold/60"
             fill="none"
             viewBox="0 0 24 24"

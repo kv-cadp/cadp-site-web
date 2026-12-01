@@ -29,7 +29,7 @@ export default function Accordion({ items, className }: AccordionProps) {
             <h3 className="text-lg font-semibold text-navy-deep pr-4">
               {item.question}
             </h3>
-            <svg
+            <svg aria-hidden="true" focusable="false"
               className={cn(
                 "size-5 shrink-0 text-gold transition-transform duration-200",
                 openIndex === index && "rotate-180"

@@ -185,9 +185,9 @@ export default function DatingLanding({ path }: { path: DatingPath }) {
             Je m&apos;inscris
           </Button>
           <p className="text-cream/70 text-sm mt-6">
-            Une question : <a href="tel:+33475003456" className="text-gold font-semibold hover:text-gold-light">04 75 00 34 56</a>
+            Une question : <a href="tel:+33475003456" className="text-gold font-semibold underline underline-offset-4 hover:text-gold-light">04 75 00 34 56</a>
             {" · "}
-            <a href="mailto:contact@cadp.pro" className="text-gold font-semibold hover:text-gold-light">contact@cadp.pro</a>
+            <a href="mailto:contact@cadp.pro" className="text-gold font-semibold underline underline-offset-4 hover:text-gold-light">contact@cadp.pro</a>
           </p>
         </div>
       </section>

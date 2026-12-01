@@ -303,7 +303,7 @@ export default function EntreprisesPage() {
             </a>
           </div>
           <p className="text-cream/70 text-sm">
-            Ou écrivez-nous : <a href="mailto:contact@cadp.pro" className="text-gold hover:text-gold-light">contact@cadp.pro</a>
+            Ou écrivez-nous : <a href="mailto:contact@cadp.pro" className="text-gold underline underline-offset-4 hover:text-gold-light">contact@cadp.pro</a>
           </p>
         </div>
       </section>

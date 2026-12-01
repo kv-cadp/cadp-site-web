@@ -16,7 +16,7 @@ export default function Testimonials() {
               className="bg-navy-medium/50 border border-white/10 rounded-xl p-6 relative flex flex-col"
             >
               {/* Decorative quote */}
-              <svg
+              <svg aria-hidden="true" focusable="false"
                 className="absolute top-4 right-4 size-6 text-gold/20"
                 fill="currentColor"
                 viewBox="0 0 24 24"

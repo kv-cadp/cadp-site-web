@@ -438,7 +438,7 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 
 <table>
 <thead>
-<tr><th></th><th>Apprentissage</th><th>Professionnalisation</th></tr>
+<tr><th><span class="sr-only">Critère</span></th><th>Apprentissage</th><th>Professionnalisation</th></tr>
 </thead>
 <tbody>
 <tr><td><strong>Public</strong></td><td>16 à 29 ans</td><td>16-25 ans + demandeurs d'emploi 26 ans et +</td></tr>

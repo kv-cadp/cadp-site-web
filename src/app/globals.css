@@ -71,6 +71,17 @@ body {
   background: #ffffff;
 }
 
+/* Focus clavier (lot V3, 01/12/2026) : contour marine de 2 px doublé d'un halo
+   blanc, lisible sur fond clair comme sur fond marine (contraste au moins 3:1).
+   Hors couche Tailwind pour l'emporter sur les « focus:outline-none » des champs.
+   Les cibles de focus programmé (tabIndex -1 : <main>, titres d'étape) en sont
+   exclues. L'or n'est pas utilisé pour le focus : 2,3:1 seulement sur blanc. */
+:focus-visible:not([tabindex="-1"]) {
+  outline: 2px solid var(--color-navy-deep);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #ffffff;
+}
+
 ::selection {
   background-color: var(--color-gold-pale);
   color: var(--color-navy-deep);

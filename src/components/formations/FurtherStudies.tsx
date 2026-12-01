@@ -33,7 +33,7 @@ export default function FurtherStudies({
                 <li key={i} className="flex items-start gap-3 text-sm">
                   <div className="shrink-0 mt-1">
                     <div className="size-5 rounded-full bg-gold/10 flex items-center justify-center">
-                      <svg className="size-3 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                      <svg aria-hidden="true" focusable="false" className="size-3 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                       </svg>
                     </div>
@@ -58,7 +58,7 @@ export default function FurtherStudies({
                 <li key={i} className="flex items-start gap-3 text-sm">
                   <div className="shrink-0 mt-1">
                     <div className="size-5 rounded-full bg-navy-deep/10 flex items-center justify-center">
-                      <svg className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                      <svg aria-hidden="true" focusable="false" className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
                       </svg>
                     </div>

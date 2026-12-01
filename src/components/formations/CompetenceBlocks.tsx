@@ -29,7 +29,7 @@ export default function CompetenceBlocks({
               <ul className="space-y-2">
                 {block.competences.map((comp, j) => (
                   <li key={j} className="flex items-start gap-2 text-sm text-gray-mid">
-                    <svg
+                    <svg aria-hidden="true" focusable="false"
                       className="size-4 shrink-0 text-gold mt-0.5"
                       fill="none"
                       viewBox="0 0 24 24"

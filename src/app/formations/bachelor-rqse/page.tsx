@@ -405,7 +405,7 @@ export default function BachelorRQSEPage() {
             {eligibilite.map((e) => (
               <li key={e} className="flex items-start gap-3 text-sm">
                 <div className="shrink-0 mt-1 size-5 rounded-full bg-gold/10 flex items-center justify-center">
-                  <svg
+                  <svg aria-hidden="true" focusable="false"
                     className="size-3 text-gold"
                     fill="none"
                     viewBox="0 0 24 24"

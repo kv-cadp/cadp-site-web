@@ -212,7 +212,7 @@ export default function FormationsHubPage() {
                   </div>
                   <div className="flex items-center gap-1 text-navy-deep font-semibold text-sm underline decoration-gold decoration-2 underline-offset-4 group-hover:gap-2 transition-all">
                     En savoir plus
-                    <svg className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <svg aria-hidden="true" focusable="false" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                     </svg>
                   </div>
@@ -235,7 +235,9 @@ export default function FormationsHubPage() {
             <table className="w-full min-w-[700px] text-sm">
               <thead>
                 <tr className="bg-navy-deep text-gold">
-                  <th className="text-left px-4 py-3 rounded-tl-lg font-semibold"></th>
+                  <th scope="col" className="text-left px-4 py-3 rounded-tl-lg font-semibold">
+                    <span className="sr-only">Critère</span>
+                  </th>
                   {formations.map((f) => (
                     <th key={f.code} className="text-center px-3 py-3 font-semibold last:rounded-tr-lg">
                       {f.code}
@@ -319,7 +321,7 @@ export default function FormationsHubPage() {
                 className="inline-flex items-center gap-2 text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep transition-colors"
               >
                 Pas encore sûr ? Fais le test d&apos;orientation
-                <svg className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg aria-hidden="true" focusable="false" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                 </svg>
               </Link>

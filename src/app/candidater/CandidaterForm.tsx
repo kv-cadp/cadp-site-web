@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, type FormEvent } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import FormPrivacyNotice from "@/components/ui/FormPrivacyNotice";
 import { scrollBehavior } from "@/lib/utils";
 import NewTabHint from "@/components/ui/NewTabHint";
@@ -30,7 +31,7 @@ const formationsList = [
 ];
 
 const inputClass =
-  "w-full px-4 py-3 rounded-lg border-2 border-gray-200 text-base sm:text-sm transition-all focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent";
+  "w-full px-4 py-3 rounded-lg border-2 border-gray-200 text-base sm:text-sm transition-all focus:outline-none focus:border-navy-deep";
 
 interface CandidaterFormProps {
   /** ?formation= : arrivée depuis le bouton « Je candidate » d'une fiche */
@@ -71,6 +72,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
   const [limite, setLimite] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const successRef = useRef<HTMLDivElement>(null);
+  const router = useRouter();
 
   useEffect(() => {
     if (status === "success") {
@@ -80,7 +82,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
 
   function chooseIntention(i: Intention) {
     if (i === "orientation") {
-      window.location.href = "/orientation";
+      router.push("/orientation");
       return;
     }
     setIntention(i);
@@ -213,7 +215,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
           {status === "success" && (
             <div ref={successRef} className="scroll-mt-48 bg-[#E8F5E9] border border-[#2E7D4F]/20 rounded-xl p-8 text-center animate-fade-in">
               <div className="size-14 rounded-full bg-[#2E7D4F]/10 inline-flex items-center justify-center mb-4">
-                <svg className="size-7 text-[#2E7D4F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                <svg aria-hidden="true" focusable="false" className="size-7 text-[#2E7D4F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
               </div>
@@ -267,7 +269,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                   className="bg-navy-medium rounded-2xl p-6 text-left hover:bg-navy-light transition-colors group"
                 >
                   <div className="size-12 rounded-full bg-gold/10 flex items-center justify-center mb-4 group-hover:bg-gold/20 transition-colors">
-                    <svg className="size-6 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                    <svg aria-hidden="true" focusable="false" className="size-6 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
@@ -284,7 +286,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                   className="bg-navy-medium rounded-2xl p-6 text-left hover:bg-navy-light transition-colors group"
                 >
                   <div className="size-12 rounded-full bg-gold/10 flex items-center justify-center mb-4 group-hover:bg-gold/20 transition-colors">
-                    <svg className="size-6 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                    <svg aria-hidden="true" focusable="false" className="size-6 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
                     </svg>
                   </div>
@@ -301,7 +303,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                   className="bg-navy-medium rounded-2xl p-6 text-left hover:bg-navy-light transition-colors group"
                 >
                   <div className="size-12 rounded-full bg-gold/10 flex items-center justify-center mb-4 group-hover:bg-gold/20 transition-colors">
-                    <svg className="size-6 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+                    <svg aria-hidden="true" focusable="false" className="size-6 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M4.26 10.147a60.438 60.438 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.636 50.636 0 00-2.658-.813A59.906 59.906 0 0112 3.493a59.903 59.903 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342" />
                     </svg>
                   </div>
@@ -323,7 +325,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                 onClick={() => { setStep(1); setIntention(null); }}
                 className="text-gray-mid hover:text-navy-deep text-sm font-medium transition-colors flex items-center gap-1 mb-8"
               >
-                <svg className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg aria-hidden="true" focusable="false" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
                 </svg>
                 Retour
@@ -374,7 +376,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                           }`}
                         >
                           {selectedFormations.has(f.code) && (
-                            <svg className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                            <svg aria-hidden="true" focusable="false" className="size-3 text-navy-deep" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                               <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                             </svg>
                           )}
@@ -521,7 +523,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                 <button
                   type="submit"
                   disabled={status === "submitting"}
-                  className="w-full px-6 py-3.5 bg-gold text-navy-deep rounded-lg font-semibold text-base hover:bg-gold-light transition-all focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full px-6 py-3.5 bg-gold text-navy-deep rounded-lg font-semibold text-base hover:bg-gold-light transition-all disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {status === "submitting"
                     ? "Envoi en cours..."
@@ -541,7 +543,7 @@ export default function CandidaterForm({ formationInitiale, source }: Candidater
                 className="inline-flex items-center gap-2 text-navy-deep font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:decoration-navy-deep text-sm transition-colors"
               >
                 Pas encore sûr de ta formation ? Fais le test d&apos;orientation
-                <svg className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg aria-hidden="true" focusable="false" className="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                 </svg>
               </Link>

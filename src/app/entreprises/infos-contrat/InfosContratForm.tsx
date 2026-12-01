@@ -108,7 +108,7 @@ const FIELD_ORDER = [
 ] as const;
 
 const inputClass = (hasError: boolean) =>
-  `w-full px-4 py-3 rounded-lg border-2 text-sm transition-all focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent ${
+  `w-full px-4 py-3 rounded-lg border-2 text-sm transition-all focus:outline-none focus:border-navy-deep ${
     hasError ? "border-error" : "border-gray-200"
   }`;
 
@@ -450,7 +450,7 @@ export default function InfosContratForm() {
         className="bg-[#E8F5E9] border border-[#2E7D4F]/20 rounded-xl p-8 text-center scroll-mt-24"
       >
         <div className="size-14 rounded-full bg-[#2E7D4F]/10 inline-flex items-center justify-center mb-4">
-          <svg
+          <svg aria-hidden="true" focusable="false"
             className="size-7 text-[#2E7D4F]"
             fill="none"
             viewBox="0 0 24 24"

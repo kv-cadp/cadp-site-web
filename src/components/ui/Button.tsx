@@ -30,7 +30,7 @@ export default function Button({
   onClick,
 }: ButtonProps) {
   const classes = cn(
-    "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg font-sans font-semibold text-base transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2",
+    "inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg font-sans font-semibold text-base transition-all duration-200",
     variants[variant],
     disabled && "opacity-50 cursor-not-allowed",
     className
