@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { createPageMetadata } from "@/lib/metadata";
-import TallyEmbed from "./TallyEmbed";
+import TallyEmbed from "@/components/TallyEmbed";
 
 /**
  * Questionnaire des besoins des entreprises de Guilherand-Granges (v1.1 du

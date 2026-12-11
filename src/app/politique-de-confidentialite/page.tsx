@@ -78,6 +78,18 @@ export default function PolitiqueConfidentialitePage() {
                 <p>Ce questionnaire, relayé par la mairie de Guilherand-Granges, est un formulaire Tally intégré à la page : les réponses sont enregistrées par Tally pour le compte du CADP ; le site cadp.pro ne les reçoit pas et ne les conserve pas. Réponses demandées : activité, effectif, difficultés rencontrées, compétences recherchées, mission à confier, formes d&apos;aide, niveau, échéance, durée et organisation de formation souhaitées, périodes de forte activité, expériences de formation passées. Si vous demandez la synthèse ou un échange : nom, prénom, fonction, entreprise, commune (facultative), courriel, téléphone.</p>
                 <p className="mt-2">Finalité : préparer l&apos;ouverture du campus à Guilherand-Granges, vous envoyer la synthèse des réponses ou vous recontacter. La mairie reçoit seulement la synthèse anonyme, jamais vos coordonnées. Base légale : intérêt légitime du campus pour les réponses ; votre consentement, donné en cochant la case, pour vos coordonnées. Conservation : coordonnées supprimées au plus tard 12 mois après votre dernier échange avec nous ; réponses supprimées au plus tard 12 mois après la clôture du questionnaire, seule la synthèse anonyme étant gardée. Vos droits : <a href="mailto:dpo@cadp.pro" className="underline">dpo@cadp.pro</a>.</p>
               </div>
+
+              <div>
+                <h3 className="font-semibold text-gray-dark mb-1">Questionnaire de suivi des diplômés (/questionnaires/poursuite)</h3>
+                <p>Ce questionnaire est un formulaire Tally intégré à la page : les réponses sont enregistrées par Tally pour le compte du CADP ; le site cadp.pro ne les reçoit pas et ne les conserve pas. Réponses demandées : nom, prénom, formation suivie, situation actuelle (emploi, poursuite d&apos;études, recherche d&apos;emploi ou autre) et précisions, avis sur la formation, difficultés rencontrées ; courriel et téléphone si vous acceptez d&apos;être recontacté ou de recevoir l&apos;invitation à laisser un avis Google.</p>
+                <p className="mt-2">Finalité : suivre le devenir des apprenants, mesurer leur satisfaction et améliorer les formations, dans le cadre des obligations de suivi des résultats de la certification Qualiopi. Base légale : intérêt légitime du campus pour les réponses ; votre consentement, donné en cochant la case, pour être recontacté ou recevoir l&apos;invitation à un avis Google. Conservation : 3 ans à compter de la fin de la formation. Vos droits : <a href="mailto:dpo@cadp.pro" className="underline">dpo@cadp.pro</a>.</p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-gray-dark mb-1">Autorisation d&apos;utilisation de l&apos;image (/questionnaires/image)</h3>
+                <p>Ce formulaire Tally, intégré à la page, enregistre votre nom, votre prénom et votre choix d&apos;autoriser ou non le CADP à utiliser les photographies et vidéos de la cérémonie de remise des diplômes sur son site, sa fiche Google, ses réseaux sociaux et ses supports imprimés. Le site cadp.pro ne reçoit pas ces données.</p>
+                <p className="mt-2">Base légale : votre consentement, libre et facultatif ; refuser n&apos;a aucune conséquence. Durée de l&apos;autorisation : 5 ans, avec retrait possible à tout moment. Conservation de la preuve de votre choix : pendant la durée de l&apos;autorisation. Vos droits : <a href="mailto:dpo@cadp.pro" className="underline">dpo@cadp.pro</a>.</p>
+              </div>
             </div>
           </div>
 
@@ -139,7 +151,7 @@ export default function PolitiqueConfidentialitePage() {
                 Informations de contrat (/entreprises/infos-contrat) : elles sont transmises au CFA IFIR, partenaire du CADP, pour l&apos;établissement du contrat d&apos;apprentissage.
               </p>
               <p>
-                Questionnaire de Guilherand-Granges : Tally, société établie en Belgique, enregistre les réponses en tant que sous-traitant du CADP.
+                Questionnaires de Guilherand-Granges et des diplômés, autorisation d&apos;image : Tally, société établie en Belgique, enregistre les réponses en tant que sous-traitant du CADP.
               </p>
               <p>
                 Sous-traitants techniques d&apos;acheminement des messages par email : Web3Forms pour le formulaire de contact (/contact) et, en secours seulement, pour les formulaires de candidature et d&apos;orientation lorsque CADP Connect ne répond pas ; Resend pour les formulaires des Alternance Dating et des informations de contrat, ainsi que pour les e-mails envoyés par CADP Connect.
@@ -209,7 +221,7 @@ export default function PolitiqueConfidentialitePage() {
                 CADP Connect, où sont enregistrées les candidatures et les demandes, est hébergé par <strong className="text-gray-dark">Railway Corporation</strong>{" "}dans l&apos;Union européenne (région EU West, Amsterdam). Railway et Resend (envoi des e-mails, données stockées aux États-Unis) sont des sociétés américaines : un accès depuis les États-Unis reste possible, encadré par le cadre de protection des données UE-États-Unis et les clauses contractuelles types.
               </p>
               <p>
-                Les réponses au questionnaire de Guilherand-Granges sont hébergées par Tally dans l&apos;Union européenne. À l&apos;affichage de la page, le formulaire est chargé depuis tally.so, qui reçoit alors les données techniques de connexion (adresse IP, navigateur).
+                Les réponses aux questionnaires de Guilherand-Granges et des diplômés, et les autorisations d&apos;image, sont hébergées par Tally dans l&apos;Union européenne. À l&apos;affichage de la page, le formulaire est chargé depuis tally.so, qui reçoit alors les données techniques de connexion (adresse IP, navigateur).
               </p>
             </div>
           </div>
