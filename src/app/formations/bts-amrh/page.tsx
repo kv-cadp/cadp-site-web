@@ -12,6 +12,7 @@ import GratuiteBlock from "@/components/formations/GratuiteBlock";
 import ResultatsBlock from "@/components/formations/ResultatsBlock";
 import FormationStickyBar from "@/components/formations/FormationStickyBar";
 import { candidatureUrl } from "@/lib/inscription";
+import { faqLieu } from "@/data/faq-lieu";
 
 /**
  * BTS Administration, management et ressources humaines (AMRH), rentrée 2027.
@@ -90,6 +91,11 @@ const faq = [
     answer:
       "Les candidatures pour la rentrée de septembre 2027 sont ouvertes sur ce site. Tu peux aussi venir aux journées portes ouvertes ou appeler le 04 75 00 34 56. Les places sont limitées à 12 par promo.",
   },
+  faqLieu({
+    intitule: "BTS AMRH",
+    phrasePropre: "Tu viens au campus deux jours par semaine, le jeudi et le vendredi.",
+    candidature: "Tu peux déjà candidater sur cadp.pro pour la rentrée de septembre 2027.",
+  }),
 ];
 
 const infos = [

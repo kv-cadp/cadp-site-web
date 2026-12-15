@@ -162,7 +162,7 @@ export const formations: Formation[] = [
       },
       faqLieu({
         intitule: "BTS MCO",
-        phrasePropre: "En BTS MCO, les cours ont lieu au campus le lundi et le mardi.",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le lundi et le mardi.",
         candidature: candidatureParcoursup("BTS MCO"),
       }),
       {
@@ -178,7 +178,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS MCO au CADP ?",
         answer:
-          "L'inscription se fait en plusieurs étapes : tu remplis le formulaire de candidature sur notre site, tu passes un entretien de motivation, puis on t'accompagne dans la recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo.",
+          "L'inscription se fait en plusieurs étapes : tu formules un vœu sur Parcoursup ou tu remplis le formulaire de candidature sur notre site, tu passes un entretien de motivation, puis on t'accompagne dans la recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo.",
       },
       {
         question: "Le BTS MCO est-il reconnu par l'État ?",
@@ -200,7 +200,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS MCO en alternance à Pierrelatte",
     metaDescription:
-      "BTS MCO en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : vente, animation commerciale, management. Promos de 12.",
+      "BTS MCO en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : vente, animation commerciale, management. Promos de 12. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -358,7 +358,7 @@ export const formations: Formation[] = [
       },
       faqLieu({
         intitule: "BTS NDRC",
-        phrasePropre: "En BTS NDRC, les cours ont lieu au campus le jeudi et le vendredi.",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le jeudi et le vendredi.",
         candidature: candidatureParcoursup("BTS NDRC"),
       }),
       {
@@ -374,7 +374,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS NDRC au CADP ?",
         answer:
-          "Candidature en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo pour garantir un suivi individualisé.",
+          "Candidature sur Parcoursup ou en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo pour garantir un suivi individualisé.",
       },
     ],
     testimonial: {
@@ -386,7 +386,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS NDRC en alternance à Pierrelatte",
     metaDescription:
-      "BTS NDRC en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : négociation, vente, relation client digitale. Promos de 12.",
+      "BTS NDRC en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : négociation, vente, relation client digitale. Promos de 12. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -561,7 +561,7 @@ export const formations: Formation[] = [
       },
       faqLieu({
         intitule: "BTS GPME",
-        phrasePropre: "En BTS GPME, les cours ont lieu au campus le lundi et le mardi.",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le lundi et le mardi.",
         candidature: candidatureParcoursup("BTS GPME"),
       }),
       {
@@ -582,7 +582,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS GPME au CADP ?",
         answer:
-          "Remplis le formulaire de candidature sur notre site, passe un entretien de motivation, et on t'accompagne dans la recherche d'entreprise. Places limitées à 12 par promo pour un accompagnement individualisé.",
+          "Formule un vœu sur Parcoursup ou remplis le formulaire de candidature sur notre site, passe un entretien de motivation, et on t'accompagne dans la recherche d'entreprise. Places limitées à 12 par promo pour un accompagnement individualisé.",
       },
     ],
     testimonial: {
@@ -593,7 +593,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS GPME en alternance à Pierrelatte",
     metaDescription:
-      "BTS GPME en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : gestion, qualité, RH en PME. Promos de 12, 50+ entreprises partenaires.",
+      "BTS GPME en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : gestion, qualité, RH en PME. Promos de 12. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -768,7 +768,7 @@ export const formations: Formation[] = [
       },
       faqLieu({
         intitule: "BTS CG",
-        phrasePropre: "En BTS CG, les cours ont lieu au campus le jeudi et le vendredi.",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le jeudi et le vendredi.",
         candidature: candidatureParcoursup("BTS CG"),
       }),
       {
@@ -779,7 +779,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS CG au CADP ?",
         answer:
-          "Candidature en ligne, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, places limitées à 12 par promo.",
+          "Candidature sur Parcoursup ou en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, places limitées à 12 par promo.",
       },
     ],
     testimonial: {
@@ -791,7 +791,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS CG en alternance à Pierrelatte",
     metaDescription:
-      "BTS Comptabilité et Gestion en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse. Promos de 12, 50+ entreprises partenaires.",
+      "BTS Comptabilité et Gestion en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : comptabilité, fiscalité, gestion financière. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -970,7 +970,7 @@ export const formations: Formation[] = [
       },
       faqLieu({
         intitule: "BTS MOS",
-        phrasePropre: "En BTS MOS, les cours ont lieu au campus le lundi et le mardi.",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le lundi et le mardi.",
         candidature: candidatureParcoursup("BTS MOS"),
       }),
       {
@@ -981,7 +981,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS MOS au CADP ?",
         answer:
-          "Candidature en ligne, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Pour passer le TFP Agent de prévention et de sécurité, il faut obtenir une autorisation préalable du CNAPS : on t'accompagne dans la démarche. Places limitées à 12 par promo.",
+          "Candidature sur Parcoursup ou en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Pour passer le TFP Agent de prévention et de sécurité, il faut obtenir une autorisation préalable du CNAPS : on t'accompagne dans la démarche. Places limitées à 12 par promo.",
       },
     ],
     testimonial: {

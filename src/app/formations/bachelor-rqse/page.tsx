@@ -171,10 +171,8 @@ const faq = [
       "Le rythme est organisé en regroupements : des blocs de plusieurs semaines au campus de Pierrelatte, puis des périodes longues en entreprise. Le calendrier est communiqué dès la signature du contrat et reste stable sur les 12 mois. La formation se déroule en présentiel.",
   },
   faqLieu({
-    intitule: "Bachelor RQSE",
-    question:
-      "Où suivre une formation QSE de niveau Bac+3 en alternance près de Montélimar, Orange ou Bagnols-sur-Cèze ?",
-    phrasePropre: "Les semaines de cours du Bachelor RQSE sont regroupées en blocs au campus.",
+    intitule: "Bachelor QSE",
+    phrasePropre: "Tu viens au campus par blocs de plusieurs semaines, 12 à 13 semaines sur l'année.",
     candidature: "Tu candidates directement sur cadp.pro.",
   }),
   {

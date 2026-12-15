@@ -3,7 +3,8 @@ import type { FAQItem } from "@/types/formation";
 /**
  * Question de FAQ « où se former près de chez soi » des fiches formation (lot GEO-2, 15/12/2026).
  * Pierrelatte est présentée au carrefour des quatre départements, sans en privilégier un (Kévin, 15/12/2026).
- * Faits repris de la FAQ de l'accueil (GEO-1) : accès, communes, entreprises partenaires.
+ * Faits repris de la FAQ de l'accueil (GEO-1) : accès, entreprises partenaires. Communes d'origine des apprenants :
+ * confirmées par Kévin le 15/12/2026. Relecture indépendante du 15/12 appliquée (réponse autonome, trajet, Ardèche).
  */
 export function faqLieu({
   intitule,
@@ -23,17 +24,20 @@ export function faqLieu({
   return {
     question:
       question ??
-      `Où faire un ${intitule} en alternance près de Montélimar, Orange ou Bagnols-sur-Cèze ?`,
+      `Où faire un ${intitule} en alternance près de Montélimar, d'Orange ou de Bagnols-sur-Cèze ?`,
     answer:
-      "Au CADP, à Pierrelatte, au carrefour de la Drôme, de l'Ardèche, du Gard et du Vaucluse. " +
-      "Le campus est à 10 minutes à pied de la gare, à 20 minutes de Montélimar, avec un parking gratuit devant. " +
+      `Tu peux préparer le ${intitule} en alternance au Campus Alternance Drôme Provence (CADP), à Pierrelatte. ` +
+      "La ville est au carrefour de la Drôme, de l'Ardèche, du Gard et du Vaucluse, entre Montélimar, Orange et " +
+      "Bagnols-sur-Cèze, face à Bourg-Saint-Andéol de l'autre côté du Rhône. " +
       `${phrasePropre} ` +
-      "Les apprenants viennent aussi de Donzère, Saint-Paul-Trois-Châteaux, Bollène, Orange, Valréas ou " +
-      "Bagnols-sur-Cèze, et nos 50+ entreprises partenaires sont dans ces quatre départements. " +
+      "Le campus est à 10 minutes à pied de la gare de Pierrelatte et à 20 minutes de Montélimar, avec un parking " +
+      "gratuit devant. Les apprenants du CADP viennent notamment de Pierrelatte, Montélimar, Donzère, " +
+      "Saint-Paul-Trois-Châteaux, Bollène, Orange, Valréas et Bagnols-sur-Cèze, et ses 50+ entreprises partenaires " +
+      "sont dans ces quatre départements. " +
       candidature,
   };
 }
 
 /** Phrase de candidature des BTS présents sur Parcoursup. */
 export const candidatureParcoursup = (intitule: string) =>
-  `Le ${intitule} est sur Parcoursup ; tu peux aussi candidater directement sur cadp.pro.`;
+  `Le ${intitule} est sur Parcoursup. Tu peux aussi candidater directement sur cadp.pro.`;
