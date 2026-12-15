@@ -1,4 +1,5 @@
 import type { Formation } from "@/types/formation";
+import { faqLieu, candidatureParcoursup } from "@/data/faq-lieu";
 
 export const formations: Formation[] = [
   // ============================================================
@@ -159,6 +160,11 @@ export const formations: Formation[] = [
         answer:
           "Au CADP, le rythme est de 2 jours au campus (lundi-mardi) et 3 jours en entreprise (mercredi, jeudi, vendredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Ce format te permet de t'installer dans l'équipe tout en suivant un programme structuré au campus.",
       },
+      faqLieu({
+        intitule: "BTS MCO",
+        phrasePropre: "En BTS MCO, les cours ont lieu au campus le lundi et le mardi.",
+        candidature: candidatureParcoursup("BTS MCO"),
+      }),
       {
         question: "Quelles entreprises recrutent des alternants en BTS MCO ?",
         answer:
@@ -194,7 +200,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS MCO en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS MCO en alternance au CADP à Pierrelatte. Promos de 12 étudiants, accompagnement individualisé, 50+ entreprises partenaires. Inscris-toi !",
+      "BTS MCO en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : vente, animation commerciale, management. Promos de 12.",
   },
 
   // ============================================================
@@ -350,6 +356,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (jeudi-vendredi) et 3 jours en entreprise (lundi, mardi, mercredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Ce format te permet de négocier et vendre en conditions réelles tout en consolidant tes acquis en formation.",
       },
+      faqLieu({
+        intitule: "BTS NDRC",
+        phrasePropre: "En BTS NDRC, les cours ont lieu au campus le jeudi et le vendredi.",
+        candidature: candidatureParcoursup("BTS NDRC"),
+      }),
       {
         question: "Le BTS NDRC est-il reconnu par l'État ?",
         answer:
@@ -375,7 +386,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS NDRC en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS NDRC en alternance au CADP à Pierrelatte. Négociation, vente, digital. Promos de 12 étudiants, 50+ entreprises partenaires.",
+      "BTS NDRC en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : négociation, vente, relation client digitale. Promos de 12.",
   },
 
   // ============================================================
@@ -548,6 +559,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (lundi-mardi) et 3 jours en entreprise (mercredi, jeudi, vendredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. En PME, tu es rapidement impliqué dans toutes les missions de l'entreprise, ce qui accélère ta montée en compétences.",
       },
+      faqLieu({
+        intitule: "BTS GPME",
+        phrasePropre: "En BTS GPME, les cours ont lieu au campus le lundi et le mardi.",
+        candidature: candidatureParcoursup("BTS GPME"),
+      }),
       {
         question: "Le BTS GPME change-t-il pour la rentrée 2027 ?",
         answer:
@@ -577,7 +593,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS GPME en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS GPME en alternance au CADP à Pierrelatte. Gestion, RH, administratif. Promos de 12 étudiants, 50+ entreprises partenaires.",
+      "BTS GPME en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : gestion, qualité, RH en PME. Promos de 12, 50+ entreprises partenaires.",
   },
 
   // ============================================================
@@ -750,6 +766,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (jeudi-vendredi) et 3 jours en entreprise ou en cabinet (lundi, mardi, mercredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Tu vis les échéances comptables en conditions réelles : déclarations de TVA, clôtures, bilans.",
       },
+      faqLieu({
+        intitule: "BTS CG",
+        phrasePropre: "En BTS CG, les cours ont lieu au campus le jeudi et le vendredi.",
+        candidature: candidatureParcoursup("BTS CG"),
+      }),
       {
         question: "Quel est le taux de réussite du BTS CG au CADP ?",
         answer:
@@ -770,7 +791,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS CG en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS Comptabilité et Gestion en alternance au CADP à Pierrelatte. Promos de 12 étudiants, 50+ entreprises partenaires. Inscris-toi !",
+      "BTS Comptabilité et Gestion en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse. Promos de 12, 50+ entreprises partenaires.",
   },
 
   // ============================================================
@@ -947,6 +968,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (lundi-mardi) et 3 jours en entreprise (mercredi, jeudi, vendredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Tu vis le quotidien opérationnel : gestion d'équipe, plannings, incidents, relation client.",
       },
+      faqLieu({
+        intitule: "BTS MOS",
+        phrasePropre: "En BTS MOS, les cours ont lieu au campus le lundi et le mardi.",
+        candidature: candidatureParcoursup("BTS MOS"),
+      }),
       {
         question: "Quel est le taux de réussite du BTS MOS au CADP ?",
         answer:
@@ -967,7 +993,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS MOS en alternance à Pierrelatte",
     metaDescription:
-      "BTS MOS en alternance à Pierrelatte : management d'équipes de sécurité, TFP Agent de prévention et de sécurité proposé en début de formation. Promos de 12.",
+      "BTS MOS en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : management d'équipes de sécurité, TFP Agent de prévention et de sécurité.",
   },
 
   // ============================================================

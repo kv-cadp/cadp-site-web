@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/metadata";
+import { faqLieu } from "@/data/faq-lieu";
 import { JsonLd, generateFAQJsonLd } from "@/lib/structured-data";
 import SectionTitle from "@/components/ui/SectionTitle";
 import Accordion from "@/components/ui/Accordion";
@@ -13,7 +14,7 @@ import { RENTREE } from "@/data/rentree";
 export const metadata = createPageMetadata({
   title: "Bachelor QSE (RQSE) en alternance à Pierrelatte",
   description:
-    "Bachelor QSE en alternance à Pierrelatte : titre Responsable QSE (RQSE, RNCP40563), Bac+3 en 12 mois après un Bac+2, ou parcours en 3 ans après un BTS.",
+    "Bachelor QSE en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : titre Responsable QSE (RNCP40563), Bac+3 en 12 mois après un Bac+2.",
   path: "/formations/bachelor-rqse",
 });
 
@@ -169,6 +170,13 @@ const faq = [
     answer:
       "Le rythme est organisé en regroupements : des blocs de plusieurs semaines au campus de Pierrelatte, puis des périodes longues en entreprise. Le calendrier est communiqué dès la signature du contrat et reste stable sur les 12 mois. La formation se déroule en présentiel.",
   },
+  faqLieu({
+    intitule: "Bachelor RQSE",
+    question:
+      "Où suivre une formation QSE de niveau Bac+3 en alternance près de Montélimar, Orange ou Bagnols-sur-Cèze ?",
+    phrasePropre: "Les semaines de cours du Bachelor RQSE sont regroupées en blocs au campus.",
+    candidature: "Tu candidates directement sur cadp.pro.",
+  }),
   {
     question: "Apprentissage ou contrat de professionnalisation ?",
     answer:
