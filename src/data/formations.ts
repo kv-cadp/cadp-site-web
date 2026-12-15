@@ -1,4 +1,5 @@
 import type { Formation } from "@/types/formation";
+import { faqLieu, candidatureParcoursup } from "@/data/faq-lieu";
 
 export const formations: Formation[] = [
   // ============================================================
@@ -159,6 +160,11 @@ export const formations: Formation[] = [
         answer:
           "Au CADP, le rythme est de 2 jours au campus (lundi-mardi) et 3 jours en entreprise (mercredi, jeudi, vendredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Ce format te permet de t'installer dans l'équipe tout en suivant un programme structuré au campus.",
       },
+      faqLieu({
+        intitule: "BTS MCO",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le lundi et le mardi.",
+        candidature: candidatureParcoursup("BTS MCO"),
+      }),
       {
         question: "Quelles entreprises recrutent des alternants en BTS MCO ?",
         answer:
@@ -172,7 +178,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS MCO au CADP ?",
         answer:
-          "L'inscription se fait en plusieurs étapes : tu remplis le formulaire de candidature sur notre site, tu passes un entretien de motivation, puis on t'accompagne dans la recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo.",
+          "L'inscription se fait en plusieurs étapes : tu formules un vœu sur Parcoursup ou tu remplis le formulaire de candidature sur notre site, tu passes un entretien de motivation, puis on t'accompagne dans la recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo.",
       },
       {
         question: "Le BTS MCO est-il reconnu par l'État ?",
@@ -194,7 +200,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS MCO en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS MCO en alternance au CADP à Pierrelatte. Promos de 12 étudiants, accompagnement individualisé, 50+ entreprises partenaires. Inscris-toi !",
+      "BTS MCO en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : vente, animation commerciale, management. Promos de 12. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -350,6 +356,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (jeudi-vendredi) et 3 jours en entreprise (lundi, mardi, mercredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Ce format te permet de négocier et vendre en conditions réelles tout en consolidant tes acquis en formation.",
       },
+      faqLieu({
+        intitule: "BTS NDRC",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le jeudi et le vendredi.",
+        candidature: candidatureParcoursup("BTS NDRC"),
+      }),
       {
         question: "Le BTS NDRC est-il reconnu par l'État ?",
         answer:
@@ -363,7 +374,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS NDRC au CADP ?",
         answer:
-          "Candidature en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo pour garantir un suivi individualisé.",
+          "Candidature sur Parcoursup ou en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, mais les places sont limitées à 12 par promo pour garantir un suivi individualisé.",
       },
     ],
     testimonial: {
@@ -375,7 +386,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS NDRC en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS NDRC en alternance au CADP à Pierrelatte. Négociation, vente, digital. Promos de 12 étudiants, 50+ entreprises partenaires.",
+      "BTS NDRC en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : négociation, vente, relation client digitale. Promos de 12. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -548,6 +559,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (lundi-mardi) et 3 jours en entreprise (mercredi, jeudi, vendredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. En PME, tu es rapidement impliqué dans toutes les missions de l'entreprise, ce qui accélère ta montée en compétences.",
       },
+      faqLieu({
+        intitule: "BTS GPME",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le lundi et le mardi.",
+        candidature: candidatureParcoursup("BTS GPME"),
+      }),
       {
         question: "Le BTS GPME change-t-il pour la rentrée 2027 ?",
         answer:
@@ -566,7 +582,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS GPME au CADP ?",
         answer:
-          "Remplis le formulaire de candidature sur notre site, passe un entretien de motivation, et on t'accompagne dans la recherche d'entreprise. Places limitées à 12 par promo pour un accompagnement individualisé.",
+          "Formule un vœu sur Parcoursup ou remplis le formulaire de candidature sur notre site, passe un entretien de motivation, et on t'accompagne dans la recherche d'entreprise. Places limitées à 12 par promo pour un accompagnement individualisé.",
       },
     ],
     testimonial: {
@@ -577,7 +593,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS GPME en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS GPME en alternance au CADP à Pierrelatte. Gestion, RH, administratif. Promos de 12 étudiants, 50+ entreprises partenaires.",
+      "BTS GPME en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : gestion, qualité, RH en PME. Promos de 12. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -750,6 +766,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (jeudi-vendredi) et 3 jours en entreprise ou en cabinet (lundi, mardi, mercredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Tu vis les échéances comptables en conditions réelles : déclarations de TVA, clôtures, bilans.",
       },
+      faqLieu({
+        intitule: "BTS CG",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le jeudi et le vendredi.",
+        candidature: candidatureParcoursup("BTS CG"),
+      }),
       {
         question: "Quel est le taux de réussite du BTS CG au CADP ?",
         answer:
@@ -758,7 +779,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS CG au CADP ?",
         answer:
-          "Candidature en ligne, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, places limitées à 12 par promo.",
+          "Candidature sur Parcoursup ou en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Les inscriptions sont ouvertes toute l'année, places limitées à 12 par promo.",
       },
     ],
     testimonial: {
@@ -770,7 +791,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS CG en alternance à Pierrelatte",
     metaDescription:
-      "Prépare ton BTS Comptabilité et Gestion en alternance au CADP à Pierrelatte. Promos de 12 étudiants, 50+ entreprises partenaires. Inscris-toi !",
+      "BTS Comptabilité et Gestion en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : comptabilité, fiscalité, gestion financière. Sur Parcoursup.",
   },
 
   // ============================================================
@@ -947,6 +968,11 @@ export const formations: Formation[] = [
         answer:
           "Le rythme est de 2 jours au campus (lundi-mardi) et 3 jours en entreprise (mercredi, jeudi, vendredi), toutes les semaines, sans alternance entre semaines A et B. Cours de 8h à 12h et de 13h à 17h. Tu vis le quotidien opérationnel : gestion d'équipe, plannings, incidents, relation client.",
       },
+      faqLieu({
+        intitule: "BTS MOS",
+        phrasePropre: "Tu viens au campus deux jours par semaine, le lundi et le mardi.",
+        candidature: candidatureParcoursup("BTS MOS"),
+      }),
       {
         question: "Quel est le taux de réussite du BTS MOS au CADP ?",
         answer:
@@ -955,7 +981,7 @@ export const formations: Formation[] = [
       {
         question: "Comment s'inscrire au BTS MOS au CADP ?",
         answer:
-          "Candidature en ligne, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Pour passer le TFP Agent de prévention et de sécurité, il faut obtenir une autorisation préalable du CNAPS : on t'accompagne dans la démarche. Places limitées à 12 par promo.",
+          "Candidature sur Parcoursup ou en ligne sur notre site, entretien de motivation, puis accompagnement dans ta recherche d'entreprise. Pour passer le TFP Agent de prévention et de sécurité, il faut obtenir une autorisation préalable du CNAPS : on t'accompagne dans la démarche. Places limitées à 12 par promo.",
       },
     ],
     testimonial: {
@@ -967,7 +993,7 @@ export const formations: Formation[] = [
     },
     metaTitle: "BTS MOS en alternance à Pierrelatte",
     metaDescription:
-      "BTS MOS en alternance à Pierrelatte : management d'équipes de sécurité, TFP Agent de prévention et de sécurité proposé en début de formation. Promos de 12.",
+      "BTS MOS en alternance à Pierrelatte, entre Drôme, Ardèche, Gard et Vaucluse : management d'équipes de sécurité, TFP Agent de prévention et de sécurité.",
   },
 
   // ============================================================
