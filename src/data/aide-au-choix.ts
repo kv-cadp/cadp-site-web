@@ -259,8 +259,8 @@ export const scenes: Scene[] = [
   },
 ];
 
-/** SMIC brut mensuel au 01/06/2026. */
-export const SMIC_MENSUEL = 1867.02;
+/** SMIC brut mensuel au 01/12/2026, inchangé au 01/01/2027. */
+export const SMIC_MENSUEL = 1897.35;
 
 /** Minimum légal en 1re année d'apprentissage, selon l'âge (part du SMIC). */
 export function salairePremiereAnnee(age: TrancheAge): number {

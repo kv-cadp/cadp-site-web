@@ -14,12 +14,12 @@ export const metadata = createPageMetadata({
 /**
  * Règles vérifiées le 28/11/2026 (service-public, France Travail). La Pro-A ne
  * peut plus être conclue depuis 2026 : la « période de reconversion » la
- * remplace depuis le 01/02/2026. SMIC du 01/06/2026 : 1 867,02 € brut.
+ * remplace depuis le 01/02/2026. SMIC du 01/12/2026 : 1 897,35 € brut.
  */
 const formationsCourtes = [
   { href: "/formations/tp-advf", label: "TP ADVF", detail: "Assistant de vie aux familles, 12 mois, sans diplôme exigé" },
-  { href: "/formations/tp-asms", label: "TP ASMS", detail: "Agent de service médico-social, 12 mois, rentrée 2027, date à venir" },
-  { href: "/formations/tp-receptionniste", label: "TP Réceptionniste", detail: "Hôtellerie et hôtellerie de plein air, 12 mois, rentrée 2027, date à venir" },
+  { href: "/formations/tp-asms", label: "TP ASMS", detail: "Agent de service médico-social, 12 mois, rentrée 2027, date à venir, sous réserve d'habilitation" },
+  { href: "/formations/tp-receptionniste", label: "TP Réceptionniste", detail: "Hôtellerie et hôtellerie de plein air, 12 mois, rentrée 2027, date à venir, sous réserve d'habilitation" },
   { href: "/formations/bachelor-rqse", label: "Bachelor RQSE", detail: "Qualité, sécurité, environnement, 12 mois après un Bac+2" },
 ];
 
@@ -32,7 +32,7 @@ const faq = [
   {
     question: "Quel salaire en apprentissage après 26 ans ?",
     answer:
-      "À partir de 26 ans, l'apprenti perçoit au moins le SMIC, soit 1 867,02 € brut par mois, ou le salaire minimal de sa convention collective s'il est plus élevé.",
+      "À partir de 26 ans, l'apprenti perçoit au moins le SMIC, soit 1 897,35 € brut par mois, ou le salaire minimal de sa convention collective s'il est plus élevé.",
   },
   {
     question: "J'ai plus de 29 ans, quelles solutions ?",
@@ -74,7 +74,7 @@ export default function ReconversionPage() {
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            ["Un salaire", "En apprentissage, au moins le SMIC à partir de 26 ans, soit 1 867,02 € brut par mois."],
+            ["Un salaire", "En apprentissage, au moins le SMIC à partir de 26 ans, soit 1 897,35 € brut par mois."],
             ["Une formation gratuite", "Financée par l'OPCO de l'entreprise qui vous emploie : rien à payer."],
             ["Un diplôme reconnu", "BTS, Bachelor ou titre professionnel du ministère du Travail, enregistrés au RNCP."],
           ].map(([titre, texte]) => (

@@ -29,9 +29,9 @@ export const HOME_FAQ = [
       "Le campus est à 10 minutes à pied de la gare de Pierrelatte et à 20 minutes de Montélimar. Un parking gratuit se trouve devant le campus. Accueil du lundi au vendredi, de 8 h à 17 h.",
   },
   {
-    question: "D'où viennent les apprentis et les entreprises ?",
+    question: "D'où viennent les apprenants et les entreprises ?",
     answer:
-      "Du sud de la Drôme et des départements voisins : Pierrelatte, Montélimar, Donzère, Saint-Paul-Trois-Châteaux, Bollène, Orange, Valréas, Bagnols-sur-Cèze. Plus de 50 entreprises partenaires dans la Drôme, l'Ardèche, le Vaucluse et le Gard.",
+      "Pierrelatte est au carrefour de la Drôme, de l'Ardèche, du Gard et du Vaucluse. Les apprenants viennent notamment de Pierrelatte, Montélimar, Donzère, Saint-Paul-Trois-Châteaux, Bollène, Orange, Valréas et Bagnols-sur-Cèze. Plus de 50 entreprises partenaires sont installées dans ces quatre départements.",
   },
   {
     question: "Comment candidater ?",

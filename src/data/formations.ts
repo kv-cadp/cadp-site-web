@@ -128,7 +128,7 @@ export const formations: Formation[] = [
       {
         question: "Quel est le salaire en alternance en BTS MCO ?",
         answer:
-          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 802,82\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 952,18\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
+          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 815,86\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 967,65\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
       },
       {
         question: "Quels métiers après un BTS MCO ?",
@@ -319,7 +319,7 @@ export const formations: Formation[] = [
       {
         question: "Quel est le salaire en alternance en BTS NDRC ?",
         answer:
-          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 802,82\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 952,18\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales. Certains contrats prévoient des commissions sur les ventes, ce qui peut augmenter ta rémunération.",
+          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 815,86\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 967,65\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales. Certains contrats prévoient des commissions sur les ventes, ce qui peut augmenter ta rémunération.",
       },
       {
         question: "Quels métiers après un BTS NDRC ?",
@@ -522,7 +522,7 @@ export const formations: Formation[] = [
       {
         question: "Quel est le salaire en alternance en BTS GPME ?",
         answer:
-          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 802,82\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 952,18\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
+          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 815,86\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 967,65\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
       },
       {
         question: "Quels métiers après un BTS GPME ?",
@@ -724,7 +724,7 @@ export const formations: Formation[] = [
       {
         question: "Quel est le salaire en alternance en BTS CG ?",
         answer:
-          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 802,82\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 952,18\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
+          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 815,86\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 967,65\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
       },
       {
         question: "Quels métiers après un BTS CG ?",
@@ -926,7 +926,7 @@ export const formations: Formation[] = [
       {
         question: "Quel est le salaire en alternance en BTS MOS ?",
         answer:
-          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 802,82\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 952,18\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales. Certaines entreprises de sécurité ajoutent des primes de nuit ou de week-end.",
+          "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 815,86\u00a0€ brut par mois en première année (43\u00a0% du SMIC) et 967,65\u00a0€ brut en deuxième année (51\u00a0% du SMIC). Pour les moins de 26 ans rémunérés sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales. Certaines entreprises de sécurité ajoutent des primes de nuit ou de week-end.",
       },
       {
         question: "Quels métiers après un BTS MOS ?",
@@ -1088,26 +1088,26 @@ export const formations: Formation[] = [
       },
     ],
     careers: [
-      // Planchers au SMIC à temps plein (1 867,02 € brut par mois au 01/06/2026, soit 22 404 € par an).
+      // Planchers au SMIC à temps plein (1 897,35 € brut par mois au 01/12/2026, soit 22 768 € par an).
       {
         title: "Assistant(e) de vie aux familles",
         description: "Vous accompagnez les personnes fragiles dans les gestes du quotidien : repas, toilette, courses, lien social.",
-        salary: "22 400 - 24 000\u00a0€ brut/an",
+        salary: "22 800 - 24 000\u00a0€ brut/an",
       },
       {
         title: "Agent(e) à domicile",
         description: "Vous intervenez chez les personnes âgées ou en situation de handicap pour l'entretien du logement et l'accompagnement.",
-        salary: "22 400 - 24 000\u00a0€ brut/an",
+        salary: "22 800 - 24 000\u00a0€ brut/an",
       },
       {
         title: "Garde d'enfants à domicile",
         description: "Vous prenez en charge les enfants au domicile des parents : repas, devoirs, activités, sécurité.",
-        salary: "22 400 - 23 000\u00a0€ brut/an",
+        salary: "22 800 - 23 000\u00a0€ brut/an",
       },
       {
         title: "Auxiliaire de vie",
         description: "Vous accompagnez les personnes dépendantes dans le maintien de leur autonomie et de leur vie sociale.",
-        salary: "22 400 - 25 000\u00a0€ brut/an",
+        salary: "22 800 - 25 000\u00a0€ brut/an",
       },
     ],
     furtherStudies: [
@@ -1132,7 +1132,7 @@ export const formations: Formation[] = [
       {
         question: "Quel est le salaire d'un assistant de vie aux familles ?",
         answer:
-          "En début de carrière, un ADVF touche environ le SMIC, soit environ 1 478\u00a0€ net par mois. Avec l'expérience et des certifications complémentaires (comme le DEAES), la rémunération peut évoluer. Le secteur offre aussi la stabilité de l'emploi.",
+          "En début de carrière, un ADVF touche environ le SMIC, soit environ 1 502\u00a0€ net par mois. Avec l'expérience et des certifications complémentaires (comme le DEAES), la rémunération peut évoluer. Le secteur offre aussi la stabilité de l'emploi.",
       },
       {
         question: "Faut-il un diplôme pour entrer en formation TP ADVF ?",

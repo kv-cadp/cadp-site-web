@@ -18,11 +18,11 @@ const MENU = [
   { slug: "bts-amrh", label: "BTS AMRH", domaine: "Gestion, administration et RH" },
   { slug: "bts-mos", label: "BTS MOS", domaine: "Sécurité, qualité, environnement" },
   { slug: "bachelor-rqse", label: "Bachelor RQSE", domaine: "Sécurité, qualité, environnement · Bac+3" },
-  { slug: "cap-cshcr", label: "CAP CSHCR", domaine: "Hôtellerie, restauration, tourisme · rentrée 2027, date à venir" },
-  { slug: "cap-psr", label: "CAP PSR", domaine: "Hôtellerie, restauration, tourisme · rentrée 2027, date à venir" },
-  { slug: "tp-receptionniste", label: "TP Réceptionniste", domaine: "Hôtellerie, restauration, tourisme · rentrée 2027, date à venir" },
+  { slug: "cap-cshcr", label: "CAP CSHCR", domaine: "Hôtellerie, restauration, tourisme · rentrée 2027, date à venir, sous réserve d'habilitation" },
+  { slug: "cap-psr", label: "CAP PSR", domaine: "Hôtellerie, restauration, tourisme · rentrée 2027, date à venir, sous réserve d'habilitation" },
+  { slug: "tp-receptionniste", label: "TP Réceptionniste", domaine: "Hôtellerie, restauration, tourisme · rentrée 2027, date à venir, sous réserve d'habilitation" },
   { slug: "tp-advf", label: "TP ADVF", domaine: "Sanitaire et social" },
-  { slug: "tp-asms", label: "TP ASMS", domaine: "Sanitaire et social · rentrée 2027, date à venir" },
+  { slug: "tp-asms", label: "TP ASMS", domaine: "Sanitaire et social · rentrée 2027, date à venir, sous réserve d'habilitation" },
 ];
 
 /**

@@ -143,7 +143,7 @@ const faq = [
   {
     question: "Quel est le salaire en alternance en Bachelor RQSE ?",
     answer:
-      "Le Bachelor étant un cycle Bac+3, la rémunération en apprentissage est calculée sur la base de la 3e année d'exécution du contrat, quel que soit ton parcours antérieur. Un apprenti de 18-20 ans perçoit 67\u00a0% du SMIC (environ 1 250,90\u00a0€ brut par mois), de 21-25 ans 78\u00a0% (environ 1 456,28\u00a0€), et 100\u00a0% à partir de 26 ans (1 867,02\u00a0€). Sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
+      "Le Bachelor étant un cycle Bac+3, la rémunération en apprentissage est calculée sur la base de la 3e année d'exécution du contrat, quel que soit ton parcours antérieur. Un apprenti de 18-20 ans perçoit 67\u00a0% du SMIC (environ 1 271,22\u00a0€ brut par mois), de 21-25 ans 78\u00a0% (environ 1 479,93\u00a0€), et 100\u00a0% à partir de 26 ans (1 897,35\u00a0€). Sous le seuil de 50\u00a0% du SMIC, le net est très proche du brut grâce à l'exonération de cotisations salariales.",
   },
   {
     question: "Quels sont les prérequis pour intégrer le Bachelor RQSE ?",

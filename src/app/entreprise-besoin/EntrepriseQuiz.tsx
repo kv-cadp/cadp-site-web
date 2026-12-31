@@ -454,8 +454,8 @@ export default function EntrepriseQuiz() {
                 </h3>
                 <p className="text-xs text-gray-mid mb-5">
                   Montants calculés sur la durée totale du contrat ({sim.duree} mois), à temps de présence en entreprise identique ({Math.round(sim.hEnt)}h).
-                  Base de calcul : SMIC brut mensuel en vigueur = 1 867,02&nbsp;€. Aides : barème en vigueur (décret du
-                  6&nbsp;mars 2026), mis à jour dès la publication des montants 2027.
+                  Base de calcul : SMIC brut mensuel en vigueur = 1 897,35&nbsp;€. Aides : barème en vigueur pour les
+                  contrats qui commencent avant le 1er&nbsp;janvier 2028 (décrets du 6&nbsp;mars et du 28&nbsp;décembre 2026).
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
