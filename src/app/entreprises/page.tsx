@@ -241,7 +241,7 @@ export default function EntreprisesPage() {
           </div>
 
           <p className="text-xs text-gray-mid text-center italic mb-6">
-            Décret n°2026-168 du 6 mars 2026. Aide versée mensuellement par l&apos;ASP pour la 1ère année du contrat. Barème en vigueur, mis à jour dès la publication des montants 2027.
+            Barème de l&apos;aide exceptionnelle (BTS, Bachelor) maintenu pour les contrats qui commencent avant le 1er janvier 2028 : décret n°2026-168 du 6 mars 2026, prolongé par le décret n°2026-1306 du 28 décembre 2026. Montants maximum, versés chaque mois par l&apos;ASP la 1ère année du contrat.
           </p>
 
           <p className="text-xs text-gray-mid text-center italic mb-6">

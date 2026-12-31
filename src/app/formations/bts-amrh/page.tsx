@@ -79,7 +79,7 @@ const faq = [
   {
     question: "Quel est le salaire en alternance en BTS AMRH ?",
     answer:
-      "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 802,82 € brut par mois en première année (43 % du SMIC) et 952,18 € brut en deuxième année (51 % du SMIC).",
+      "La rémunération dépend de ton âge et de l'année de contrat. Un alternant de 18-20 ans perçoit 815,86 € brut par mois en première année (43 % du SMIC) et 967,65 € brut en deuxième année (51 % du SMIC).",
   },
   {
     question: "Peut-on continuer après le BTS AMRH ?",

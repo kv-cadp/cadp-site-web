@@ -126,7 +126,7 @@ export const POLES: Pole[] = [
     ],
     metaTitle: "Pôle hôtellerie, restauration, tourisme en alternance",
     metaDescription:
-      "CAP CSHCR, CAP PSR et TP Réceptionniste en alternance au CADP à Pierrelatte, dès la 3e ou en reconversion. Rentrée 2027, date à venir.",
+      "CAP CSHCR, CAP PSR et TP Réceptionniste en alternance à Pierrelatte, dès la 3e ou en reconversion. Rentrée 2027, date à venir, sous réserve d'habilitation.",
   },
   {
     slug: "sanitaire-social",

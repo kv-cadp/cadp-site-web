@@ -12,12 +12,12 @@ export const metadata = createPageMetadata({
   path: "/parents",
 });
 
-/** Montants au SMIC du 01/06/2026 (1 867,02 € brut mensuel), à revoir à chaque revalorisation. */
+/** Montants au SMIC du 01/12/2026 (1 897,35 € brut mensuel), à revoir à chaque revalorisation. */
 const SALAIRES = [
-  { age: "16-17 ans", a1: "504,10 € (27 %)", a2: "728,14 € (39 %)", a3: "1 026,86 € (55 %)" },
-  { age: "18-20 ans", a1: "802,82 € (43 %)", a2: "952,18 € (51 %)", a3: "1 250,90 € (67 %)" },
-  { age: "21-25 ans", a1: "989,52 € (53 %)", a2: "1 138,88 € (61 %)", a3: "1 456,28 € (78 %)" },
-  { age: "26 ans et plus", a1: "1 867,02 € (100 %)", a2: "1 867,02 € (100 %)", a3: "1 867,02 € (100 %)" },
+  { age: "16-17 ans", a1: "512,28 € (27 %)", a2: "739,97 € (39 %)", a3: "1 043,54 € (55 %)" },
+  { age: "18-20 ans", a1: "815,86 € (43 %)", a2: "967,65 € (51 %)", a3: "1 271,22 € (67 %)" },
+  { age: "21-25 ans", a1: "1 005,60 € (53 %)", a2: "1 157,38 € (61 %)", a3: "1 479,93 € (78 %)" },
+  { age: "26 ans et plus", a1: "1 897,35 € (100 %)", a2: "1 897,35 € (100 %)", a3: "1 897,35 € (100 %)" },
 ];
 
 const faq = [
@@ -114,7 +114,7 @@ export default function ParentsPage() {
             </table>
           </div>
           <p className="text-gray-mid text-xs mt-3">
-            Base : SMIC de 1 867,02 € brut par mois au 1er juin 2026. À partir de 21 ans, le salaire minimal de la convention collective s&apos;applique s&apos;il est plus favorable.
+            Base : SMIC de 1 897,35 € brut par mois au 1er décembre 2026. À partir de 21 ans, le salaire minimal de la convention collective s&apos;applique s&apos;il est plus favorable.
           </p>
         </div>
       </section>

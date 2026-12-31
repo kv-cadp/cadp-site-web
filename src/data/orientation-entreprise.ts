@@ -220,8 +220,8 @@ export function calculateEntrepriseScores(
     .sort((a, b) => b.points - a.points);
 }
 
-// Aide employeur : barème du décret n° 2026-168 du 6 mars 2026 (aide unique jusqu'au niveau 4,
-// aide exceptionnelle au-delà), 6 000 € pour un apprenti reconnu travailleur handicapé.
+// Aide employeur : aide unique jusqu'au niveau 4 ; au-delà, aide exceptionnelle du décret n° 2026-168 du
+// 6 mars 2026, prolongée par le décret n° 2026-1306 aux contrats qui commencent avant le 01/01/2028, 6 000 € pour un apprenti reconnu travailleur handicapé.
 export function getAide(nc: number, effectif: string, rqth: boolean): number {
   if (rqth) return 6000;
   const grand = effectif === "250+";
@@ -238,7 +238,7 @@ export function getAide(nc: number, effectif: string, rqth: boolean): number {
 
 // Simulateur de coût
 export function simulateCost(age: number, formationType: string, effectif: string, rqth: boolean) {
-  const SMIC_M = 1867.02;
+  const SMIC_M = 1897.35;
   const H_AN = 1820;
 
   const [type, dureeStr] = formationType.split("-");
@@ -267,7 +267,7 @@ export function simulateCost(age: number, formationType: string, effectif: strin
   const hFormAn = type === "bts" ? 675 : type === "bachelor" ? 600 : 450; // CAP et titre pro : même base
   const hEnt = (H_AN - hFormAn) * (duree / 12);
 
-  const brutCDI = 12.31 * hEnt;
+  const brutCDI = 12.51 * hEnt;
   const chargesCDI = brutCDI * 0.25;
   const coutCDI = brutCDI + chargesCDI;
 

@@ -10,7 +10,7 @@ import type { Formation } from "@/types/formation";
  * pas encore fixés : la fiche n'affiche pas de semaine type. Cours au campus de
  * Pierrelatte, pratique sur les plateaux techniques d'entreprises partenaires.
  *
- * Montants de rémunération : SMIC du 01/06/2026 (1 867,02 € brut mensuel).
+ * Montants de rémunération : SMIC du 01/12/2026 (1 897,35 € brut mensuel).
  * À revoir à chaque revalorisation, comme dans src/data/formations.ts.
  */
 
@@ -41,7 +41,7 @@ export const formationsAVenir: Formation[] = [
     heroSubtitle:
       "Le CAP CSHCR te forme au service en salle, au bar et à l'accueil en hôtel. Un métier de contact, dans un secteur qui recrute en saison comme à l'année en Drôme provençale et en Ardèche.",
     shortDescription:
-      "Service en salle, bar, accueil et étages en hôtel : le CAP CSHCR en alternance, dès la sortie de 3e. Rentrée 2027, date à venir.",
+      "Service en salle, bar, accueil et étages en hôtel : le CAP CSHCR en alternance, dès la sortie de 3e. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     duration: "2 ans",
     level: "Niveau 3 (CAP)",
     rncp: "RNCP38424",
@@ -108,7 +108,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quel est le salaire d'un apprenti en CAP CSHCR ?",
         answer:
-          "La rémunération dépend de ton âge et de l'année de contrat. En première année, un apprenti de 16-17 ans perçoit au moins 504,10 € brut par mois (27 % du SMIC) et un apprenti de 18-20 ans au moins 802,82 € brut (43 % du SMIC).",
+          "La rémunération dépend de ton âge et de l'année de contrat. En première année, un apprenti de 16-17 ans perçoit au moins 512,28 € brut par mois (27 % du SMIC) et un apprenti de 18-20 ans au moins 815,86 € brut (43 % du SMIC).",
       },
       {
         question: "Où se passent les cours pratiques ?",
@@ -128,7 +128,7 @@ export const formationsAVenir: Formation[] = [
     ],
     metaTitle: "CAP CSHCR en alternance à Pierrelatte, dès 2027",
     metaDescription:
-      "CAP Commercialisation et services en hôtel-café-restaurant en apprentissage au CADP à Pierrelatte. Accessible après la 3e, rentrée 2027, date à venir.",
+      "CAP Commercialisation et services en hôtel-café-restaurant en apprentissage à Pierrelatte. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     definition:
       "Le CAP Commercialisation et services en hôtel-café-restaurant (CSHCR) en alternance au Campus Alternance Drôme Provence (CADP) à Pierrelatte (Drôme) est un diplôme d'État de niveau 3 préparé en 2 ans, accessible après la 3e. Cours au campus, pratique chez l'employeur et sur les plateaux techniques d'entreprises partenaires.",
   },
@@ -147,7 +147,7 @@ export const formationsAVenir: Formation[] = [
     heroSubtitle:
       "Le CAP PSR te forme à la production et au service en restauration rapide, collective et en cafétéria. Cantines, restaurants d'entreprise, établissements de santé : des postes partout, avec des horaires souvent réguliers.",
     shortDescription:
-      "Production de plats simples et service en restauration rapide, collective et en cafétéria : le CAP PSR en alternance, dès la sortie de 3e. Rentrée 2027, date à venir.",
+      "Production de plats simples et service en restauration rapide, collective et en cafétéria : le CAP PSR en alternance, dès la sortie de 3e. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     duration: "2 ans",
     level: "Niveau 3 (CAP)",
     rncp: "RNCP42120",
@@ -212,7 +212,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quel est le salaire d'un apprenti en CAP PSR ?",
         answer:
-          "En première année, un apprenti de 16-17 ans perçoit au moins 504,10 € brut par mois (27 % du SMIC) et un apprenti de 18-20 ans au moins 802,82 € brut (43 % du SMIC). Le montant augmente chaque année de contrat.",
+          "En première année, un apprenti de 16-17 ans perçoit au moins 512,28 € brut par mois (27 % du SMIC) et un apprenti de 18-20 ans au moins 815,86 € brut (43 % du SMIC). Le montant augmente chaque année de contrat.",
       },
       {
         question: "Où se passent les cours pratiques ?",
@@ -227,7 +227,7 @@ export const formationsAVenir: Formation[] = [
     ],
     metaTitle: "CAP PSR en alternance à Pierrelatte, dès 2027",
     metaDescription:
-      "CAP Production et service en restaurations en apprentissage au CADP à Pierrelatte : restauration rapide, collective et cafétéria. Rentrée 2027, date à venir.",
+      "CAP Production et service en restaurations en apprentissage au CADP à Pierrelatte. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     definition:
       "Le CAP Production et service en restaurations (PSR) en alternance au Campus Alternance Drôme Provence (CADP) à Pierrelatte (Drôme) est un diplôme d'État de niveau 3 préparé en 2 ans, accessible après la 3e. Cours au campus, pratique chez l'employeur et sur les plateaux techniques d'entreprises partenaires.",
   },
@@ -246,7 +246,7 @@ export const formationsAVenir: Formation[] = [
     heroSubtitle:
       "Le TP Réceptionniste vous forme à l'accueil et au suivi des clients d'un hôtel, d'un camping ou d'un village vacances, y compris en anglais. Un métier clé du tourisme, en Drôme provençale comme en Ardèche.",
     shortDescription:
-      "Accueil, réservations, suivi des séjours et de l'activité en hôtel ou camping : le titre professionnel de niveau 4 en alternance. Rentrée 2027, date à venir.",
+      "Accueil, réservations, suivi des séjours et de l'activité en hôtel ou camping : le titre professionnel de niveau 4 en alternance. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     duration: "12 mois",
     level: "Niveau 4 (Bac)",
     rncp: "RNCP38870",
@@ -309,7 +309,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quel salaire pendant la formation ?",
         answer:
-          "En apprentissage, la rémunération dépend de l'âge : au moins 802,82 € brut par mois de 18 à 20 ans en première année (43 % du SMIC), et au moins le SMIC, soit 1 867,02 € brut, à partir de 26 ans.",
+          "En apprentissage, la rémunération dépend de l'âge : au moins 815,86 € brut par mois de 18 à 20 ans en première année (43 % du SMIC), et au moins le SMIC, soit 1 897,35 € brut, à partir de 26 ans.",
       },
       {
         question: "Quand commence la formation ?",
@@ -319,7 +319,7 @@ export const formationsAVenir: Formation[] = [
     ],
     metaTitle: "TP Réceptionniste en alternance à Pierrelatte",
     metaDescription:
-      "Titre professionnel Réceptionniste hôtellerie et hôtellerie de plein air (niveau 4) en apprentissage au CADP à Pierrelatte. Rentrée 2027, date à venir.",
+      "Titre pro Réceptionniste hôtellerie et plein air (niveau 4) en apprentissage à Pierrelatte. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     definition:
       "Le titre professionnel Réceptionniste hôtellerie et hôtellerie de plein air en alternance au Campus Alternance Drôme Provence (CADP) à Pierrelatte (Drôme) est une certification du ministère du Travail de niveau 4, préparée en 12 mois. Il s'adresse aux jeunes comme aux adultes en reconversion.",
   },
@@ -338,7 +338,7 @@ export const formationsAVenir: Formation[] = [
     heroSubtitle:
       "Le TP ASMS vous forme au nettoyage et au bionettoyage des locaux, au service du linge et des repas, et à l'accompagnement des résidents au quotidien, en EHPAD comme en établissement pour personnes handicapées.",
     shortDescription:
-      "Bionettoyage, linge et repas, accompagnement des résidents en EHPAD ou établissement médico-social : le titre de niveau 3 en alternance. Rentrée 2027, date à venir.",
+      "Bionettoyage, linge et repas, accompagnement des résidents en EHPAD ou établissement médico-social : le titre de niveau 3 en alternance. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     duration: "12 mois",
     level: "Niveau 3 (CAP/BEP)",
     rncp: "RNCP41365",
@@ -408,7 +408,7 @@ export const formationsAVenir: Formation[] = [
       {
         question: "Quel salaire pendant la formation ?",
         answer:
-          "En apprentissage, au moins 802,82 € brut par mois de 18 à 20 ans en première année (43 % du SMIC), et au moins le SMIC, soit 1 867,02 € brut, à partir de 26 ans.",
+          "En apprentissage, au moins 815,86 € brut par mois de 18 à 20 ans en première année (43 % du SMIC), et au moins le SMIC, soit 1 897,35 € brut, à partir de 26 ans.",
       },
       {
         question: "Quand commence la formation ?",
@@ -418,7 +418,7 @@ export const formationsAVenir: Formation[] = [
     ],
     metaTitle: "TP ASMS en alternance à Pierrelatte, dès 2027",
     metaDescription:
-      "Titre professionnel Agent de service médico-social en apprentissage au CADP à Pierrelatte : EHPAD et établissements médico-sociaux. Rentrée 2027, date à venir.",
+      "Titre professionnel Agent de service médico-social en apprentissage au CADP à Pierrelatte. Rentrée 2027, date à venir, sous réserve d'habilitation.",
     definition:
       "Le titre professionnel Agent de service médico-social (ASMS) en alternance au Campus Alternance Drôme Provence (CADP) à Pierrelatte (Drôme) est une certification du ministère du Travail de niveau 3, préparée en 12 mois, sans diplôme exigé. Il mène aux postes d'agent de service en EHPAD et en établissement médico-social.",
   },

@@ -121,7 +121,7 @@ export const articles: BlogArticle[] = [
 
 <hr/>
 
-<p>Cet article fait partie d'une série consacrée à l'alternance pour les employeurs, après <a href="https://cadp.pro/blog/combien-coute-un-alternant-entreprise">Combien coûte un alternant à une entreprise en 2026 ?</a> et <a href="https://cadp.pro/blog/alternance-valorisation-tuteur">Recruter un alternant, c'est faire grandir votre tuteur</a>. D'autres angles suivront.</p>
+<p>Cet article fait partie d'une série consacrée à l'alternance pour les employeurs, après <a href="https://cadp.pro/blog/combien-coute-un-alternant-entreprise">Combien coûte un alternant à une entreprise en 2027 ?</a> et <a href="https://cadp.pro/blog/alternance-valorisation-tuteur">Recruter un alternant, c'est faire grandir votre tuteur</a>. D'autres angles suivront.</p>
 
 <p><strong>Vous vous reconnaissez dans ce besoin partiel ?</strong></p>
 
@@ -232,7 +232,7 @@ On transmet ton profil à nos entreprises partenaires en Drôme, Ardèche, Vaucl
 
 <h2>Combien ça coûte ?</h2>
 
-<p>Zéro euro. Pas de frais d'inscription, pas de frais de scolarité. Tu es salarié et tu touches un salaire : 802,82 € brut par mois pour un 18-20 ans en 1re année de BTS (43 % du SMIC).</p>
+<p>Zéro euro. Pas de frais d'inscription, pas de frais de scolarité. Tu es salarié et tu touches un salaire : 815,86 € brut par mois pour un 18-20 ans en 1re année de BTS (43 % du SMIC).</p>
 
 <p><a href="/blog/combien-coute-un-alternant-entreprise">Voir le détail du coût pour l'entreprise</a></p>
 
@@ -304,13 +304,13 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
   },
   {
     slug: "combien-coute-un-alternant-entreprise",
-    title: "Combien coûte un alternant à une entreprise en 2026 ?",
-    metaTitle: "Combien coûte un alternant à une entreprise en 2026 ?",
-    metaDescription: "Salaire, charges, aides : le vrai coût d'un alternant en BTS pour une PME en 2026. Simulation chiffrée et décryptage du décret de mars 2026.",
+    title: "Combien coûte un alternant à une entreprise en 2027 ?",
+    metaTitle: "Combien coûte un alternant à une entreprise en 2027 ?",
+    metaDescription: "Salaire, charges, aides : le vrai coût d'un alternant en BTS pour une PME en 2027. Simulation chiffrée, SMIC à jour et aides maintenues en 2027.",
     category: "entreprise",
     date: "Avril 2026",
     dateISO: "2026-04-04",
-    updatedDateISO: "2026-11-30",
+    updatedDateISO: "2026-12-31",
     excerpt: "La réponse surprend presque toujours : un alternant en BTS coûte beaucoup moins cher qu'un recrutement classique, et les aides de l'État réduisent encore la facture.",
     cta: "entreprise-dating",
     faqQuestions: [
@@ -344,25 +344,27 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
       },
     ],
     content: `
+<p><strong>En bref :</strong> en 2027, un alternant de 20 ans en BTS coûte environ 500\u00a0€ par mois la première année à une PME de moins de 250 salariés, salaire et charges compris, aide de l'État de 4 500\u00a0€ déduite. L'aide est confirmée pour les contrats qui commencent avant le 1er janvier 2028.</p>
+
 <p>C'est souvent la première question que nous posent les dirigeants de PME quand on les contacte. Et la réponse surprend presque toujours : un alternant en BTS coûte beaucoup moins cher qu'un recrutement classique, et les aides de l'État réduisent encore la facture.</p>
 
-<p>Voici le calcul réel, chiffres 2026, sans arrondir en votre faveur. Sources : décret n°2026-168 du 6 mars 2026, fiches Centre Inffo (mars 2026), méthode de calcul du cabinet comptable ORCOM pour le CFA IFIR, montants actualisés au 1er juin 2026 par le CADP.</p>
+<p>Voici le calcul réel, sans arrondir en votre faveur. Sources : décrets n°2026-168 du 6 mars 2026 et n°2026-1306 du 28 décembre 2026, fiches Centre Inffo (mars 2026), méthode de calcul du cabinet comptable ORCOM pour le CFA IFIR, montants actualisés par le CADP au SMIC du 1er décembre 2026, inchangé au 1er janvier 2027.</p>
 
 <h2>Le salaire de l'alternant</h2>
 
-<p>La rémunération d'un apprenti est fixée en pourcentage du SMIC (1 867,02\u00a0€ brut mensuel au 1er juin 2026) et dépend de l'âge et de l'année de contrat :</p>
+<p>La rémunération d'un apprenti est fixée en pourcentage du SMIC (1 897,35\u00a0€ brut mensuel depuis le 1er décembre 2026) et dépend de l'âge et de l'année de contrat :</p>
 
 <ul>
-<li><strong>18-20 ans :</strong> 1ère année 43\u00a0% (802,82\u00a0€) / 2ème année 51\u00a0% (952,18\u00a0€) / 3ème année 67\u00a0% (1 250,90\u00a0€)</li>
-<li><strong>21-25 ans :</strong> 1ère année 53\u00a0% (989,52\u00a0€) / 2ème année 61\u00a0% (1 138,88\u00a0€) / 3ème année 78\u00a0% (1 456,27\u00a0€)</li>
-<li><strong>26 ans et + :</strong> 100\u00a0% du SMIC dans tous les cas (1 867,02\u00a0€)</li>
+<li><strong>18-20 ans :</strong> 1ère année 43\u00a0% (815,86\u00a0€) / 2ème année 51\u00a0% (967,65\u00a0€) / 3ème année 67\u00a0% (1 271,22\u00a0€)</li>
+<li><strong>21-25 ans :</strong> 1ère année 53\u00a0% (1 005,60\u00a0€) / 2ème année 61\u00a0% (1 157,38\u00a0€) / 3ème année 78\u00a0% (1 479,93\u00a0€)</li>
+<li><strong>26 ans et + :</strong> 100\u00a0% du SMIC dans tous les cas (1 897,35\u00a0€)</li>
 </ul>
 
 <p>Les charges patronales sur un contrat d'apprentissage sont fortement réduites, en particulier dans les structures de moins de 11 salariés.</p>
 
 <h2>Le coût employeur réel, mois par mois</h2>
 
-<p>Le tableau ci-dessous présente le coût mensuel total chargé pour l'employeur, selon l'âge de l'apprenti, l'année de contrat et la taille de l'entreprise. Chiffres calculés selon la méthode du cabinet ORCOM pour le CFA IFIR, actualisés au 1er juin 2026 (revalorisation du SMIC).</p>
+<p>Le tableau ci-dessous présente le coût mensuel total chargé pour l'employeur, selon l'âge de l'apprenti, l'année de contrat et la taille de l'entreprise. Chiffres calculés selon la méthode du cabinet ORCOM pour le CFA IFIR, actualisés à proportion du SMIC du 1er décembre 2026.</p>
 
 <h3>Structures de plus de 11 salariés</h3>
 
@@ -371,10 +373,10 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 <tr><th>Âge</th><th>1ère année</th><th>2ème année</th><th>3ème année</th></tr>
 </thead>
 <tbody>
-<tr><td>&lt; 18 ans</td><td>542,99\u00a0€</td><td>784,33\u00a0€</td><td>1 110,08\u00a0€</td></tr>
-<tr><td>18-20 ans</td><td>864,80\u00a0€</td><td>1 026,48\u00a0€</td><td>1 360,94\u00a0€</td></tr>
-<tr><td>21-25 ans</td><td>1 068,25\u00a0€</td><td>1 235,52\u00a0€</td><td>1 590,86\u00a0€</td></tr>
-<tr><td>26 ans et +</td><td>2 058,92\u00a0€</td><td>2 058,92\u00a0€</td><td>2 058,92\u00a0€</td></tr>
+<tr><td>&lt; 18 ans</td><td>551,81\u00a0€</td><td>797,07\u00a0€</td><td>1 128,11\u00a0€</td></tr>
+<tr><td>18-20 ans</td><td>878,85\u00a0€</td><td>1 043,16\u00a0€</td><td>1 383,05\u00a0€</td></tr>
+<tr><td>21-25 ans</td><td>1 085,60\u00a0€</td><td>1 255,59\u00a0€</td><td>1 616,70\u00a0€</td></tr>
+<tr><td>26 ans et +</td><td>2 092,37\u00a0€</td><td>2 092,37\u00a0€</td><td>2 092,37\u00a0€</td></tr>
 </tbody>
 </table>
 
@@ -385,18 +387,18 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 <tr><th>Âge</th><th>1ère année</th><th>2ème année</th><th>3ème année</th></tr>
 </thead>
 <tbody>
-<tr><td>&lt; 18 ans</td><td>511,98\u00a0€</td><td>739,50\u00a0€</td><td>1 042,89\u00a0€</td></tr>
-<tr><td>18-20 ans</td><td>815,36\u00a0€</td><td>967,07\u00a0€</td><td>1 270,44\u00a0€</td></tr>
-<tr><td>21-25 ans</td><td>1 004,98\u00a0€</td><td>1 156,67\u00a0€</td><td>1 479,02\u00a0€</td></tr>
-<tr><td>26 ans et +</td><td>1 896,18\u00a0€</td><td>1 896,18\u00a0€</td><td>1 896,18\u00a0€</td></tr>
+<tr><td>&lt; 18 ans</td><td>520,30\u00a0€</td><td>751,51\u00a0€</td><td>1 059,83\u00a0€</td></tr>
+<tr><td>18-20 ans</td><td>828,61\u00a0€</td><td>982,78\u00a0€</td><td>1 291,08\u00a0€</td></tr>
+<tr><td>21-25 ans</td><td>1 021,31\u00a0€</td><td>1 175,46\u00a0€</td><td>1 503,05\u00a0€</td></tr>
+<tr><td>26 ans et +</td><td>1 926,98\u00a0€</td><td>1 926,98\u00a0€</td><td>1 926,98\u00a0€</td></tr>
 </tbody>
 </table>
 
 <p>Coût total = salaire brut + charges patronales + taxe sur salaires. Hors abonnement transport (50\u00a0% à charge de l'employeur si l'apprenti utilise les transports en commun) et hors mutuelle (50\u00a0% à charge de l'employeur).</p>
 
-<h2>Les aides employeur en 2026</h2>
+<h2>Les aides employeur en 2027</h2>
 
-<p>Le décret n°2026-168 du 6 mars 2026 a redéfini les aides pour les contrats d'apprentissage signés à partir du 8 mars 2026 :</p>
+<p>Les montants ne changent pas en 2027. Le décret n°2026-1306 du 28 décembre 2026 prolonge d'un an l'aide exceptionnelle créée par le décret n°2026-168 du 6 mars 2026 : elle couvre les contrats d'apprentissage signés depuis le 8 mars 2026 et qui commencent avant le 1er janvier 2028. Voici les montants maximum :</p>
 
 <p><strong>Entreprises de moins de 250 salariés :</strong></p>
 <ul>
@@ -420,11 +422,11 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 
 <p>Prenons le cas le plus fréquent : un alternant de 20 ans en BTS, dans une PME de moins de 50 salariés.</p>
 
-<p><strong>Année 1 :</strong> Coût employeur 864,80\u00a0€/mois × 12 = 10 378\u00a0€ — aide 4 500\u00a0€ = <strong>coût net annuel 5 878\u00a0€, soit environ 490\u00a0€/mois</strong> pour un collaborateur présent 3 jours par semaine.</p>
+<p><strong>Année 1 :</strong> Coût employeur 878,85\u00a0€/mois × 12 = 10 546\u00a0€, moins l'aide de 4 500\u00a0€ = <strong>coût net annuel 6 046\u00a0€, soit environ 504\u00a0€/mois</strong> pour un collaborateur présent 3 jours par semaine.</p>
 
-<p><strong>Année 2 :</strong> Coût employeur 1 026,48\u00a0€/mois × 12 = <strong>12 318\u00a0€ sur l'année</strong> (pas d'aide), soit 1 026\u00a0€/mois.</p>
+<p><strong>Année 2 :</strong> Coût employeur 1 043,16\u00a0€/mois × 12 = <strong>12 518\u00a0€ sur l'année</strong> (pas d'aide), soit 1 043\u00a0€/mois.</p>
 
-<p><strong>Sur la durée du BTS (2 ans), le coût total est d'environ 18 196\u00a0€</strong> pour un collaborateur formé à vos méthodes, opérationnel à la sortie, qu'aucun cabinet de recrutement ne peut vous proposer à ce prix.</p>
+<p><strong>Sur la durée du BTS (2 ans), le coût total est d'environ 18 564\u00a0€</strong> pour un collaborateur formé à vos méthodes, opérationnel à la sortie, qu'aucun cabinet de recrutement ne peut vous proposer à ce prix.</p>
 
 <h2>Ce qui est inclus dans le « gratuit »</h2>
 
