@@ -1132,7 +1132,7 @@ export const formations: Formation[] = [
       {
         question: "Quel est le salaire d'un assistant de vie aux familles ?",
         answer:
-          "En début de carrière, un ADVF touche environ le SMIC, soit environ 1 478\u00a0€ net par mois. Avec l'expérience et des certifications complémentaires (comme le DEAES), la rémunération peut évoluer. Le secteur offre aussi la stabilité de l'emploi.",
+          "En début de carrière, un ADVF touche environ le SMIC, soit environ 1 502\u00a0€ net par mois. Avec l'expérience et des certifications complémentaires (comme le DEAES), la rémunération peut évoluer. Le secteur offre aussi la stabilité de l'emploi.",
       },
       {
         question: "Faut-il un diplôme pour entrer en formation TP ADVF ?",

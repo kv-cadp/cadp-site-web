@@ -306,7 +306,7 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
     slug: "combien-coute-un-alternant-entreprise",
     title: "Combien coûte un alternant à une entreprise en 2027 ?",
     metaTitle: "Combien coûte un alternant à une entreprise en 2027 ?",
-    metaDescription: "Salaire, charges, aides : le vrai coût d'un alternant en BTS pour une PME en 2027. Simulation chiffrée, SMIC à jour et aides maintenues en 2027.",
+    metaDescription: "Salaire, charges, aides : le vrai coût d'un alternant en BTS pour une PME en 2027. Simulation chiffrée, SMIC à jour et aides maintenues.",
     category: "entreprise",
     date: "Avril 2026",
     dateISO: "2026-04-04",
@@ -352,12 +352,12 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 
 <h2>Le salaire de l'alternant</h2>
 
-<p>La rémunération d'un apprenti est fixée en pourcentage du SMIC (1 897,35\u00a0€ brut mensuel depuis le 1er décembre 2026) et dépend de l'âge et de l'année de contrat :</p>
+<p>La rémunération d'un apprenti est fixée en pourcentage du SMIC (1\u00a0897,35\u00a0€ brut mensuel depuis le 1er décembre 2026) et dépend de l'âge et de l'année de contrat :</p>
 
 <ul>
-<li><strong>18-20 ans :</strong> 1ère année 43\u00a0% (815,86\u00a0€) / 2ème année 51\u00a0% (967,65\u00a0€) / 3ème année 67\u00a0% (1 271,22\u00a0€)</li>
-<li><strong>21-25 ans :</strong> 1ère année 53\u00a0% (1 005,60\u00a0€) / 2ème année 61\u00a0% (1 157,38\u00a0€) / 3ème année 78\u00a0% (1 479,93\u00a0€)</li>
-<li><strong>26 ans et + :</strong> 100\u00a0% du SMIC dans tous les cas (1 897,35\u00a0€)</li>
+<li><strong>18-20 ans :</strong> 1ère année 43\u00a0% (815,86\u00a0€) / 2ème année 51\u00a0% (967,65\u00a0€) / 3ème année 67\u00a0% (1\u00a0271,22\u00a0€)</li>
+<li><strong>21-25 ans :</strong> 1ère année 53\u00a0% (1\u00a0005,60\u00a0€) / 2ème année 61\u00a0% (1\u00a0157,38\u00a0€) / 3ème année 78\u00a0% (1\u00a0479,93\u00a0€)</li>
+<li><strong>26 ans et + :</strong> 100\u00a0% du SMIC dans tous les cas (1\u00a0897,35\u00a0€)</li>
 </ul>
 
 <p>Les charges patronales sur un contrat d'apprentissage sont fortement réduites, en particulier dans les structures de moins de 11 salariés.</p>
@@ -373,10 +373,10 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 <tr><th>Âge</th><th>1ère année</th><th>2ème année</th><th>3ème année</th></tr>
 </thead>
 <tbody>
-<tr><td>&lt; 18 ans</td><td>551,81\u00a0€</td><td>797,07\u00a0€</td><td>1 128,11\u00a0€</td></tr>
-<tr><td>18-20 ans</td><td>878,85\u00a0€</td><td>1 043,16\u00a0€</td><td>1 383,05\u00a0€</td></tr>
-<tr><td>21-25 ans</td><td>1 085,60\u00a0€</td><td>1 255,59\u00a0€</td><td>1 616,70\u00a0€</td></tr>
-<tr><td>26 ans et +</td><td>2 092,37\u00a0€</td><td>2 092,37\u00a0€</td><td>2 092,37\u00a0€</td></tr>
+<tr><td>&lt; 18 ans</td><td>551,81\u00a0€</td><td>797,07\u00a0€</td><td>1\u00a0128,11\u00a0€</td></tr>
+<tr><td>18-20 ans</td><td>878,85\u00a0€</td><td>1\u00a0043,16\u00a0€</td><td>1\u00a0383,05\u00a0€</td></tr>
+<tr><td>21-25 ans</td><td>1\u00a0085,60\u00a0€</td><td>1\u00a0255,59\u00a0€</td><td>1\u00a0616,70\u00a0€</td></tr>
+<tr><td>26 ans et +</td><td>2\u00a0092,37\u00a0€</td><td>2\u00a0092,37\u00a0€</td><td>2\u00a0092,37\u00a0€</td></tr>
 </tbody>
 </table>
 
@@ -387,10 +387,10 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 <tr><th>Âge</th><th>1ère année</th><th>2ème année</th><th>3ème année</th></tr>
 </thead>
 <tbody>
-<tr><td>&lt; 18 ans</td><td>520,30\u00a0€</td><td>751,51\u00a0€</td><td>1 059,83\u00a0€</td></tr>
-<tr><td>18-20 ans</td><td>828,61\u00a0€</td><td>982,78\u00a0€</td><td>1 291,08\u00a0€</td></tr>
-<tr><td>21-25 ans</td><td>1 021,31\u00a0€</td><td>1 175,46\u00a0€</td><td>1 503,05\u00a0€</td></tr>
-<tr><td>26 ans et +</td><td>1 926,98\u00a0€</td><td>1 926,98\u00a0€</td><td>1 926,98\u00a0€</td></tr>
+<tr><td>&lt; 18 ans</td><td>520,30\u00a0€</td><td>751,51\u00a0€</td><td>1\u00a0059,83\u00a0€</td></tr>
+<tr><td>18-20 ans</td><td>828,61\u00a0€</td><td>982,78\u00a0€</td><td>1\u00a0291,08\u00a0€</td></tr>
+<tr><td>21-25 ans</td><td>1\u00a0021,31\u00a0€</td><td>1\u00a0175,46\u00a0€</td><td>1\u00a0503,05\u00a0€</td></tr>
+<tr><td>26 ans et +</td><td>1\u00a0926,98\u00a0€</td><td>1\u00a0926,98\u00a0€</td><td>1\u00a0926,98\u00a0€</td></tr>
 </tbody>
 </table>
 
@@ -424,7 +424,7 @@ b) Appeler 10 prospects le matin, avoir 2 rendez-vous l'après-midi → <strong>
 
 <p><strong>Année 1 :</strong> Coût employeur 878,85\u00a0€/mois × 12 = 10 546\u00a0€, moins l'aide de 4 500\u00a0€ = <strong>coût net annuel 6 046\u00a0€, soit environ 504\u00a0€/mois</strong> pour un collaborateur présent 3 jours par semaine.</p>
 
-<p><strong>Année 2 :</strong> Coût employeur 1 043,16\u00a0€/mois × 12 = <strong>12 518\u00a0€ sur l'année</strong> (pas d'aide), soit 1 043\u00a0€/mois.</p>
+<p><strong>Année 2 :</strong> Coût employeur 1\u00a0043,16\u00a0€/mois × 12 = <strong>12 518\u00a0€ sur l'année</strong> (pas d'aide), soit 1 043\u00a0€/mois.</p>
 
 <p><strong>Sur la durée du BTS (2 ans), le coût total est d'environ 18 564\u00a0€</strong> pour un collaborateur formé à vos méthodes, opérationnel à la sortie, qu'aucun cabinet de recrutement ne peut vous proposer à ce prix.</p>
 
