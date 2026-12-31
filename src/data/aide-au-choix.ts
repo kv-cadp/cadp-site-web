@@ -11,7 +11,7 @@ export type Public = "jeune" | "adulte" | "parent";
 export type Niveau = "aucun" | "cap" | "bac" | "bac2" | "bac3";
 export type TrancheAge = "moins16" | "16-17" | "18-20" | "21-25" | "26-29" | "30plus";
 export type Permis = "vehicule" | "permis" | "encours" | "non";
-export type Quand = "avril" | "septembre" | "vite" | "nsp";
+export type Quand = "septembre" | "vite" | "nsp";
 export type Entreprise = "oui" | "cherche" | "non";
 /** 2 : ça me plairait ; 1 : pourquoi pas ; 0 : pas pour moi */
 export type Reaction = 0 | 1 | 2;
@@ -57,7 +57,7 @@ export interface FormationChoix {
 
 const TOUS: Niveau[] = ["aucun", "cap", "bac", "bac2", "bac3"];
 const APRES_BAC: Niveau[] = ["bac", "bac2", "bac3"];
-const OUVERTURE_2027 = "ouverture en avril 2027, sous réserve d'habilitation";
+const OUVERTURE_2027 = "rentrée 2027, date à venir, sous réserve d'habilitation";
 const RENTREE_BTS = `septembre ${RENTREE.annee}`;
 
 function entreeAdvf(): string {
@@ -71,7 +71,7 @@ export const formationsChoix: Record<string, FormationChoix> = {
   cshcr: {
     code: "cshcr", slug: "cap-cshcr", nom: "CAP CSHCR",
     intitule: "Commercialisation et services en hôtel-café-restaurant",
-    niveau: "CAP (niveau 3)", duree: "2 ans", entree: "à partir d'avril 2027",
+    niveau: "CAP (niveau 3)", duree: "2 ans", entree: "rentrée 2027, date à venir",
     acces: TOUS, contraintes: ["Service le midi, le soir et le week-end"], aVenir: OUVERTURE_2027,
   },
   mco: {
@@ -83,7 +83,7 @@ export const formationsChoix: Record<string, FormationChoix> = {
   asms: {
     code: "asms", slug: "tp-asms", nom: "TP ASMS",
     intitule: "Agent de service médico-social",
-    niveau: "Niveau 3 (CAP)", duree: "12 mois", entree: "à partir d'avril 2027",
+    niveau: "Niveau 3 (CAP)", duree: "12 mois", entree: "rentrée 2027, date à venir",
     acces: TOUS, contraintes: ["Travail un week-end sur deux possible"], aVenir: OUVERTURE_2027,
   },
   gpme: {
@@ -95,7 +95,7 @@ export const formationsChoix: Record<string, FormationChoix> = {
   recep: {
     code: "recep", slug: "tp-receptionniste", nom: "TP Réceptionniste",
     intitule: "Réceptionniste en hôtellerie et hôtellerie de plein air",
-    niveau: "Niveau 4 (bac)", duree: "12 mois", entree: "à partir d'avril 2027",
+    niveau: "Niveau 4 (bac)", duree: "12 mois", entree: "rentrée 2027, date à venir",
     acces: TOUS, contraintes: ["Bases d'anglais", "Saison d'été chargée, travail le week-end", "Niveau CAP conseillé"],
     aVenir: OUVERTURE_2027,
   },
@@ -109,7 +109,7 @@ export const formationsChoix: Record<string, FormationChoix> = {
   psr: {
     code: "psr", slug: "cap-psr", nom: "CAP PSR",
     intitule: "Production et service en restaurations",
-    niveau: "CAP (niveau 3)", duree: "2 ans", entree: "à partir d'avril 2027",
+    niveau: "CAP (niveau 3)", duree: "2 ans", entree: "rentrée 2027, date à venir",
     acces: TOUS, contraintes: ["Horaires décalés : midi, soir et week-end"], aVenir: OUVERTURE_2027,
   },
   cg: {

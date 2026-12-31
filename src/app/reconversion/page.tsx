@@ -18,8 +18,8 @@ export const metadata = createPageMetadata({
  */
 const formationsCourtes = [
   { href: "/formations/tp-advf", label: "TP ADVF", detail: "Assistant de vie aux familles, 12 mois, sans diplôme exigé" },
-  { href: "/formations/tp-asms", label: "TP ASMS", detail: "Agent de service médico-social, 12 mois, ouverture en avril 2027" },
-  { href: "/formations/tp-receptionniste", label: "TP Réceptionniste", detail: "Hôtellerie et hôtellerie de plein air, 12 mois, ouverture en avril 2027" },
+  { href: "/formations/tp-asms", label: "TP ASMS", detail: "Agent de service médico-social, 12 mois, rentrée 2027, date à venir" },
+  { href: "/formations/tp-receptionniste", label: "TP Réceptionniste", detail: "Hôtellerie et hôtellerie de plein air, 12 mois, rentrée 2027, date à venir" },
   { href: "/formations/bachelor-rqse", label: "Bachelor RQSE", detail: "Qualité, sécurité, environnement, 12 mois après un Bac+2" },
 ];
 

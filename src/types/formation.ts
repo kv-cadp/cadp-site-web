@@ -100,8 +100,10 @@ export interface Formation {
   nextIntake?: FormationIntake;
   /** Code transmis au formulaire de candidature, s'il diffère du sigle en minuscules. */
   candidatureCode?: string;
-  /** Formation annoncée, pas encore ouverte : libellé affiché en bandeau (ex. « Ouverture le 1er avril 2027 »). */
+  /** Formation annoncée, pas encore ouverte : libellé affiché en bandeau (ex. « rentrée 2027, date à venir »). */
   ouverture?: string;
+  /** Entrée annoncée sans date fixée : libellé affiché tel quel, à la place de `nextIntake`. */
+  entree?: string;
   /** Pôle de rattachement (slug de src/data/poles.ts). */
   pole?: string;
 }

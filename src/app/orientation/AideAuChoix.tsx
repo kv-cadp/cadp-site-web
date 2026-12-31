@@ -59,7 +59,6 @@ const PERMIS: Option<Permis>[] = [
   { v: "non", l: "Non" },
 ];
 const QUAND: Option<Quand>[] = [
-  { v: "avril", l: "Dès avril 2027" },
   { v: "septembre", l: "En septembre 2027" },
   { v: "vite", l: "Le plus tôt possible" },
   { v: "nsp", l: "Je ne sais pas encore" },

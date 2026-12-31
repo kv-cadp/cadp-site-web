@@ -16,7 +16,7 @@ export const HOME_FAQ = [
   {
     question: "Quelles formations en alternance à Pierrelatte ?",
     answer:
-      "Pour la rentrée de septembre 2027 : les BTS MCO, NDRC, GPME, CG, MOS et le nouveau BTS AMRH, le Bachelor RQSE (Bac+3) et le titre professionnel ADVF. À partir d'avril 2027, sous réserve d'habilitation : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS. Chaque promo compte 12 places.",
+      "Pour la rentrée de septembre 2027 : les BTS MCO, NDRC, GPME, CG, MOS et le nouveau BTS AMRH, le Bachelor RQSE (Bac+3) et le titre professionnel ADVF. Rentrée 2027, date à venir, sous réserve d'habilitation : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS. Chaque promo compte 12 places.",
   },
   {
     question: "Combien coûte la formation ?",
