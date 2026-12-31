@@ -4,7 +4,7 @@ import CandidaterForm from "./CandidaterForm";
 export const metadata = createPageMetadata({
   title: "Je candidate en alternance à Pierrelatte",
   description:
-    "Candidate en alternance à Pierrelatte : 6 BTS dont l'AMRH en 2027, Bachelor RQSE, TP ADVF ; CAP et titres pro dès avril 2027, sous réserve d'habilitation.",
+    "Candidate en alternance à Pierrelatte : 6 BTS dont l'AMRH en 2027, Bachelor RQSE, TP ADVF. CAP et TP : rentrée 2027, date à venir, sous réserve d'habilitation.",
   path: "/candidater",
 });
 

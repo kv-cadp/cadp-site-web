@@ -16,6 +16,8 @@ export default function FormationHero({ formation }: FormationHeroProps) {
       ? formation.nextIntake
       : undefined;
 
+  const entree = intake?.label ?? formation.entree;
+
   return (
     <section id="formation-hero" className="bg-navy-deep py-20 md:py-28">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
@@ -50,9 +52,9 @@ export default function FormationHero({ formation }: FormationHeroProps) {
               {sites.map((site) => site.city).join(" · ")}
             </span>
           )}
-          {intake && (
+          {entree && (
             <span className="px-4 py-2 bg-navy-light rounded-lg text-cream text-sm font-medium">
-              Entrée en formation : {intake.label}
+              Entrée en formation : {entree}
             </span>
           )}
         </div>

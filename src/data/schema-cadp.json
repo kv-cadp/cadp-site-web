@@ -23,7 +23,7 @@
       "url": "https://cadp.pro",
       "logo": "https://cadp.pro/logo-cadp-square.png",
       "image": "https://cadp.pro/og-default.png",
-      "description": "Centre de formation en alternance à Pierrelatte (Drôme), du CAP au Bac+3, en promos de 12. BTS MCO, NDRC, GPME, CG et MOS, Bachelor RQSE, TP ADVF ; BTS AMRH à la rentrée de septembre 2027 ; à partir d'avril 2027, sous réserve d'habilitation : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS. Organisme de formation partenaire du CFA IFIR pour ses formations en apprentissage.",
+      "description": "Centre de formation en alternance à Pierrelatte (Drôme), du CAP au Bac+3, en promos de 12. BTS MCO, NDRC, GPME, CG et MOS, Bachelor RQSE, TP ADVF ; BTS AMRH à la rentrée de septembre 2027 ; rentrée 2027, date à venir, sous réserve d'habilitation : CAP CSHCR, CAP PSR, TP Réceptionniste et TP ASMS. Organisme de formation partenaire du CFA IFIR pour ses formations en apprentissage.",
       "foundingDate": "2024-09-02",
       "telephone": "+33475003456",
       "email": "contact@cadp.pro",
@@ -577,7 +577,7 @@
       "@type": "Course",
       "@id": "https://cadp.pro/formations/cap-cshcr#course",
       "name": "CAP Commercialisation et services en hôtel-café-restaurant (CSHCR)",
-      "description": "Formation en apprentissage au service en salle, au bar et à l'accueil en hôtel. Diplôme d'État de niveau 3 (RNCP38424), accessible après la 3e. Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "description": "Formation en apprentissage au service en salle, au bar et à l'accueil en hôtel. Diplôme d'État de niveau 3 (RNCP38424), accessible après la 3e. À Pierrelatte, rentrée 2027, date à venir.",
       "url": "https://cadp.pro/formations/cap-cshcr",
       "provider": {
         "@id": "https://cadp.pro/#organization"
@@ -600,7 +600,6 @@
       "hasCourseInstance": {
         "@type": "CourseInstance",
         "courseMode": "blended",
-        "startDate": "2027-04-01",
         "location": {
           "@type": "Place",
           "name": "Campus Alternance Drôme Provence",
@@ -618,7 +617,7 @@
       "@type": "Course",
       "@id": "https://cadp.pro/formations/cap-psr#course",
       "name": "CAP Production et service en restaurations (PSR)",
-      "description": "Formation en apprentissage à la production et au service en restauration rapide, collective et en cafétéria. Diplôme d'État de niveau 3 (RNCP42120), accessible après la 3e. Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "description": "Formation en apprentissage à la production et au service en restauration rapide, collective et en cafétéria. Diplôme d'État de niveau 3 (RNCP42120), accessible après la 3e. À Pierrelatte, rentrée 2027, date à venir.",
       "url": "https://cadp.pro/formations/cap-psr",
       "provider": {
         "@id": "https://cadp.pro/#organization"
@@ -641,7 +640,6 @@
       "hasCourseInstance": {
         "@type": "CourseInstance",
         "courseMode": "blended",
-        "startDate": "2027-04-01",
         "location": {
           "@type": "Place",
           "name": "Campus Alternance Drôme Provence",
@@ -659,7 +657,7 @@
       "@type": "Course",
       "@id": "https://cadp.pro/formations/tp-receptionniste#course",
       "name": "Titre professionnel Réceptionniste hôtellerie et hôtellerie de plein air",
-      "description": "Formation en apprentissage à l'accueil et au suivi des clients en hôtel, camping et village vacances. Titre du ministère du Travail de niveau 4 (RNCP38870). Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "description": "Formation en apprentissage à l'accueil et au suivi des clients en hôtel, camping et village vacances. Titre du ministère du Travail de niveau 4 (RNCP38870). À Pierrelatte, rentrée 2027, date à venir.",
       "url": "https://cadp.pro/formations/tp-receptionniste",
       "provider": {
         "@id": "https://cadp.pro/#organization"
@@ -682,7 +680,6 @@
       "hasCourseInstance": {
         "@type": "CourseInstance",
         "courseMode": "blended",
-        "startDate": "2027-04-01",
         "location": {
           "@type": "Place",
           "name": "Campus Alternance Drôme Provence",
@@ -700,7 +697,7 @@
       "@type": "Course",
       "@id": "https://cadp.pro/formations/tp-asms#course",
       "name": "Titre professionnel Agent de service médico-social (ASMS)",
-      "description": "Formation en apprentissage au bionettoyage, au service du linge et des repas et à l'accompagnement des résidents en EHPAD et établissement médico-social. Titre du ministère du Travail de niveau 3 (RNCP41365). Ouverture à partir d'avril 2027 à Pierrelatte.",
+      "description": "Formation en apprentissage au bionettoyage, au service du linge et des repas et à l'accompagnement des résidents en EHPAD et établissement médico-social. Titre du ministère du Travail de niveau 3 (RNCP41365). À Pierrelatte, rentrée 2027, date à venir.",
       "url": "https://cadp.pro/formations/tp-asms",
       "provider": {
         "@id": "https://cadp.pro/#organization"
@@ -723,7 +720,6 @@
       "hasCourseInstance": {
         "@type": "CourseInstance",
         "courseMode": "blended",
-        "startDate": "2027-04-01",
         "location": {
           "@type": "Place",
           "name": "Campus Alternance Drôme Provence",

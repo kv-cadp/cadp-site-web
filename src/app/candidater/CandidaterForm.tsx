@@ -23,10 +23,10 @@ const formationsList = [
   { code: "rqse", label: "Bachelor RQSE — Responsable Qualité Sécurité Environnement" },
   { code: "advf", label: "TP ADVF — Assistant de vie aux familles" },
   { code: "amrh", label: "BTS AMRH : Administration, management et ressources humaines (rentrée 2027)" },
-  { code: "cshcr", label: "CAP CSHCR : Commercialisation et services en hôtel-café-restaurant (avril 2027)" },
-  { code: "psr", label: "CAP PSR : Production et service en restaurations (avril 2027)" },
-  { code: "recep", label: "TP Réceptionniste hôtellerie et hôtellerie de plein air (avril 2027)" },
-  { code: "asms", label: "TP ASMS : Agent de service médico-social (avril 2027)" },
+  { code: "cshcr", label: "CAP CSHCR : Commercialisation et services en hôtel-café-restaurant (rentrée 2027, date à venir)" },
+  { code: "psr", label: "CAP PSR : Production et service en restaurations (rentrée 2027, date à venir)" },
+  { code: "recep", label: "TP Réceptionniste hôtellerie et hôtellerie de plein air (rentrée 2027, date à venir)" },
+  { code: "asms", label: "TP ASMS : Agent de service médico-social (rentrée 2027, date à venir)" },
 ];
 
 const inputClass =

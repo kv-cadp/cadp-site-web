@@ -16,7 +16,7 @@ export interface EntrepriseFormation {
   aVenir?: string; // formation annoncée : mention affichée sur le résultat
 }
 
-const A2027 = "ouverture en avril 2027, sous réserve d'habilitation";
+const A2027 = "rentrée 2027, date à venir, sous réserve d'habilitation";
 
 export const entrepriseFormations: Record<string, EntrepriseFormation> = {
   gpme: {

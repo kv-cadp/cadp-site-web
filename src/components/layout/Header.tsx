@@ -88,7 +88,7 @@ export default function Header({ menuFormations }: { menuFormations: MenuFormati
                             <li key={f.slug}>
                               <Link href={`/formations/${f.slug}`} className="block px-2 py-1.5 rounded-md hover:bg-cream transition-colors">
                                 <span className="font-semibold text-navy-deep text-sm">{f.label}</span>
-                                {f.aVenir && <span className="text-xs text-gray-mid"> · avril 2027</span>}
+                                {f.aVenir && <span className="text-xs text-gray-mid"> · rentrée 2027, date à venir</span>}
                               </Link>
                             </li>
                           ))}

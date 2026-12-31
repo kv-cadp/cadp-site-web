@@ -54,10 +54,10 @@ const formationBenefits: Record<string, string> = {
   mos: "Votre alternant sera forme a manager vos equipes de securite, organiser les plannings et les rondes, gerer les incidents et assurer la conformite reglementaire. Un futur responsable operationnel capable de piloter la qualite de vos prestations de securite.",
   advf: "Votre collaborateur sera forme a l'accompagnement des personnes fragiles dans les gestes du quotidien : aide a la toilette, preparation des repas, entretien du domicile, garde d'enfants. Un professionnel bienveillant et qualifie pour intervenir a domicile en toute confiance.",
   amrh: "Votre alternant sera forme a l'administration du personnel, a la preparation de la paie, au recrutement et a l'organisation du travail. Rentree 2027, au campus le jeudi et le vendredi.",
-  cshcr: "Votre apprenti sera forme a l'accueil des clients, au service en salle et au bar, et aux mises en place. Ouverture en avril 2027, sous reserve d'habilitation.",
-  psr: "Votre apprenti sera forme a la production simple, a l'assemblage et au service en restauration rapide ou collective, dans le respect de l'hygiene. Ouverture en avril 2027, sous reserve d'habilitation.",
-  recep: "Votre apprenti sera forme a l'accueil, aux reservations, au suivi du sejour et au developpement commercial. Ouverture en avril 2027, sous reserve d'habilitation.",
-  asms: "Votre apprenti sera forme au bionettoyage, au service du linge et des repas et a l'accompagnement des residents. Ouverture en avril 2027, sous reserve d'habilitation.",
+  cshcr: "Votre apprenti sera forme a l'accueil des clients, au service en salle et au bar, et aux mises en place. Rentree 2027, date a venir, sous reserve d'habilitation.",
+  psr: "Votre apprenti sera forme a la production simple, a l'assemblage et au service en restauration rapide ou collective, dans le respect de l'hygiene. Rentree 2027, date a venir, sous reserve d'habilitation.",
+  recep: "Votre apprenti sera forme a l'accueil, aux reservations, au suivi du sejour et au developpement commercial. Rentree 2027, date a venir, sous reserve d'habilitation.",
+  asms: "Votre apprenti sera forme au bionettoyage, au service du linge et des repas et a l'accompagnement des residents. Rentree 2027, date a venir, sous reserve d'habilitation.",
 };
 
 // Compétences reformulées en langage entreprise

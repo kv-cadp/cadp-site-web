@@ -79,7 +79,7 @@ const profils: Profil[] = [
     desc: "Il accueille et conseille les clients, assure le service en salle et au bar, réceptionne et range les marchandises.",
     secteurs: "Restaurants, cafés-brasseries, hôtels, villages vacances, campings.",
     slug: "cap-cshcr",
-    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
+    ouverture: "Rentrée 2027, date à venir, sous réserve d'habilitation",
   },
   {
     besoin: "un employé polyvalent de restauration",
@@ -87,7 +87,7 @@ const profils: Profil[] = [
     desc: "Il prépare et cuit des plats simples, conditionne les repas, sert les clients, tient la caisse et assure le nettoyage.",
     secteurs: "Restauration collective (cantines, hôpitaux, EHPAD), restauration rapide, cafétérias.",
     slug: "cap-psr",
-    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
+    ouverture: "Rentrée 2027, date à venir, sous réserve d'habilitation",
   },
   {
     besoin: "un réceptionniste",
@@ -95,7 +95,7 @@ const profils: Profil[] = [
     desc: "Il accueille vos clients en français et en anglais, traite les réservations, gère arrivées et départs, tient la caisse et suit les avis en ligne.",
     secteurs: "Hôtels, campings, villages vacances, résidences de tourisme, locations saisonnières.",
     slug: "tp-receptionniste",
-    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
+    ouverture: "Rentrée 2027, date à venir, sous réserve d'habilitation",
   },
   {
     besoin: "une aide à domicile",
@@ -110,7 +110,7 @@ const profils: Profil[] = [
     desc: "Il assure le bionettoyage des locaux, le linge et le service des repas, et accompagne les résidents au quotidien.",
     secteurs: "EHPAD, résidences autonomie, établissements pour personnes handicapées, entreprises de propreté du secteur.",
     slug: "tp-asms",
-    ouverture: "À partir d'avril 2027, sous réserve d'habilitation",
+    ouverture: "Rentrée 2027, date à venir, sous réserve d'habilitation",
   },
 ];
 
